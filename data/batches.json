@@ -1,0 +1,3224 @@
+﻿[
+    {
+        "id":  "batch-001",
+        "title":  "ПАРТИЯ 001",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "MIXED SOURCES",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-001.zip",
+        "declarationNumber":  "FP-001-2026",
+        "items":  [
+                      {
+                          "id":  "001-01",
+                          "title":  "PRODUCT 001-01",
+                          "image":  "assets/patterns/batch-001/product-001.png",
+                          "logId":  "20260603T104118Z-e8828b47"
+                      },
+                      {
+                          "id":  "001-02",
+                          "title":  "PRODUCT 001-02",
+                          "image":  "assets/patterns/batch-001/product-002.png",
+                          "logId":  "20260603T104248Z-ff7d67f4"
+                      },
+                      {
+                          "id":  "001-03",
+                          "title":  "PRODUCT 001-03",
+                          "image":  "assets/patterns/batch-001/product-003.png",
+                          "logId":  "20260603T104501Z-a4f6bca6"
+                      },
+                      {
+                          "id":  "001-04",
+                          "title":  "PRODUCT 001-04",
+                          "image":  "assets/patterns/batch-001/product-004.png",
+                          "logId":  "20260603T104716Z-2320e99d"
+                      },
+                      {
+                          "id":  "001-05",
+                          "title":  "PRODUCT 001-05",
+                          "image":  "assets/patterns/batch-001/product-005.png",
+                          "logId":  "20260603T104934Z-ab332ac6"
+                      },
+                      {
+                          "id":  "001-06",
+                          "title":  "PRODUCT 001-06",
+                          "image":  "assets/patterns/batch-001/product-006.png",
+                          "logId":  "20260603T105154Z-a21d38f5"
+                      },
+                      {
+                          "id":  "001-07",
+                          "title":  "PRODUCT 001-07",
+                          "image":  "assets/patterns/batch-001/product-007.png",
+                          "logId":  "20260603T105411Z-9197eac8"
+                      },
+                      {
+                          "id":  "001-08",
+                          "title":  "PRODUCT 001-08",
+                          "image":  "assets/patterns/batch-001/product-008.png",
+                          "logId":  "20260603T105634Z-71fbf187"
+                      },
+                      {
+                          "id":  "001-09",
+                          "title":  "PRODUCT 001-09",
+                          "image":  "assets/patterns/batch-001/product-009.png",
+                          "logId":  "20260603T105856Z-18eb9a5b"
+                      },
+                      {
+                          "id":  "001-10",
+                          "title":  "PRODUCT 001-10",
+                          "image":  "assets/patterns/batch-001/product-010.png",
+                          "logId":  "20260603T110111Z-d33efc4d"
+                      },
+                      {
+                          "id":  "001-11",
+                          "title":  "PRODUCT 001-11",
+                          "image":  "assets/patterns/batch-001/product-011.png",
+                          "logId":  "20260603T110326Z-5977de28"
+                      },
+                      {
+                          "id":  "001-12",
+                          "title":  "PRODUCT 001-12",
+                          "image":  "assets/patterns/batch-001/product-012.png",
+                          "logId":  "20260603T114110Z-1acf81ef"
+                      },
+                      {
+                          "id":  "001-13",
+                          "title":  "PRODUCT 001-13",
+                          "image":  "assets/patterns/batch-001/product-013.png",
+                          "logId":  "20260603T114155Z-0bf3a0ec"
+                      },
+                      {
+                          "id":  "001-14",
+                          "title":  "PRODUCT 001-14",
+                          "image":  "assets/patterns/batch-001/product-014.png",
+                          "logId":  "20260603T114236Z-f11a1fd3"
+                      },
+                      {
+                          "id":  "001-15",
+                          "title":  "PRODUCT 001-15",
+                          "image":  "assets/patterns/batch-001/product-015.png",
+                          "logId":  "20260603T114317Z-b1930e60"
+                      },
+                      {
+                          "id":  "001-16",
+                          "title":  "PRODUCT 001-16",
+                          "image":  "assets/patterns/batch-001/product-016.png",
+                          "logId":  "20260603T114400Z-c273ff44"
+                      },
+                      {
+                          "id":  "001-17",
+                          "title":  "PRODUCT 001-17",
+                          "image":  "assets/patterns/batch-001/product-017.png",
+                          "logId":  "20260603T114443Z-bde7d996"
+                      },
+                      {
+                          "id":  "001-18",
+                          "title":  "PRODUCT 001-18",
+                          "image":  "assets/patterns/batch-001/product-018.png",
+                          "logId":  "20260603T114525Z-fd21786e"
+                      },
+                      {
+                          "id":  "001-19",
+                          "title":  "PRODUCT 001-19",
+                          "image":  "assets/patterns/batch-001/product-019.png",
+                          "logId":  "20260603T114608Z-1defa043"
+                      },
+                      {
+                          "id":  "001-20",
+                          "title":  "PRODUCT 001-20",
+                          "image":  "assets/patterns/batch-001/product-020.png",
+                          "logId":  "20260603T114650Z-64db26de"
+                      },
+                      {
+                          "id":  "001-21",
+                          "title":  "PRODUCT 001-21",
+                          "image":  "assets/patterns/batch-001/product-021.png",
+                          "logId":  "20260603T114730Z-8ea79c5d"
+                      },
+                      {
+                          "id":  "001-22",
+                          "title":  "PRODUCT 001-22",
+                          "image":  "assets/patterns/batch-001/product-022.png",
+                          "logId":  "20260603T115105Z-832e1457"
+                      },
+                      {
+                          "id":  "001-23",
+                          "title":  "PRODUCT 001-23",
+                          "image":  "assets/patterns/batch-001/product-023.png",
+                          "logId":  "20260603T115147Z-66092ece"
+                      },
+                      {
+                          "id":  "001-24",
+                          "title":  "PRODUCT 001-24",
+                          "image":  "assets/patterns/batch-001/product-024.png",
+                          "logId":  "20260603T115231Z-551e9adb"
+                      },
+                      {
+                          "id":  "001-25",
+                          "title":  "PRODUCT 001-25",
+                          "image":  "assets/patterns/batch-001/product-025.png",
+                          "logId":  "20260603T115319Z-14511315"
+                      },
+                      {
+                          "id":  "001-26",
+                          "title":  "PRODUCT 001-26",
+                          "image":  "assets/patterns/batch-001/product-026.png",
+                          "logId":  "20260603T115403Z-9a26b3c6"
+                      },
+                      {
+                          "id":  "001-27",
+                          "title":  "PRODUCT 001-27",
+                          "image":  "assets/patterns/batch-001/product-027.png",
+                          "logId":  "20260603T115629Z-b7ae54a4"
+                      },
+                      {
+                          "id":  "001-28",
+                          "title":  "PRODUCT 001-28",
+                          "image":  "assets/patterns/batch-001/product-028.png",
+                          "logId":  "20260603T115714Z-d62fb7f8"
+                      },
+                      {
+                          "id":  "001-29",
+                          "title":  "PRODUCT 001-29",
+                          "image":  "assets/patterns/batch-001/product-029.png",
+                          "logId":  "20260603T115758Z-64647adf"
+                      },
+                      {
+                          "id":  "001-30",
+                          "title":  "PRODUCT 001-30",
+                          "image":  "assets/patterns/batch-001/product-030.png",
+                          "logId":  "20260603T115842Z-20a0c24e"
+                      },
+                      {
+                          "id":  "001-31",
+                          "title":  "PRODUCT 001-31",
+                          "image":  "assets/patterns/batch-001/product-031.png",
+                          "logId":  "20260603T115926Z-6cedb61b"
+                      },
+                      {
+                          "id":  "001-32",
+                          "title":  "PRODUCT 001-32",
+                          "image":  "assets/patterns/batch-001/product-032.png",
+                          "logId":  "20260603T120041Z-4661a199"
+                      },
+                      {
+                          "id":  "001-33",
+                          "title":  "PRODUCT 001-33",
+                          "image":  "assets/patterns/batch-001/product-033.png",
+                          "logId":  "20260603T120123Z-507c2e9e"
+                      },
+                      {
+                          "id":  "001-34",
+                          "title":  "PRODUCT 001-34",
+                          "image":  "assets/patterns/batch-001/product-034.png",
+                          "logId":  "20260603T120207Z-3d2a4b97"
+                      },
+                      {
+                          "id":  "001-35",
+                          "title":  "PRODUCT 001-35",
+                          "image":  "assets/patterns/batch-001/product-035.png",
+                          "logId":  "20260603T120250Z-d2b6ad8e"
+                      },
+                      {
+                          "id":  "001-36",
+                          "title":  "PRODUCT 001-36",
+                          "image":  "assets/patterns/batch-001/product-036.png",
+                          "logId":  "20260603T120338Z-d03a7cca"
+                      },
+                      {
+                          "id":  "001-37",
+                          "title":  "PRODUCT 001-37",
+                          "image":  "assets/patterns/batch-001/product-037.png",
+                          "logId":  "20260603T120640Z-b139430c"
+                      },
+                      {
+                          "id":  "001-38",
+                          "title":  "PRODUCT 001-38",
+                          "image":  "assets/patterns/batch-001/product-038.png",
+                          "logId":  "20260603T120721Z-08d25c52"
+                      },
+                      {
+                          "id":  "001-39",
+                          "title":  "PRODUCT 001-39",
+                          "image":  "assets/patterns/batch-001/product-039.png",
+                          "logId":  "20260603T120806Z-b4e05e87"
+                      },
+                      {
+                          "id":  "001-40",
+                          "title":  "PRODUCT 001-40",
+                          "image":  "assets/patterns/batch-001/product-040.png",
+                          "logId":  "20260603T120849Z-7f7cdb83"
+                      },
+                      {
+                          "id":  "001-41",
+                          "title":  "PRODUCT 001-41",
+                          "image":  "assets/patterns/batch-001/product-041.png",
+                          "logId":  "20260603T120933Z-cc0e41b2"
+                      },
+                      {
+                          "id":  "001-42",
+                          "title":  "PRODUCT 001-42",
+                          "image":  "assets/patterns/batch-001/product-042.png",
+                          "logId":  "20260603T121122Z-d0a719a2"
+                      },
+                      {
+                          "id":  "001-43",
+                          "title":  "PRODUCT 001-43",
+                          "image":  "assets/patterns/batch-001/product-043.png",
+                          "logId":  "20260603T121206Z-80871c93"
+                      },
+                      {
+                          "id":  "001-44",
+                          "title":  "PRODUCT 001-44",
+                          "image":  "assets/patterns/batch-001/product-044.png",
+                          "logId":  "20260603T121249Z-b6753e5f"
+                      },
+                      {
+                          "id":  "001-45",
+                          "title":  "PRODUCT 001-45",
+                          "image":  "assets/patterns/batch-001/product-045.png",
+                          "logId":  "20260603T121333Z-e442c6c6"
+                      },
+                      {
+                          "id":  "001-46",
+                          "title":  "PRODUCT 001-46",
+                          "image":  "assets/patterns/batch-001/product-046.png",
+                          "logId":  "20260603T121416Z-fb2fcf8d"
+                      },
+                      {
+                          "id":  "001-47",
+                          "title":  "PRODUCT 001-47",
+                          "image":  "assets/patterns/batch-001/product-047.png",
+                          "logId":  "20260603T121516Z-6aa4334f"
+                      },
+                      {
+                          "id":  "001-48",
+                          "title":  "PRODUCT 001-48",
+                          "image":  "assets/patterns/batch-001/product-048.png",
+                          "logId":  "20260603T121603Z-54f67066"
+                      },
+                      {
+                          "id":  "001-49",
+                          "title":  "PRODUCT 001-49",
+                          "image":  "assets/patterns/batch-001/product-049.png",
+                          "logId":  "20260603T121648Z-13ada94e"
+                      },
+                      {
+                          "id":  "001-50",
+                          "title":  "PRODUCT 001-50",
+                          "image":  "assets/patterns/batch-001/product-050.png",
+                          "logId":  "20260603T121732Z-ca660974"
+                      },
+                      {
+                          "id":  "001-51",
+                          "title":  "PRODUCT 001-51",
+                          "image":  "assets/patterns/batch-001/product-051.png",
+                          "logId":  "20260603T121816Z-16ea16d5"
+                      },
+                      {
+                          "id":  "001-52",
+                          "title":  "PRODUCT 001-52",
+                          "image":  "assets/patterns/batch-001/product-052.png",
+                          "logId":  "20260603T123018Z-eaeb14a5"
+                      },
+                      {
+                          "id":  "001-53",
+                          "title":  "PRODUCT 001-53",
+                          "image":  "assets/patterns/batch-001/product-053.png",
+                          "logId":  "20260603T123100Z-b36e5390"
+                      },
+                      {
+                          "id":  "001-54",
+                          "title":  "PRODUCT 001-54",
+                          "image":  "assets/patterns/batch-001/product-054.png",
+                          "logId":  "20260603T123142Z-4d52ec54"
+                      },
+                      {
+                          "id":  "001-55",
+                          "title":  "PRODUCT 001-55",
+                          "image":  "assets/patterns/batch-001/product-055.png",
+                          "logId":  "20260603T123224Z-fa8bc66c"
+                      },
+                      {
+                          "id":  "001-56",
+                          "title":  "PRODUCT 001-56",
+                          "image":  "assets/patterns/batch-001/product-056.png",
+                          "logId":  "20260603T123308Z-8ffdddee"
+                      },
+                      {
+                          "id":  "001-57",
+                          "title":  "PRODUCT 001-57",
+                          "image":  "assets/patterns/batch-001/product-057.png",
+                          "logId":  "20260603T123351Z-1ad9e1c7"
+                      },
+                      {
+                          "id":  "001-58",
+                          "title":  "PRODUCT 001-58",
+                          "image":  "assets/patterns/batch-001/product-058.png",
+                          "logId":  "20260603T123434Z-9b956c3c"
+                      },
+                      {
+                          "id":  "001-59",
+                          "title":  "PRODUCT 001-59",
+                          "image":  "assets/patterns/batch-001/product-059.png",
+                          "logId":  "20260603T123518Z-18f7f201"
+                      },
+                      {
+                          "id":  "001-60",
+                          "title":  "PRODUCT 001-60",
+                          "image":  "assets/patterns/batch-001/product-060.png",
+                          "logId":  "20260603T123602Z-1563501a"
+                      },
+                      {
+                          "id":  "001-61",
+                          "title":  "PRODUCT 001-61",
+                          "image":  "assets/patterns/batch-001/product-061.png",
+                          "logId":  "20260603T123646Z-3db7e260"
+                      },
+                      {
+                          "id":  "001-62",
+                          "title":  "PRODUCT 001-62",
+                          "image":  "assets/patterns/batch-001/product-062.png",
+                          "logId":  "20260603T124303Z-dcb7dea8"
+                      },
+                      {
+                          "id":  "001-63",
+                          "title":  "PRODUCT 001-63",
+                          "image":  "assets/patterns/batch-001/product-063.png",
+                          "logId":  "20260603T124344Z-3287714c"
+                      },
+                      {
+                          "id":  "001-64",
+                          "title":  "PRODUCT 001-64",
+                          "image":  "assets/patterns/batch-001/product-064.png",
+                          "logId":  "20260603T124430Z-606ac80b"
+                      },
+                      {
+                          "id":  "001-65",
+                          "title":  "PRODUCT 001-65",
+                          "image":  "assets/patterns/batch-001/product-065.png",
+                          "logId":  "20260603T124513Z-a5d30682"
+                      },
+                      {
+                          "id":  "001-66",
+                          "title":  "PRODUCT 001-66",
+                          "image":  "assets/patterns/batch-001/product-066.png",
+                          "logId":  "20260603T124601Z-4295ea5d"
+                      },
+                      {
+                          "id":  "001-67",
+                          "title":  "PRODUCT 001-67",
+                          "image":  "assets/patterns/batch-001/product-067.png",
+                          "logId":  "20260603T124644Z-263757ab"
+                      },
+                      {
+                          "id":  "001-68",
+                          "title":  "PRODUCT 001-68",
+                          "image":  "assets/patterns/batch-001/product-068.png",
+                          "logId":  "20260603T124727Z-919618c1"
+                      },
+                      {
+                          "id":  "001-69",
+                          "title":  "PRODUCT 001-69",
+                          "image":  "assets/patterns/batch-001/product-069.png",
+                          "logId":  "20260603T124820Z-6843a14c"
+                      },
+                      {
+                          "id":  "001-70",
+                          "title":  "PRODUCT 001-70",
+                          "image":  "assets/patterns/batch-001/product-070.png",
+                          "logId":  "20260603T124903Z-45033182"
+                      },
+                      {
+                          "id":  "001-71",
+                          "title":  "PRODUCT 001-71",
+                          "image":  "assets/patterns/batch-001/product-071.png",
+                          "logId":  "20260603T124946Z-43b78367"
+                      },
+                      {
+                          "id":  "001-72",
+                          "title":  "PRODUCT 001-72",
+                          "image":  "assets/patterns/batch-001/product-072.png",
+                          "logId":  "20260603T125033Z-05c6d03e"
+                      },
+                      {
+                          "id":  "001-73",
+                          "title":  "PRODUCT 001-73",
+                          "image":  "assets/patterns/batch-001/product-073.png",
+                          "logId":  "20260603T125116Z-b39194f2"
+                      },
+                      {
+                          "id":  "001-74",
+                          "title":  "PRODUCT 001-74",
+                          "image":  "assets/patterns/batch-001/product-074.png",
+                          "logId":  "20260603T125159Z-f877b171"
+                      },
+                      {
+                          "id":  "001-75",
+                          "title":  "PRODUCT 001-75",
+                          "image":  "assets/patterns/batch-001/product-075.png",
+                          "logId":  "20260603T125242Z-fcf599a2"
+                      },
+                      {
+                          "id":  "001-76",
+                          "title":  "PRODUCT 001-76",
+                          "image":  "assets/patterns/batch-001/product-076.png",
+                          "logId":  "20260603T125325Z-b8ee2468"
+                      },
+                      {
+                          "id":  "001-77",
+                          "title":  "PRODUCT 001-77",
+                          "image":  "assets/patterns/batch-001/product-077.png",
+                          "logId":  "20260603T125408Z-d35c910f"
+                      },
+                      {
+                          "id":  "001-78",
+                          "title":  "PRODUCT 001-78",
+                          "image":  "assets/patterns/batch-001/product-078.png",
+                          "logId":  "20260603T125453Z-31b5dbc6"
+                      },
+                      {
+                          "id":  "001-79",
+                          "title":  "PRODUCT 001-79",
+                          "image":  "assets/patterns/batch-001/product-079.png",
+                          "logId":  "20260603T125535Z-e1fd3b44"
+                      },
+                      {
+                          "id":  "001-80",
+                          "title":  "PRODUCT 001-80",
+                          "image":  "assets/patterns/batch-001/product-080.png",
+                          "logId":  "20260603T125616Z-d5de92dd"
+                      },
+                      {
+                          "id":  "001-81",
+                          "title":  "PRODUCT 001-81",
+                          "image":  "assets/patterns/batch-001/product-081.png",
+                          "logId":  "20260603T125700Z-0e320a6e"
+                      },
+                      {
+                          "id":  "001-82",
+                          "title":  "PRODUCT 001-82",
+                          "image":  "assets/patterns/batch-001/product-082.png",
+                          "logId":  "20260603T125745Z-79adaf26"
+                      },
+                      {
+                          "id":  "001-83",
+                          "title":  "PRODUCT 001-83",
+                          "image":  "assets/patterns/batch-001/product-083.png",
+                          "logId":  "20260603T125827Z-180e3f9b"
+                      },
+                      {
+                          "id":  "001-84",
+                          "title":  "PRODUCT 001-84",
+                          "image":  "assets/patterns/batch-001/product-084.png",
+                          "logId":  "20260603T125912Z-1abdb3f2"
+                      },
+                      {
+                          "id":  "001-85",
+                          "title":  "PRODUCT 001-85",
+                          "image":  "assets/patterns/batch-001/product-085.png",
+                          "logId":  "20260603T125955Z-ffae4730"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-002",
+        "title":  "ПАРТИЯ 002",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-002.zip",
+        "declarationNumber":  "FP-002-2026",
+        "items":  [
+                      {
+                          "id":  "002-01",
+                          "title":  "PRODUCT 002-01",
+                          "image":  "assets/patterns/batch-002/product-001.png",
+                          "logId":  "20260603T130039Z-27862030"
+                      },
+                      {
+                          "id":  "002-02",
+                          "title":  "PRODUCT 002-02",
+                          "image":  "assets/patterns/batch-002/product-002.png",
+                          "logId":  "20260603T130121Z-8dbda23e"
+                      },
+                      {
+                          "id":  "002-03",
+                          "title":  "PRODUCT 002-03",
+                          "image":  "assets/patterns/batch-002/product-003.png",
+                          "logId":  "20260603T130202Z-a8d21b4a"
+                      },
+                      {
+                          "id":  "002-04",
+                          "title":  "PRODUCT 002-04",
+                          "image":  "assets/patterns/batch-002/product-004.png",
+                          "logId":  "20260603T130248Z-f0edc412"
+                      },
+                      {
+                          "id":  "002-05",
+                          "title":  "PRODUCT 002-05",
+                          "image":  "assets/patterns/batch-002/product-005.png",
+                          "logId":  "20260603T130332Z-9057f249"
+                      },
+                      {
+                          "id":  "002-06",
+                          "title":  "PRODUCT 002-06",
+                          "image":  "assets/patterns/batch-002/product-006.png",
+                          "logId":  "20260603T130415Z-baf05d99"
+                      },
+                      {
+                          "id":  "002-07",
+                          "title":  "PRODUCT 002-07",
+                          "image":  "assets/patterns/batch-002/product-007.png",
+                          "logId":  "20260603T130458Z-a8443786"
+                      },
+                      {
+                          "id":  "002-08",
+                          "title":  "PRODUCT 002-08",
+                          "image":  "assets/patterns/batch-002/product-008.png",
+                          "logId":  "20260603T130541Z-46234315"
+                      },
+                      {
+                          "id":  "002-09",
+                          "title":  "PRODUCT 002-09",
+                          "image":  "assets/patterns/batch-002/product-009.png",
+                          "logId":  "20260603T130624Z-dae8b7cc"
+                      },
+                      {
+                          "id":  "002-10",
+                          "title":  "PRODUCT 002-10",
+                          "image":  "assets/patterns/batch-002/product-010.png",
+                          "logId":  "20260603T130710Z-6340cf5d"
+                      },
+                      {
+                          "id":  "002-11",
+                          "title":  "PRODUCT 002-11",
+                          "image":  "assets/patterns/batch-002/product-011.png",
+                          "logId":  "20260603T130751Z-9a398ab5"
+                      },
+                      {
+                          "id":  "002-12",
+                          "title":  "PRODUCT 002-12",
+                          "image":  "assets/patterns/batch-002/product-012.png",
+                          "logId":  "20260603T130836Z-6ff0912a"
+                      },
+                      {
+                          "id":  "002-13",
+                          "title":  "PRODUCT 002-13",
+                          "image":  "assets/patterns/batch-002/product-013.png",
+                          "logId":  "20260603T130921Z-417ad865"
+                      },
+                      {
+                          "id":  "002-14",
+                          "title":  "PRODUCT 002-14",
+                          "image":  "assets/patterns/batch-002/product-014.png",
+                          "logId":  "20260603T131004Z-6201fc4a"
+                      },
+                      {
+                          "id":  "002-15",
+                          "title":  "PRODUCT 002-15",
+                          "image":  "assets/patterns/batch-002/product-015.png",
+                          "logId":  "20260603T131047Z-ab039ec6"
+                      },
+                      {
+                          "id":  "002-16",
+                          "title":  "PRODUCT 002-16",
+                          "image":  "assets/patterns/batch-002/product-016.png",
+                          "logId":  "20260603T131131Z-6def38f0"
+                      },
+                      {
+                          "id":  "002-17",
+                          "title":  "PRODUCT 002-17",
+                          "image":  "assets/patterns/batch-002/product-017.png",
+                          "logId":  "20260603T131215Z-56fcab7f"
+                      },
+                      {
+                          "id":  "002-18",
+                          "title":  "PRODUCT 002-18",
+                          "image":  "assets/patterns/batch-002/product-018.png",
+                          "logId":  "20260603T131258Z-5ac38645"
+                      },
+                      {
+                          "id":  "002-19",
+                          "title":  "PRODUCT 002-19",
+                          "image":  "assets/patterns/batch-002/product-019.png",
+                          "logId":  "20260603T131341Z-b08c6fce"
+                      },
+                      {
+                          "id":  "002-20",
+                          "title":  "PRODUCT 002-20",
+                          "image":  "assets/patterns/batch-002/product-020.png",
+                          "logId":  "20260603T131425Z-68d87751"
+                      },
+                      {
+                          "id":  "002-21",
+                          "title":  "PRODUCT 002-21",
+                          "image":  "assets/patterns/batch-002/product-021.png",
+                          "logId":  "20260603T131509Z-b68685c3"
+                      },
+                      {
+                          "id":  "002-22",
+                          "title":  "PRODUCT 002-22",
+                          "image":  "assets/patterns/batch-002/product-022.png",
+                          "logId":  "20260603T131553Z-a1d3f283"
+                      },
+                      {
+                          "id":  "002-23",
+                          "title":  "PRODUCT 002-23",
+                          "image":  "assets/patterns/batch-002/product-023.png",
+                          "logId":  "20260603T131639Z-d2b24bfe"
+                      },
+                      {
+                          "id":  "002-24",
+                          "title":  "PRODUCT 002-24",
+                          "image":  "assets/patterns/batch-002/product-024.png",
+                          "logId":  "20260603T131724Z-fdb7ca82"
+                      },
+                      {
+                          "id":  "002-25",
+                          "title":  "PRODUCT 002-25",
+                          "image":  "assets/patterns/batch-002/product-025.png",
+                          "logId":  "20260603T131806Z-bf212dab"
+                      },
+                      {
+                          "id":  "002-26",
+                          "title":  "PRODUCT 002-26",
+                          "image":  "assets/patterns/batch-002/product-026.png",
+                          "logId":  "20260603T131850Z-f3b138a0"
+                      },
+                      {
+                          "id":  "002-27",
+                          "title":  "PRODUCT 002-27",
+                          "image":  "assets/patterns/batch-002/product-027.png",
+                          "logId":  "20260603T131934Z-a9591a8d"
+                      },
+                      {
+                          "id":  "002-28",
+                          "title":  "PRODUCT 002-28",
+                          "image":  "assets/patterns/batch-002/product-028.png",
+                          "logId":  "20260603T132018Z-51d8fddf"
+                      },
+                      {
+                          "id":  "002-29",
+                          "title":  "PRODUCT 002-29",
+                          "image":  "assets/patterns/batch-002/product-029.png",
+                          "logId":  "20260603T132101Z-d202741b"
+                      },
+                      {
+                          "id":  "002-30",
+                          "title":  "PRODUCT 002-30",
+                          "image":  "assets/patterns/batch-002/product-030.png",
+                          "logId":  "20260603T132146Z-dff1e65e"
+                      },
+                      {
+                          "id":  "002-31",
+                          "title":  "PRODUCT 002-31",
+                          "image":  "assets/patterns/batch-002/product-031.png",
+                          "logId":  "20260603T132229Z-9b9437fb"
+                      },
+                      {
+                          "id":  "002-32",
+                          "title":  "PRODUCT 002-32",
+                          "image":  "assets/patterns/batch-002/product-032.png",
+                          "logId":  "20260603T132312Z-9e47e714"
+                      },
+                      {
+                          "id":  "002-33",
+                          "title":  "PRODUCT 002-33",
+                          "image":  "assets/patterns/batch-002/product-033.png",
+                          "logId":  "20260603T132354Z-d865725c"
+                      },
+                      {
+                          "id":  "002-34",
+                          "title":  "PRODUCT 002-34",
+                          "image":  "assets/patterns/batch-002/product-034.png",
+                          "logId":  "20260603T132440Z-761957a6"
+                      },
+                      {
+                          "id":  "002-35",
+                          "title":  "PRODUCT 002-35",
+                          "image":  "assets/patterns/batch-002/product-035.png",
+                          "logId":  "20260603T132523Z-b685fc1e"
+                      },
+                      {
+                          "id":  "002-36",
+                          "title":  "PRODUCT 002-36",
+                          "image":  "assets/patterns/batch-002/product-036.png",
+                          "logId":  "20260603T132607Z-6e08a298"
+                      },
+                      {
+                          "id":  "002-37",
+                          "title":  "PRODUCT 002-37",
+                          "image":  "assets/patterns/batch-002/product-037.png",
+                          "logId":  "20260603T132648Z-39d0db66"
+                      },
+                      {
+                          "id":  "002-38",
+                          "title":  "PRODUCT 002-38",
+                          "image":  "assets/patterns/batch-002/product-038.png",
+                          "logId":  "20260603T132731Z-3082c97c"
+                      },
+                      {
+                          "id":  "002-39",
+                          "title":  "PRODUCT 002-39",
+                          "image":  "assets/patterns/batch-002/product-039.png",
+                          "logId":  "20260603T132813Z-fffcd22c"
+                      },
+                      {
+                          "id":  "002-40",
+                          "title":  "PRODUCT 002-40",
+                          "image":  "assets/patterns/batch-002/product-040.png",
+                          "logId":  "20260603T132856Z-fe830bec"
+                      },
+                      {
+                          "id":  "002-41",
+                          "title":  "PRODUCT 002-41",
+                          "image":  "assets/patterns/batch-002/product-041.png",
+                          "logId":  "20260603T132943Z-6a94a28a"
+                      },
+                      {
+                          "id":  "002-42",
+                          "title":  "PRODUCT 002-42",
+                          "image":  "assets/patterns/batch-002/product-042.png",
+                          "logId":  "20260603T133027Z-602edbf2"
+                      },
+                      {
+                          "id":  "002-43",
+                          "title":  "PRODUCT 002-43",
+                          "image":  "assets/patterns/batch-002/product-043.png",
+                          "logId":  "20260603T133111Z-8c5dba0d"
+                      },
+                      {
+                          "id":  "002-44",
+                          "title":  "PRODUCT 002-44",
+                          "image":  "assets/patterns/batch-002/product-044.png",
+                          "logId":  "20260603T133155Z-066acc50"
+                      },
+                      {
+                          "id":  "002-45",
+                          "title":  "PRODUCT 002-45",
+                          "image":  "assets/patterns/batch-002/product-045.png",
+                          "logId":  "20260603T133238Z-b8c8cecd"
+                      },
+                      {
+                          "id":  "002-46",
+                          "title":  "PRODUCT 002-46",
+                          "image":  "assets/patterns/batch-002/product-046.png",
+                          "logId":  "20260603T133322Z-5906b290"
+                      },
+                      {
+                          "id":  "002-47",
+                          "title":  "PRODUCT 002-47",
+                          "image":  "assets/patterns/batch-002/product-047.png",
+                          "logId":  "20260603T134042Z-12c4949f"
+                      },
+                      {
+                          "id":  "002-48",
+                          "title":  "PRODUCT 002-48",
+                          "image":  "assets/patterns/batch-002/product-048.png",
+                          "logId":  "20260603T134124Z-b7c42fd7"
+                      },
+                      {
+                          "id":  "002-49",
+                          "title":  "PRODUCT 002-49",
+                          "image":  "assets/patterns/batch-002/product-049.png",
+                          "logId":  "20260603T134208Z-f3d83473"
+                      },
+                      {
+                          "id":  "002-50",
+                          "title":  "PRODUCT 002-50",
+                          "image":  "assets/patterns/batch-002/product-050.png",
+                          "logId":  "20260603T134251Z-51470ee8"
+                      },
+                      {
+                          "id":  "002-51",
+                          "title":  "PRODUCT 002-51",
+                          "image":  "assets/patterns/batch-002/product-051.png",
+                          "logId":  "20260603T134335Z-f4168e2d"
+                      },
+                      {
+                          "id":  "002-52",
+                          "title":  "PRODUCT 002-52",
+                          "image":  "assets/patterns/batch-002/product-052.png",
+                          "logId":  "20260603T134419Z-54ac85d3"
+                      },
+                      {
+                          "id":  "002-53",
+                          "title":  "PRODUCT 002-53",
+                          "image":  "assets/patterns/batch-002/product-053.png",
+                          "logId":  "20260603T134502Z-a2e3645d"
+                      },
+                      {
+                          "id":  "002-54",
+                          "title":  "PRODUCT 002-54",
+                          "image":  "assets/patterns/batch-002/product-054.png",
+                          "logId":  "20260603T134544Z-b92f320c"
+                      },
+                      {
+                          "id":  "002-55",
+                          "title":  "PRODUCT 002-55",
+                          "image":  "assets/patterns/batch-002/product-055.png",
+                          "logId":  "20260603T134628Z-541bde2b"
+                      },
+                      {
+                          "id":  "002-56",
+                          "title":  "PRODUCT 002-56",
+                          "image":  "assets/patterns/batch-002/product-056.png",
+                          "logId":  "20260603T134711Z-aa5826d9"
+                      },
+                      {
+                          "id":  "002-57",
+                          "title":  "PRODUCT 002-57",
+                          "image":  "assets/patterns/batch-002/product-057.png",
+                          "logId":  "20260603T135435Z-70d4ff40"
+                      },
+                      {
+                          "id":  "002-58",
+                          "title":  "PRODUCT 002-58",
+                          "image":  "assets/patterns/batch-002/product-058.png",
+                          "logId":  "20260603T135516Z-8e1f8b15"
+                      },
+                      {
+                          "id":  "002-59",
+                          "title":  "PRODUCT 002-59",
+                          "image":  "assets/patterns/batch-002/product-059.png",
+                          "logId":  "20260603T135559Z-f9418880"
+                      },
+                      {
+                          "id":  "002-60",
+                          "title":  "PRODUCT 002-60",
+                          "image":  "assets/patterns/batch-002/product-060.png",
+                          "logId":  "20260603T135644Z-14ed2872"
+                      },
+                      {
+                          "id":  "002-61",
+                          "title":  "PRODUCT 002-61",
+                          "image":  "assets/patterns/batch-002/product-061.png",
+                          "logId":  "20260603T135729Z-37b32538"
+                      },
+                      {
+                          "id":  "002-62",
+                          "title":  "PRODUCT 002-62",
+                          "image":  "assets/patterns/batch-002/product-062.png",
+                          "logId":  "20260603T141410Z-bdb5d4b7"
+                      },
+                      {
+                          "id":  "002-63",
+                          "title":  "PRODUCT 002-63",
+                          "image":  "assets/patterns/batch-002/product-063.png",
+                          "logId":  "20260603T141451Z-21dd315c"
+                      },
+                      {
+                          "id":  "002-64",
+                          "title":  "PRODUCT 002-64",
+                          "image":  "assets/patterns/batch-002/product-064.png",
+                          "logId":  "20260603T141536Z-e486bb36"
+                      },
+                      {
+                          "id":  "002-65",
+                          "title":  "PRODUCT 002-65",
+                          "image":  "assets/patterns/batch-002/product-065.png",
+                          "logId":  "20260603T141619Z-6c78fb2d"
+                      },
+                      {
+                          "id":  "002-66",
+                          "title":  "PRODUCT 002-66",
+                          "image":  "assets/patterns/batch-002/product-066.png",
+                          "logId":  "20260603T141702Z-b4bc7e66"
+                      },
+                      {
+                          "id":  "002-67",
+                          "title":  "PRODUCT 002-67",
+                          "image":  "assets/patterns/batch-002/product-067.png",
+                          "logId":  "20260603T141745Z-cea2c1ec"
+                      },
+                      {
+                          "id":  "002-68",
+                          "title":  "PRODUCT 002-68",
+                          "image":  "assets/patterns/batch-002/product-068.png",
+                          "logId":  "20260603T141829Z-327f8a56"
+                      },
+                      {
+                          "id":  "002-69",
+                          "title":  "PRODUCT 002-69",
+                          "image":  "assets/patterns/batch-002/product-069.png",
+                          "logId":  "20260603T141912Z-e463bf8e"
+                      },
+                      {
+                          "id":  "002-70",
+                          "title":  "PRODUCT 002-70",
+                          "image":  "assets/patterns/batch-002/product-070.png",
+                          "logId":  "20260603T141956Z-e0bf6b1f"
+                      },
+                      {
+                          "id":  "002-71",
+                          "title":  "PRODUCT 002-71",
+                          "image":  "assets/patterns/batch-002/product-071.png",
+                          "logId":  "20260603T142038Z-52c57b36"
+                      },
+                      {
+                          "id":  "002-72",
+                          "title":  "PRODUCT 002-72",
+                          "image":  "assets/patterns/batch-002/product-072.png",
+                          "logId":  "20260603T142123Z-3834077e"
+                      },
+                      {
+                          "id":  "002-73",
+                          "title":  "PRODUCT 002-73",
+                          "image":  "assets/patterns/batch-002/product-073.png",
+                          "logId":  "20260603T142205Z-eb594be6"
+                      },
+                      {
+                          "id":  "002-74",
+                          "title":  "PRODUCT 002-74",
+                          "image":  "assets/patterns/batch-002/product-074.png",
+                          "logId":  "20260603T142248Z-62296fe7"
+                      },
+                      {
+                          "id":  "002-75",
+                          "title":  "PRODUCT 002-75",
+                          "image":  "assets/patterns/batch-002/product-075.png",
+                          "logId":  "20260603T142330Z-d238b74b"
+                      },
+                      {
+                          "id":  "002-76",
+                          "title":  "PRODUCT 002-76",
+                          "image":  "assets/patterns/batch-002/product-076.png",
+                          "logId":  "20260603T142413Z-21b4d391"
+                      },
+                      {
+                          "id":  "002-77",
+                          "title":  "PRODUCT 002-77",
+                          "image":  "assets/patterns/batch-002/product-077.png",
+                          "logId":  "20260603T142455Z-e1edc0bc"
+                      },
+                      {
+                          "id":  "002-78",
+                          "title":  "PRODUCT 002-78",
+                          "image":  "assets/patterns/batch-002/product-078.png",
+                          "logId":  "20260603T142539Z-446a61a9"
+                      },
+                      {
+                          "id":  "002-79",
+                          "title":  "PRODUCT 002-79",
+                          "image":  "assets/patterns/batch-002/product-079.png",
+                          "logId":  "20260603T142621Z-6da64a76"
+                      },
+                      {
+                          "id":  "002-80",
+                          "title":  "PRODUCT 002-80",
+                          "image":  "assets/patterns/batch-002/product-080.png",
+                          "logId":  "20260603T142704Z-d59ae402"
+                      },
+                      {
+                          "id":  "002-81",
+                          "title":  "PRODUCT 002-81",
+                          "image":  "assets/patterns/batch-002/product-081.png",
+                          "logId":  "20260603T142750Z-a0435c17"
+                      },
+                      {
+                          "id":  "002-82",
+                          "title":  "PRODUCT 002-82",
+                          "image":  "assets/patterns/batch-002/product-082.png",
+                          "logId":  "20260603T142834Z-2792af86"
+                      },
+                      {
+                          "id":  "002-83",
+                          "title":  "PRODUCT 002-83",
+                          "image":  "assets/patterns/batch-002/product-083.png",
+                          "logId":  "20260603T142917Z-9c2bd7be"
+                      },
+                      {
+                          "id":  "002-84",
+                          "title":  "PRODUCT 002-84",
+                          "image":  "assets/patterns/batch-002/product-084.png",
+                          "logId":  "20260603T142959Z-be7d40d1"
+                      },
+                      {
+                          "id":  "002-85",
+                          "title":  "PRODUCT 002-85",
+                          "image":  "assets/patterns/batch-002/product-085.png",
+                          "logId":  "20260603T143044Z-b04f0e13"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-003",
+        "title":  "ПАРТИЯ 003",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-003.zip",
+        "declarationNumber":  "FP-003-2026",
+        "items":  [
+                      {
+                          "id":  "003-01",
+                          "title":  "PRODUCT 003-01",
+                          "image":  "assets/patterns/batch-003/product-001.png",
+                          "logId":  "20260603T143126Z-9a41a840"
+                      },
+                      {
+                          "id":  "003-02",
+                          "title":  "PRODUCT 003-02",
+                          "image":  "assets/patterns/batch-003/product-002.png",
+                          "logId":  "20260603T143209Z-62310f47"
+                      },
+                      {
+                          "id":  "003-03",
+                          "title":  "PRODUCT 003-03",
+                          "image":  "assets/patterns/batch-003/product-003.png",
+                          "logId":  "20260603T143251Z-eea56089"
+                      },
+                      {
+                          "id":  "003-04",
+                          "title":  "PRODUCT 003-04",
+                          "image":  "assets/patterns/batch-003/product-004.png",
+                          "logId":  "20260603T143334Z-d18b497f"
+                      },
+                      {
+                          "id":  "003-05",
+                          "title":  "PRODUCT 003-05",
+                          "image":  "assets/patterns/batch-003/product-005.png",
+                          "logId":  "20260603T143417Z-39f65684"
+                      },
+                      {
+                          "id":  "003-06",
+                          "title":  "PRODUCT 003-06",
+                          "image":  "assets/patterns/batch-003/product-006.png",
+                          "logId":  "20260603T143500Z-6e9ab38d"
+                      },
+                      {
+                          "id":  "003-07",
+                          "title":  "PRODUCT 003-07",
+                          "image":  "assets/patterns/batch-003/product-007.png",
+                          "logId":  "20260603T143542Z-23c6512c"
+                      },
+                      {
+                          "id":  "003-08",
+                          "title":  "PRODUCT 003-08",
+                          "image":  "assets/patterns/batch-003/product-008.png",
+                          "logId":  "20260603T143624Z-8b558a2d"
+                      },
+                      {
+                          "id":  "003-09",
+                          "title":  "PRODUCT 003-09",
+                          "image":  "assets/patterns/batch-003/product-009.png",
+                          "logId":  "20260603T143706Z-719beb62"
+                      },
+                      {
+                          "id":  "003-10",
+                          "title":  "PRODUCT 003-10",
+                          "image":  "assets/patterns/batch-003/product-010.png",
+                          "logId":  "20260603T143749Z-01c09db3"
+                      },
+                      {
+                          "id":  "003-11",
+                          "title":  "PRODUCT 003-11",
+                          "image":  "assets/patterns/batch-003/product-011.png",
+                          "logId":  "20260603T143833Z-07405ad9"
+                      },
+                      {
+                          "id":  "003-12",
+                          "title":  "PRODUCT 003-12",
+                          "image":  "assets/patterns/batch-003/product-012.png",
+                          "logId":  "20260603T143915Z-d14bd4a3"
+                      },
+                      {
+                          "id":  "003-13",
+                          "title":  "PRODUCT 003-13",
+                          "image":  "assets/patterns/batch-003/product-013.png",
+                          "logId":  "20260603T143959Z-44ef2a45"
+                      },
+                      {
+                          "id":  "003-14",
+                          "title":  "PRODUCT 003-14",
+                          "image":  "assets/patterns/batch-003/product-014.png",
+                          "logId":  "20260603T144041Z-b06be17c"
+                      },
+                      {
+                          "id":  "003-15",
+                          "title":  "PRODUCT 003-15",
+                          "image":  "assets/patterns/batch-003/product-015.png",
+                          "logId":  "20260603T144123Z-700c6346"
+                      },
+                      {
+                          "id":  "003-16",
+                          "title":  "PRODUCT 003-16",
+                          "image":  "assets/patterns/batch-003/product-016.png",
+                          "logId":  "20260603T144207Z-bb10baa2"
+                      },
+                      {
+                          "id":  "003-17",
+                          "title":  "PRODUCT 003-17",
+                          "image":  "assets/patterns/batch-003/product-017.png",
+                          "logId":  "20260603T144249Z-711be09c"
+                      },
+                      {
+                          "id":  "003-18",
+                          "title":  "PRODUCT 003-18",
+                          "image":  "assets/patterns/batch-003/product-018.png",
+                          "logId":  "20260603T144332Z-59ad931c"
+                      },
+                      {
+                          "id":  "003-19",
+                          "title":  "PRODUCT 003-19",
+                          "image":  "assets/patterns/batch-003/product-019.png",
+                          "logId":  "20260603T144416Z-8dd1c5e9"
+                      },
+                      {
+                          "id":  "003-20",
+                          "title":  "PRODUCT 003-20",
+                          "image":  "assets/patterns/batch-003/product-020.png",
+                          "logId":  "20260603T144459Z-7fcdf27b"
+                      },
+                      {
+                          "id":  "003-21",
+                          "title":  "PRODUCT 003-21",
+                          "image":  "assets/patterns/batch-003/product-021.png",
+                          "logId":  "20260603T144541Z-9e8e0995"
+                      },
+                      {
+                          "id":  "003-22",
+                          "title":  "PRODUCT 003-22",
+                          "image":  "assets/patterns/batch-003/product-022.png",
+                          "logId":  "20260603T144624Z-c694b3d2"
+                      },
+                      {
+                          "id":  "003-23",
+                          "title":  "PRODUCT 003-23",
+                          "image":  "assets/patterns/batch-003/product-023.png",
+                          "logId":  "20260603T144707Z-7d3d39e4"
+                      },
+                      {
+                          "id":  "003-24",
+                          "title":  "PRODUCT 003-24",
+                          "image":  "assets/patterns/batch-003/product-024.png",
+                          "logId":  "20260603T144751Z-6f2eccac"
+                      },
+                      {
+                          "id":  "003-25",
+                          "title":  "PRODUCT 003-25",
+                          "image":  "assets/patterns/batch-003/product-025.png",
+                          "logId":  "20260603T144834Z-cffd33ba"
+                      },
+                      {
+                          "id":  "003-26",
+                          "title":  "PRODUCT 003-26",
+                          "image":  "assets/patterns/batch-003/product-026.png",
+                          "logId":  "20260603T144917Z-c17727e3"
+                      },
+                      {
+                          "id":  "003-27",
+                          "title":  "PRODUCT 003-27",
+                          "image":  "assets/patterns/batch-003/product-027.png",
+                          "logId":  "20260603T144958Z-75204690"
+                      },
+                      {
+                          "id":  "003-28",
+                          "title":  "PRODUCT 003-28",
+                          "image":  "assets/patterns/batch-003/product-028.png",
+                          "logId":  "20260603T145039Z-5a5ca7ad"
+                      },
+                      {
+                          "id":  "003-29",
+                          "title":  "PRODUCT 003-29",
+                          "image":  "assets/patterns/batch-003/product-029.png",
+                          "logId":  "20260603T145122Z-0c73f4bd"
+                      },
+                      {
+                          "id":  "003-30",
+                          "title":  "PRODUCT 003-30",
+                          "image":  "assets/patterns/batch-003/product-030.png",
+                          "logId":  "20260603T145205Z-adfa436f"
+                      },
+                      {
+                          "id":  "003-31",
+                          "title":  "PRODUCT 003-31",
+                          "image":  "assets/patterns/batch-003/product-031.png",
+                          "logId":  "20260603T145247Z-36aeddd2"
+                      },
+                      {
+                          "id":  "003-32",
+                          "title":  "PRODUCT 003-32",
+                          "image":  "assets/patterns/batch-003/product-032.png",
+                          "logId":  "20260603T145330Z-a37d3eed"
+                      },
+                      {
+                          "id":  "003-33",
+                          "title":  "PRODUCT 003-33",
+                          "image":  "assets/patterns/batch-003/product-033.png",
+                          "logId":  "20260603T145413Z-17161ebc"
+                      },
+                      {
+                          "id":  "003-34",
+                          "title":  "PRODUCT 003-34",
+                          "image":  "assets/patterns/batch-003/product-034.png",
+                          "logId":  "20260603T145458Z-9abc8d8b"
+                      },
+                      {
+                          "id":  "003-35",
+                          "title":  "PRODUCT 003-35",
+                          "image":  "assets/patterns/batch-003/product-035.png",
+                          "logId":  "20260603T145540Z-8fec6ef2"
+                      },
+                      {
+                          "id":  "003-36",
+                          "title":  "PRODUCT 003-36",
+                          "image":  "assets/patterns/batch-003/product-036.png",
+                          "logId":  "20260603T145624Z-28b82571"
+                      },
+                      {
+                          "id":  "003-37",
+                          "title":  "PRODUCT 003-37",
+                          "image":  "assets/patterns/batch-003/product-037.png",
+                          "logId":  "20260603T145707Z-fe33321e"
+                      },
+                      {
+                          "id":  "003-38",
+                          "title":  "PRODUCT 003-38",
+                          "image":  "assets/patterns/batch-003/product-038.png",
+                          "logId":  "20260603T145749Z-6978af14"
+                      },
+                      {
+                          "id":  "003-39",
+                          "title":  "PRODUCT 003-39",
+                          "image":  "assets/patterns/batch-003/product-039.png",
+                          "logId":  "20260603T145838Z-cb7fe28a"
+                      },
+                      {
+                          "id":  "003-40",
+                          "title":  "PRODUCT 003-40",
+                          "image":  "assets/patterns/batch-003/product-040.png",
+                          "logId":  "20260603T145920Z-c859ae01"
+                      },
+                      {
+                          "id":  "003-41",
+                          "title":  "PRODUCT 003-41",
+                          "image":  "assets/patterns/batch-003/product-041.png",
+                          "logId":  "20260603T150003Z-3060e5ae"
+                      },
+                      {
+                          "id":  "003-42",
+                          "title":  "PRODUCT 003-42",
+                          "image":  "assets/patterns/batch-003/product-042.png",
+                          "logId":  "20260603T150049Z-7329367b"
+                      },
+                      {
+                          "id":  "003-43",
+                          "title":  "PRODUCT 003-43",
+                          "image":  "assets/patterns/batch-003/product-043.png",
+                          "logId":  "20260603T150134Z-2a0fd878"
+                      },
+                      {
+                          "id":  "003-44",
+                          "title":  "PRODUCT 003-44",
+                          "image":  "assets/patterns/batch-003/product-044.png",
+                          "logId":  "20260603T150216Z-4d8140e3"
+                      },
+                      {
+                          "id":  "003-45",
+                          "title":  "PRODUCT 003-45",
+                          "image":  "assets/patterns/batch-003/product-045.png",
+                          "logId":  "20260603T150301Z-a7e81c32"
+                      },
+                      {
+                          "id":  "003-46",
+                          "title":  "PRODUCT 003-46",
+                          "image":  "assets/patterns/batch-003/product-046.png",
+                          "logId":  "20260603T150344Z-83d7a6da"
+                      },
+                      {
+                          "id":  "003-47",
+                          "title":  "PRODUCT 003-47",
+                          "image":  "assets/patterns/batch-003/product-047.png",
+                          "logId":  "20260603T150428Z-0d4be577"
+                      },
+                      {
+                          "id":  "003-48",
+                          "title":  "PRODUCT 003-48",
+                          "image":  "assets/patterns/batch-003/product-048.png",
+                          "logId":  "20260603T150510Z-cbd23de8"
+                      },
+                      {
+                          "id":  "003-49",
+                          "title":  "PRODUCT 003-49",
+                          "image":  "assets/patterns/batch-003/product-049.png",
+                          "logId":  "20260603T150552Z-f472b636"
+                      },
+                      {
+                          "id":  "003-50",
+                          "title":  "PRODUCT 003-50",
+                          "image":  "assets/patterns/batch-003/product-050.png",
+                          "logId":  "20260603T150636Z-87ae842a"
+                      },
+                      {
+                          "id":  "003-51",
+                          "title":  "PRODUCT 003-51",
+                          "image":  "assets/patterns/batch-003/product-051.png",
+                          "logId":  "20260603T150719Z-a0125b3c"
+                      },
+                      {
+                          "id":  "003-52",
+                          "title":  "PRODUCT 003-52",
+                          "image":  "assets/patterns/batch-003/product-052.png",
+                          "logId":  "20260603T150806Z-e71589f4"
+                      },
+                      {
+                          "id":  "003-53",
+                          "title":  "PRODUCT 003-53",
+                          "image":  "assets/patterns/batch-003/product-053.png",
+                          "logId":  "20260603T150849Z-7968dd2a"
+                      },
+                      {
+                          "id":  "003-54",
+                          "title":  "PRODUCT 003-54",
+                          "image":  "assets/patterns/batch-003/product-054.png",
+                          "logId":  "20260603T150931Z-53c65f37"
+                      },
+                      {
+                          "id":  "003-55",
+                          "title":  "PRODUCT 003-55",
+                          "image":  "assets/patterns/batch-003/product-055.png",
+                          "logId":  "20260603T151012Z-597b0018"
+                      },
+                      {
+                          "id":  "003-56",
+                          "title":  "PRODUCT 003-56",
+                          "image":  "assets/patterns/batch-003/product-056.png",
+                          "logId":  "20260603T151057Z-b8a365d1"
+                      },
+                      {
+                          "id":  "003-57",
+                          "title":  "PRODUCT 003-57",
+                          "image":  "assets/patterns/batch-003/product-057.png",
+                          "logId":  "20260603T151141Z-9298330d"
+                      },
+                      {
+                          "id":  "003-58",
+                          "title":  "PRODUCT 003-58",
+                          "image":  "assets/patterns/batch-003/product-058.png",
+                          "logId":  "20260603T151224Z-e92b47a1"
+                      },
+                      {
+                          "id":  "003-59",
+                          "title":  "PRODUCT 003-59",
+                          "image":  "assets/patterns/batch-003/product-059.png",
+                          "logId":  "20260603T151311Z-92fcffbe"
+                      },
+                      {
+                          "id":  "003-60",
+                          "title":  "PRODUCT 003-60",
+                          "image":  "assets/patterns/batch-003/product-060.png",
+                          "logId":  "20260603T151356Z-ef1843f2"
+                      },
+                      {
+                          "id":  "003-61",
+                          "title":  "PRODUCT 003-61",
+                          "image":  "assets/patterns/batch-003/product-061.png",
+                          "logId":  "20260603T151438Z-5505abb2"
+                      },
+                      {
+                          "id":  "003-62",
+                          "title":  "PRODUCT 003-62",
+                          "image":  "assets/patterns/batch-003/product-062.png",
+                          "logId":  "20260603T173552Z-74c37a2a"
+                      },
+                      {
+                          "id":  "003-63",
+                          "title":  "PRODUCT 003-63",
+                          "image":  "assets/patterns/batch-003/product-063.png",
+                          "logId":  "20260603T173639Z-9b59834b"
+                      },
+                      {
+                          "id":  "003-64",
+                          "title":  "PRODUCT 003-64",
+                          "image":  "assets/patterns/batch-003/product-064.png",
+                          "logId":  "20260603T173722Z-12c4bd7a"
+                      },
+                      {
+                          "id":  "003-65",
+                          "title":  "PRODUCT 003-65",
+                          "image":  "assets/patterns/batch-003/product-065.png",
+                          "logId":  "20260603T173806Z-90bdbd76"
+                      },
+                      {
+                          "id":  "003-66",
+                          "title":  "PRODUCT 003-66",
+                          "image":  "assets/patterns/batch-003/product-066.png",
+                          "logId":  "20260603T173852Z-86e920de"
+                      },
+                      {
+                          "id":  "003-67",
+                          "title":  "PRODUCT 003-67",
+                          "image":  "assets/patterns/batch-003/product-067.png",
+                          "logId":  "20260603T173935Z-58451fe3"
+                      },
+                      {
+                          "id":  "003-68",
+                          "title":  "PRODUCT 003-68",
+                          "image":  "assets/patterns/batch-003/product-068.png",
+                          "logId":  "20260603T174017Z-f487dc4d"
+                      },
+                      {
+                          "id":  "003-69",
+                          "title":  "PRODUCT 003-69",
+                          "image":  "assets/patterns/batch-003/product-069.png",
+                          "logId":  "20260603T174101Z-997b9307"
+                      },
+                      {
+                          "id":  "003-70",
+                          "title":  "PRODUCT 003-70",
+                          "image":  "assets/patterns/batch-003/product-070.png",
+                          "logId":  "20260603T174145Z-d8eadb79"
+                      },
+                      {
+                          "id":  "003-71",
+                          "title":  "PRODUCT 003-71",
+                          "image":  "assets/patterns/batch-003/product-071.png",
+                          "logId":  "20260603T174233Z-55d1f5cb"
+                      },
+                      {
+                          "id":  "003-72",
+                          "title":  "PRODUCT 003-72",
+                          "image":  "assets/patterns/batch-003/product-072.png",
+                          "logId":  "20260603T174319Z-abbd711d"
+                      },
+                      {
+                          "id":  "003-73",
+                          "title":  "PRODUCT 003-73",
+                          "image":  "assets/patterns/batch-003/product-073.png",
+                          "logId":  "20260603T174405Z-cbe7eb1e"
+                      },
+                      {
+                          "id":  "003-74",
+                          "title":  "PRODUCT 003-74",
+                          "image":  "assets/patterns/batch-003/product-074.png",
+                          "logId":  "20260603T174449Z-29f4edf2"
+                      },
+                      {
+                          "id":  "003-75",
+                          "title":  "PRODUCT 003-75",
+                          "image":  "assets/patterns/batch-003/product-075.png",
+                          "logId":  "20260603T174536Z-77bb6a1e"
+                      },
+                      {
+                          "id":  "003-76",
+                          "title":  "PRODUCT 003-76",
+                          "image":  "assets/patterns/batch-003/product-076.png",
+                          "logId":  "20260603T174624Z-5f8fd7d6"
+                      },
+                      {
+                          "id":  "003-77",
+                          "title":  "PRODUCT 003-77",
+                          "image":  "assets/patterns/batch-003/product-077.png",
+                          "logId":  "20260603T174712Z-068a63e8"
+                      },
+                      {
+                          "id":  "003-78",
+                          "title":  "PRODUCT 003-78",
+                          "image":  "assets/patterns/batch-003/product-078.png",
+                          "logId":  "20260603T174802Z-1936daab"
+                      },
+                      {
+                          "id":  "003-79",
+                          "title":  "PRODUCT 003-79",
+                          "image":  "assets/patterns/batch-003/product-079.png",
+                          "logId":  "20260603T174852Z-fce9edc9"
+                      },
+                      {
+                          "id":  "003-80",
+                          "title":  "PRODUCT 003-80",
+                          "image":  "assets/patterns/batch-003/product-080.png",
+                          "logId":  "20260603T174942Z-d6805bd9"
+                      },
+                      {
+                          "id":  "003-81",
+                          "title":  "PRODUCT 003-81",
+                          "image":  "assets/patterns/batch-003/product-081.png",
+                          "logId":  "20260603T175029Z-0d4694b0"
+                      },
+                      {
+                          "id":  "003-82",
+                          "title":  "PRODUCT 003-82",
+                          "image":  "assets/patterns/batch-003/product-082.png",
+                          "logId":  "20260603T175118Z-d7c32710"
+                      },
+                      {
+                          "id":  "003-83",
+                          "title":  "PRODUCT 003-83",
+                          "image":  "assets/patterns/batch-003/product-083.png",
+                          "logId":  "20260603T175206Z-d2dad411"
+                      },
+                      {
+                          "id":  "003-84",
+                          "title":  "PRODUCT 003-84",
+                          "image":  "assets/patterns/batch-003/product-084.png",
+                          "logId":  "20260603T175258Z-e8d7edcf"
+                      },
+                      {
+                          "id":  "003-85",
+                          "title":  "PRODUCT 003-85",
+                          "image":  "assets/patterns/batch-003/product-085.png",
+                          "logId":  "20260603T175348Z-8d75b7da"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-004",
+        "title":  "ПАРТИЯ 004",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-004.zip",
+        "declarationNumber":  "FP-004-2026",
+        "items":  [
+                      {
+                          "id":  "004-01",
+                          "title":  "PRODUCT 004-01",
+                          "image":  "assets/patterns/batch-004/product-001.png",
+                          "logId":  "20260603T175436Z-8bc89fb7"
+                      },
+                      {
+                          "id":  "004-02",
+                          "title":  "PRODUCT 004-02",
+                          "image":  "assets/patterns/batch-004/product-002.png",
+                          "logId":  "20260603T175522Z-4e9cd1e7"
+                      },
+                      {
+                          "id":  "004-03",
+                          "title":  "PRODUCT 004-03",
+                          "image":  "assets/patterns/batch-004/product-003.png",
+                          "logId":  "20260603T175612Z-da7708bb"
+                      },
+                      {
+                          "id":  "004-04",
+                          "title":  "PRODUCT 004-04",
+                          "image":  "assets/patterns/batch-004/product-004.png",
+                          "logId":  "20260603T175702Z-3c765c13"
+                      },
+                      {
+                          "id":  "004-05",
+                          "title":  "PRODUCT 004-05",
+                          "image":  "assets/patterns/batch-004/product-005.png",
+                          "logId":  "20260603T175752Z-63a17498"
+                      },
+                      {
+                          "id":  "004-06",
+                          "title":  "PRODUCT 004-06",
+                          "image":  "assets/patterns/batch-004/product-006.png",
+                          "logId":  "20260603T175845Z-d29b6c44"
+                      },
+                      {
+                          "id":  "004-07",
+                          "title":  "PRODUCT 004-07",
+                          "image":  "assets/patterns/batch-004/product-007.png",
+                          "logId":  "20260603T175934Z-4ef5d7a7"
+                      },
+                      {
+                          "id":  "004-08",
+                          "title":  "PRODUCT 004-08",
+                          "image":  "assets/patterns/batch-004/product-008.png",
+                          "logId":  "20260603T180022Z-90df834e"
+                      },
+                      {
+                          "id":  "004-09",
+                          "title":  "PRODUCT 004-09",
+                          "image":  "assets/patterns/batch-004/product-009.png",
+                          "logId":  "20260603T180111Z-0ffb5249"
+                      },
+                      {
+                          "id":  "004-10",
+                          "title":  "PRODUCT 004-10",
+                          "image":  "assets/patterns/batch-004/product-010.png",
+                          "logId":  "20260603T180158Z-db2c740c"
+                      },
+                      {
+                          "id":  "004-11",
+                          "title":  "PRODUCT 004-11",
+                          "image":  "assets/patterns/batch-004/product-011.png",
+                          "logId":  "20260603T180246Z-31b51a92"
+                      },
+                      {
+                          "id":  "004-12",
+                          "title":  "PRODUCT 004-12",
+                          "image":  "assets/patterns/batch-004/product-012.png",
+                          "logId":  "20260603T180333Z-96ffd2d8"
+                      },
+                      {
+                          "id":  "004-13",
+                          "title":  "PRODUCT 004-13",
+                          "image":  "assets/patterns/batch-004/product-013.png",
+                          "logId":  "20260603T180423Z-621a64fc"
+                      },
+                      {
+                          "id":  "004-14",
+                          "title":  "PRODUCT 004-14",
+                          "image":  "assets/patterns/batch-004/product-014.png",
+                          "logId":  "20260603T180511Z-0d3026d6"
+                      },
+                      {
+                          "id":  "004-15",
+                          "title":  "PRODUCT 004-15",
+                          "image":  "assets/patterns/batch-004/product-015.png",
+                          "logId":  "20260603T180559Z-d6b81a1a"
+                      },
+                      {
+                          "id":  "004-16",
+                          "title":  "PRODUCT 004-16",
+                          "image":  "assets/patterns/batch-004/product-016.png",
+                          "logId":  "20260603T180647Z-2f94b5a8"
+                      },
+                      {
+                          "id":  "004-17",
+                          "title":  "PRODUCT 004-17",
+                          "image":  "assets/patterns/batch-004/product-017.png",
+                          "logId":  "20260603T180735Z-5dbb1e0b"
+                      },
+                      {
+                          "id":  "004-18",
+                          "title":  "PRODUCT 004-18",
+                          "image":  "assets/patterns/batch-004/product-018.png",
+                          "logId":  "20260603T180823Z-e88057ce"
+                      },
+                      {
+                          "id":  "004-19",
+                          "title":  "PRODUCT 004-19",
+                          "image":  "assets/patterns/batch-004/product-019.png",
+                          "logId":  "20260603T180912Z-0a97ed67"
+                      },
+                      {
+                          "id":  "004-20",
+                          "title":  "PRODUCT 004-20",
+                          "image":  "assets/patterns/batch-004/product-020.png",
+                          "logId":  "20260603T181000Z-fabb4cde"
+                      },
+                      {
+                          "id":  "004-21",
+                          "title":  "PRODUCT 004-21",
+                          "image":  "assets/patterns/batch-004/product-021.png",
+                          "logId":  "20260603T181057Z-9e51e83f"
+                      },
+                      {
+                          "id":  "004-22",
+                          "title":  "PRODUCT 004-22",
+                          "image":  "assets/patterns/batch-004/product-022.png",
+                          "logId":  "20260603T181145Z-d8197f7a"
+                      },
+                      {
+                          "id":  "004-23",
+                          "title":  "PRODUCT 004-23",
+                          "image":  "assets/patterns/batch-004/product-023.png",
+                          "logId":  "20260603T181235Z-7c5ac22d"
+                      },
+                      {
+                          "id":  "004-24",
+                          "title":  "PRODUCT 004-24",
+                          "image":  "assets/patterns/batch-004/product-024.png",
+                          "logId":  "20260603T181321Z-aa732319"
+                      },
+                      {
+                          "id":  "004-25",
+                          "title":  "PRODUCT 004-25",
+                          "image":  "assets/patterns/batch-004/product-025.png",
+                          "logId":  "20260603T181409Z-9bcfba3b"
+                      },
+                      {
+                          "id":  "004-26",
+                          "title":  "PRODUCT 004-26",
+                          "image":  "assets/patterns/batch-004/product-026.png",
+                          "logId":  "20260603T181456Z-e3bbbefa"
+                      },
+                      {
+                          "id":  "004-27",
+                          "title":  "PRODUCT 004-27",
+                          "image":  "assets/patterns/batch-004/product-027.png",
+                          "logId":  "20260603T181542Z-b118a03f"
+                      },
+                      {
+                          "id":  "004-28",
+                          "title":  "PRODUCT 004-28",
+                          "image":  "assets/patterns/batch-004/product-028.png",
+                          "logId":  "20260603T181628Z-a5a62733"
+                      },
+                      {
+                          "id":  "004-29",
+                          "title":  "PRODUCT 004-29",
+                          "image":  "assets/patterns/batch-004/product-029.png",
+                          "logId":  "20260603T181715Z-39279680"
+                      },
+                      {
+                          "id":  "004-30",
+                          "title":  "PRODUCT 004-30",
+                          "image":  "assets/patterns/batch-004/product-030.png",
+                          "logId":  "20260603T181802Z-ff67b742"
+                      },
+                      {
+                          "id":  "004-31",
+                          "title":  "PRODUCT 004-31",
+                          "image":  "assets/patterns/batch-004/product-031.png",
+                          "logId":  "20260603T181847Z-19bdcac3"
+                      },
+                      {
+                          "id":  "004-32",
+                          "title":  "PRODUCT 004-32",
+                          "image":  "assets/patterns/batch-004/product-032.png",
+                          "logId":  "20260603T181935Z-2625442a"
+                      },
+                      {
+                          "id":  "004-33",
+                          "title":  "PRODUCT 004-33",
+                          "image":  "assets/patterns/batch-004/product-033.png",
+                          "logId":  "20260603T182021Z-cee43320"
+                      },
+                      {
+                          "id":  "004-34",
+                          "title":  "PRODUCT 004-34",
+                          "image":  "assets/patterns/batch-004/product-034.png",
+                          "logId":  "20260603T182108Z-2a66b421"
+                      },
+                      {
+                          "id":  "004-35",
+                          "title":  "PRODUCT 004-35",
+                          "image":  "assets/patterns/batch-004/product-035.png",
+                          "logId":  "20260603T182155Z-d5d0215d"
+                      },
+                      {
+                          "id":  "004-36",
+                          "title":  "PRODUCT 004-36",
+                          "image":  "assets/patterns/batch-004/product-036.png",
+                          "logId":  "20260603T182241Z-dea79845"
+                      },
+                      {
+                          "id":  "004-37",
+                          "title":  "PRODUCT 004-37",
+                          "image":  "assets/patterns/batch-004/product-037.png",
+                          "logId":  "20260603T182330Z-6a317228"
+                      },
+                      {
+                          "id":  "004-38",
+                          "title":  "PRODUCT 004-38",
+                          "image":  "assets/patterns/batch-004/product-038.png",
+                          "logId":  "20260603T182417Z-3d90a7e0"
+                      },
+                      {
+                          "id":  "004-39",
+                          "title":  "PRODUCT 004-39",
+                          "image":  "assets/patterns/batch-004/product-039.png",
+                          "logId":  "20260603T182504Z-b40029d0"
+                      },
+                      {
+                          "id":  "004-40",
+                          "title":  "PRODUCT 004-40",
+                          "image":  "assets/patterns/batch-004/product-040.png",
+                          "logId":  "20260603T182551Z-4957172c"
+                      },
+                      {
+                          "id":  "004-41",
+                          "title":  "PRODUCT 004-41",
+                          "image":  "assets/patterns/batch-004/product-041.png",
+                          "logId":  "20260603T182639Z-92caf36d"
+                      },
+                      {
+                          "id":  "004-42",
+                          "title":  "PRODUCT 004-42",
+                          "image":  "assets/patterns/batch-004/product-042.png",
+                          "logId":  "20260603T182728Z-a184aa8b"
+                      },
+                      {
+                          "id":  "004-43",
+                          "title":  "PRODUCT 004-43",
+                          "image":  "assets/patterns/batch-004/product-043.png",
+                          "logId":  "20260603T182818Z-bc24b782"
+                      },
+                      {
+                          "id":  "004-44",
+                          "title":  "PRODUCT 004-44",
+                          "image":  "assets/patterns/batch-004/product-044.png",
+                          "logId":  "20260603T182909Z-2bd4e149"
+                      },
+                      {
+                          "id":  "004-45",
+                          "title":  "PRODUCT 004-45",
+                          "image":  "assets/patterns/batch-004/product-045.png",
+                          "logId":  "20260603T182956Z-1cb4b493"
+                      },
+                      {
+                          "id":  "004-46",
+                          "title":  "PRODUCT 004-46",
+                          "image":  "assets/patterns/batch-004/product-046.png",
+                          "logId":  "20260603T183046Z-023f8f8c"
+                      },
+                      {
+                          "id":  "004-47",
+                          "title":  "PRODUCT 004-47",
+                          "image":  "assets/patterns/batch-004/product-047.png",
+                          "logId":  "20260603T183133Z-5ce458b6"
+                      },
+                      {
+                          "id":  "004-48",
+                          "title":  "PRODUCT 004-48",
+                          "image":  "assets/patterns/batch-004/product-048.png",
+                          "logId":  "20260603T183219Z-53567dad"
+                      },
+                      {
+                          "id":  "004-49",
+                          "title":  "PRODUCT 004-49",
+                          "image":  "assets/patterns/batch-004/product-049.png",
+                          "logId":  "20260603T183308Z-124a7e28"
+                      },
+                      {
+                          "id":  "004-50",
+                          "title":  "PRODUCT 004-50",
+                          "image":  "assets/patterns/batch-004/product-050.png",
+                          "logId":  "20260603T183354Z-651bbb53"
+                      },
+                      {
+                          "id":  "004-51",
+                          "title":  "PRODUCT 004-51",
+                          "image":  "assets/patterns/batch-004/product-051.png",
+                          "logId":  "20260603T183442Z-4999b61a"
+                      },
+                      {
+                          "id":  "004-52",
+                          "title":  "PRODUCT 004-52",
+                          "image":  "assets/patterns/batch-004/product-052.png",
+                          "logId":  "20260603T183530Z-8f194d8a"
+                      },
+                      {
+                          "id":  "004-53",
+                          "title":  "PRODUCT 004-53",
+                          "image":  "assets/patterns/batch-004/product-053.png",
+                          "logId":  "20260603T183615Z-1c3b3e94"
+                      },
+                      {
+                          "id":  "004-54",
+                          "title":  "PRODUCT 004-54",
+                          "image":  "assets/patterns/batch-004/product-054.png",
+                          "logId":  "20260603T183702Z-0620bbb4"
+                      },
+                      {
+                          "id":  "004-55",
+                          "title":  "PRODUCT 004-55",
+                          "image":  "assets/patterns/batch-004/product-055.png",
+                          "logId":  "20260603T183749Z-017ff7ba"
+                      },
+                      {
+                          "id":  "004-56",
+                          "title":  "PRODUCT 004-56",
+                          "image":  "assets/patterns/batch-004/product-056.png",
+                          "logId":  "20260603T183836Z-76cb7018"
+                      },
+                      {
+                          "id":  "004-57",
+                          "title":  "PRODUCT 004-57",
+                          "image":  "assets/patterns/batch-004/product-057.png",
+                          "logId":  "20260603T183924Z-5c22fce9"
+                      },
+                      {
+                          "id":  "004-58",
+                          "title":  "PRODUCT 004-58",
+                          "image":  "assets/patterns/batch-004/product-058.png",
+                          "logId":  "20260603T184013Z-d6116e28"
+                      },
+                      {
+                          "id":  "004-59",
+                          "title":  "PRODUCT 004-59",
+                          "image":  "assets/patterns/batch-004/product-059.png",
+                          "logId":  "20260603T184100Z-f3d6280f"
+                      },
+                      {
+                          "id":  "004-60",
+                          "title":  "PRODUCT 004-60",
+                          "image":  "assets/patterns/batch-004/product-060.png",
+                          "logId":  "20260603T184145Z-0e5baf0f"
+                      },
+                      {
+                          "id":  "004-61",
+                          "title":  "PRODUCT 004-61",
+                          "image":  "assets/patterns/batch-004/product-061.png",
+                          "logId":  "20260603T184233Z-6d30ee9b"
+                      },
+                      {
+                          "id":  "004-62",
+                          "title":  "PRODUCT 004-62",
+                          "image":  "assets/patterns/batch-004/product-062.png",
+                          "logId":  "20260604T094513Z-07380b9a"
+                      },
+                      {
+                          "id":  "004-63",
+                          "title":  "PRODUCT 004-63",
+                          "image":  "assets/patterns/batch-004/product-063.png",
+                          "logId":  "20260604T094552Z-c24cab8e"
+                      },
+                      {
+                          "id":  "004-64",
+                          "title":  "PRODUCT 004-64",
+                          "image":  "assets/patterns/batch-004/product-064.png",
+                          "logId":  "20260604T094632Z-c4fe5f6e"
+                      },
+                      {
+                          "id":  "004-65",
+                          "title":  "PRODUCT 004-65",
+                          "image":  "assets/patterns/batch-004/product-065.png",
+                          "logId":  "20260604T094714Z-2f731f89"
+                      },
+                      {
+                          "id":  "004-66",
+                          "title":  "PRODUCT 004-66",
+                          "image":  "assets/patterns/batch-004/product-066.png",
+                          "logId":  "20260604T094754Z-87c9eb8e"
+                      },
+                      {
+                          "id":  "004-67",
+                          "title":  "PRODUCT 004-67",
+                          "image":  "assets/patterns/batch-004/product-067.png",
+                          "logId":  "20260604T094835Z-cf96a474"
+                      },
+                      {
+                          "id":  "004-68",
+                          "title":  "PRODUCT 004-68",
+                          "image":  "assets/patterns/batch-004/product-068.png",
+                          "logId":  "20260604T094915Z-b142b299"
+                      },
+                      {
+                          "id":  "004-69",
+                          "title":  "PRODUCT 004-69",
+                          "image":  "assets/patterns/batch-004/product-069.png",
+                          "logId":  "20260604T094956Z-dec83d12"
+                      },
+                      {
+                          "id":  "004-70",
+                          "title":  "PRODUCT 004-70",
+                          "image":  "assets/patterns/batch-004/product-070.png",
+                          "logId":  "20260604T095036Z-872ea904"
+                      },
+                      {
+                          "id":  "004-71",
+                          "title":  "PRODUCT 004-71",
+                          "image":  "assets/patterns/batch-004/product-071.png",
+                          "logId":  "20260604T095116Z-f3ba8783"
+                      },
+                      {
+                          "id":  "004-72",
+                          "title":  "PRODUCT 004-72",
+                          "image":  "assets/patterns/batch-004/product-072.png",
+                          "logId":  "20260604T095158Z-ff3cd6ec"
+                      },
+                      {
+                          "id":  "004-73",
+                          "title":  "PRODUCT 004-73",
+                          "image":  "assets/patterns/batch-004/product-073.png",
+                          "logId":  "20260604T095242Z-c00724a5"
+                      },
+                      {
+                          "id":  "004-74",
+                          "title":  "PRODUCT 004-74",
+                          "image":  "assets/patterns/batch-004/product-074.png",
+                          "logId":  "20260604T095325Z-1016d489"
+                      },
+                      {
+                          "id":  "004-75",
+                          "title":  "PRODUCT 004-75",
+                          "image":  "assets/patterns/batch-004/product-075.png",
+                          "logId":  "20260604T095409Z-e5664672"
+                      },
+                      {
+                          "id":  "004-76",
+                          "title":  "PRODUCT 004-76",
+                          "image":  "assets/patterns/batch-004/product-076.png",
+                          "logId":  "20260604T095452Z-8bcdf1f3"
+                      },
+                      {
+                          "id":  "004-77",
+                          "title":  "PRODUCT 004-77",
+                          "image":  "assets/patterns/batch-004/product-077.png",
+                          "logId":  "20260604T095535Z-8217a5a7"
+                      },
+                      {
+                          "id":  "004-78",
+                          "title":  "PRODUCT 004-78",
+                          "image":  "assets/patterns/batch-004/product-078.png",
+                          "logId":  "20260604T095619Z-d28231ac"
+                      },
+                      {
+                          "id":  "004-79",
+                          "title":  "PRODUCT 004-79",
+                          "image":  "assets/patterns/batch-004/product-079.png",
+                          "logId":  "20260604T095703Z-ab7b51d9"
+                      },
+                      {
+                          "id":  "004-80",
+                          "title":  "PRODUCT 004-80",
+                          "image":  "assets/patterns/batch-004/product-080.png",
+                          "logId":  "20260604T095741Z-db99d383"
+                      },
+                      {
+                          "id":  "004-81",
+                          "title":  "PRODUCT 004-81",
+                          "image":  "assets/patterns/batch-004/product-081.png",
+                          "logId":  "20260604T095818Z-45738ea2"
+                      },
+                      {
+                          "id":  "004-82",
+                          "title":  "PRODUCT 004-82",
+                          "image":  "assets/patterns/batch-004/product-082.png",
+                          "logId":  "20260604T095902Z-dc23db2b"
+                      },
+                      {
+                          "id":  "004-83",
+                          "title":  "PRODUCT 004-83",
+                          "image":  "assets/patterns/batch-004/product-083.png",
+                          "logId":  "20260604T095944Z-c34a4743"
+                      },
+                      {
+                          "id":  "004-84",
+                          "title":  "PRODUCT 004-84",
+                          "image":  "assets/patterns/batch-004/product-084.png",
+                          "logId":  "20260604T100026Z-5fdf093e"
+                      },
+                      {
+                          "id":  "004-85",
+                          "title":  "PRODUCT 004-85",
+                          "image":  "assets/patterns/batch-004/product-085.png",
+                          "logId":  "20260604T100109Z-01c1e745"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-005",
+        "title":  "ПАРТИЯ 005",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-005.zip",
+        "declarationNumber":  "FP-005-2026",
+        "items":  [
+                      {
+                          "id":  "005-01",
+                          "title":  "PRODUCT 005-01",
+                          "image":  "assets/patterns/batch-005/product-001.png",
+                          "logId":  "20260604T100149Z-7180020b"
+                      },
+                      {
+                          "id":  "005-02",
+                          "title":  "PRODUCT 005-02",
+                          "image":  "assets/patterns/batch-005/product-002.png",
+                          "logId":  "20260604T100235Z-06be8bc1"
+                      },
+                      {
+                          "id":  "005-03",
+                          "title":  "PRODUCT 005-03",
+                          "image":  "assets/patterns/batch-005/product-003.png",
+                          "logId":  "20260604T100316Z-a1b7fe66"
+                      },
+                      {
+                          "id":  "005-04",
+                          "title":  "PRODUCT 005-04",
+                          "image":  "assets/patterns/batch-005/product-004.png",
+                          "logId":  "20260604T100400Z-7307ba48"
+                      },
+                      {
+                          "id":  "005-05",
+                          "title":  "PRODUCT 005-05",
+                          "image":  "assets/patterns/batch-005/product-005.png",
+                          "logId":  "20260604T100443Z-110d1650"
+                      },
+                      {
+                          "id":  "005-06",
+                          "title":  "PRODUCT 005-06",
+                          "image":  "assets/patterns/batch-005/product-006.png",
+                          "logId":  "20260604T100524Z-b76913b3"
+                      },
+                      {
+                          "id":  "005-07",
+                          "title":  "PRODUCT 005-07",
+                          "image":  "assets/patterns/batch-005/product-007.png",
+                          "logId":  "20260604T100604Z-e48997b2"
+                      },
+                      {
+                          "id":  "005-08",
+                          "title":  "PRODUCT 005-08",
+                          "image":  "assets/patterns/batch-005/product-008.png",
+                          "logId":  "20260604T100643Z-9c56e8ca"
+                      },
+                      {
+                          "id":  "005-09",
+                          "title":  "PRODUCT 005-09",
+                          "image":  "assets/patterns/batch-005/product-009.png",
+                          "logId":  "20260604T100730Z-827397bb"
+                      },
+                      {
+                          "id":  "005-10",
+                          "title":  "PRODUCT 005-10",
+                          "image":  "assets/patterns/batch-005/product-010.png",
+                          "logId":  "20260604T100812Z-1dd8c27a"
+                      },
+                      {
+                          "id":  "005-11",
+                          "title":  "PRODUCT 005-11",
+                          "image":  "assets/patterns/batch-005/product-011.png",
+                          "logId":  "20260604T100855Z-e1e97bce"
+                      },
+                      {
+                          "id":  "005-12",
+                          "title":  "PRODUCT 005-12",
+                          "image":  "assets/patterns/batch-005/product-012.png",
+                          "logId":  "20260604T100935Z-cdcfb7ec"
+                      },
+                      {
+                          "id":  "005-13",
+                          "title":  "PRODUCT 005-13",
+                          "image":  "assets/patterns/batch-005/product-013.png",
+                          "logId":  "20260604T101016Z-cbf49387"
+                      },
+                      {
+                          "id":  "005-14",
+                          "title":  "PRODUCT 005-14",
+                          "image":  "assets/patterns/batch-005/product-014.png",
+                          "logId":  "20260604T101059Z-36b258f1"
+                      },
+                      {
+                          "id":  "005-15",
+                          "title":  "PRODUCT 005-15",
+                          "image":  "assets/patterns/batch-005/product-015.png",
+                          "logId":  "20260604T101141Z-fac098ac"
+                      },
+                      {
+                          "id":  "005-16",
+                          "title":  "PRODUCT 005-16",
+                          "image":  "assets/patterns/batch-005/product-016.png",
+                          "logId":  "20260604T101225Z-300427bf"
+                      },
+                      {
+                          "id":  "005-17",
+                          "title":  "PRODUCT 005-17",
+                          "image":  "assets/patterns/batch-005/product-017.png",
+                          "logId":  "20260604T101304Z-5d3cc754"
+                      },
+                      {
+                          "id":  "005-18",
+                          "title":  "PRODUCT 005-18",
+                          "image":  "assets/patterns/batch-005/product-018.png",
+                          "logId":  "20260604T101346Z-74b3f54c"
+                      },
+                      {
+                          "id":  "005-19",
+                          "title":  "PRODUCT 005-19",
+                          "image":  "assets/patterns/batch-005/product-019.png",
+                          "logId":  "20260604T101427Z-71635d62"
+                      },
+                      {
+                          "id":  "005-20",
+                          "title":  "PRODUCT 005-20",
+                          "image":  "assets/patterns/batch-005/product-020.png",
+                          "logId":  "20260604T101508Z-e74c81d5"
+                      },
+                      {
+                          "id":  "005-21",
+                          "title":  "PRODUCT 005-21",
+                          "image":  "assets/patterns/batch-005/product-021.png",
+                          "logId":  "20260604T101554Z-52a9454b"
+                      },
+                      {
+                          "id":  "005-22",
+                          "title":  "PRODUCT 005-22",
+                          "image":  "assets/patterns/batch-005/product-022.png",
+                          "logId":  "20260604T101637Z-a13ac216"
+                      },
+                      {
+                          "id":  "005-23",
+                          "title":  "PRODUCT 005-23",
+                          "image":  "assets/patterns/batch-005/product-023.png",
+                          "logId":  "20260604T101718Z-480ce838"
+                      },
+                      {
+                          "id":  "005-24",
+                          "title":  "PRODUCT 005-24",
+                          "image":  "assets/patterns/batch-005/product-024.png",
+                          "logId":  "20260604T101759Z-40039467"
+                      },
+                      {
+                          "id":  "005-25",
+                          "title":  "PRODUCT 005-25",
+                          "image":  "assets/patterns/batch-005/product-025.png",
+                          "logId":  "20260604T101841Z-77e3ae3c"
+                      },
+                      {
+                          "id":  "005-26",
+                          "title":  "PRODUCT 005-26",
+                          "image":  "assets/patterns/batch-005/product-026.png",
+                          "logId":  "20260604T101926Z-0fe531ec"
+                      },
+                      {
+                          "id":  "005-27",
+                          "title":  "PRODUCT 005-27",
+                          "image":  "assets/patterns/batch-005/product-027.png",
+                          "logId":  "20260604T102010Z-678947af"
+                      },
+                      {
+                          "id":  "005-28",
+                          "title":  "PRODUCT 005-28",
+                          "image":  "assets/patterns/batch-005/product-028.png",
+                          "logId":  "20260604T102049Z-c668e70b"
+                      },
+                      {
+                          "id":  "005-29",
+                          "title":  "PRODUCT 005-29",
+                          "image":  "assets/patterns/batch-005/product-029.png",
+                          "logId":  "20260604T102132Z-da6f3d00"
+                      },
+                      {
+                          "id":  "005-30",
+                          "title":  "PRODUCT 005-30",
+                          "image":  "assets/patterns/batch-005/product-030.png",
+                          "logId":  "20260604T102219Z-33175e50"
+                      },
+                      {
+                          "id":  "005-31",
+                          "title":  "PRODUCT 005-31",
+                          "image":  "assets/patterns/batch-005/product-031.png",
+                          "logId":  "20260604T102301Z-339cfdd7"
+                      },
+                      {
+                          "id":  "005-32",
+                          "title":  "PRODUCT 005-32",
+                          "image":  "assets/patterns/batch-005/product-032.png",
+                          "logId":  "20260604T102345Z-0af06251"
+                      },
+                      {
+                          "id":  "005-33",
+                          "title":  "PRODUCT 005-33",
+                          "image":  "assets/patterns/batch-005/product-033.png",
+                          "logId":  "20260604T102430Z-e05fada1"
+                      },
+                      {
+                          "id":  "005-34",
+                          "title":  "PRODUCT 005-34",
+                          "image":  "assets/patterns/batch-005/product-034.png",
+                          "logId":  "20260604T102511Z-ff53df12"
+                      },
+                      {
+                          "id":  "005-35",
+                          "title":  "PRODUCT 005-35",
+                          "image":  "assets/patterns/batch-005/product-035.png",
+                          "logId":  "20260604T102557Z-56515200"
+                      },
+                      {
+                          "id":  "005-36",
+                          "title":  "PRODUCT 005-36",
+                          "image":  "assets/patterns/batch-005/product-036.png",
+                          "logId":  "20260604T102637Z-a816639f"
+                      },
+                      {
+                          "id":  "005-37",
+                          "title":  "PRODUCT 005-37",
+                          "image":  "assets/patterns/batch-005/product-037.png",
+                          "logId":  "20260604T102718Z-3538f2a1"
+                      },
+                      {
+                          "id":  "005-38",
+                          "title":  "PRODUCT 005-38",
+                          "image":  "assets/patterns/batch-005/product-038.png",
+                          "logId":  "20260604T102759Z-68cda7da"
+                      },
+                      {
+                          "id":  "005-39",
+                          "title":  "PRODUCT 005-39",
+                          "image":  "assets/patterns/batch-005/product-039.png",
+                          "logId":  "20260604T102842Z-1037479a"
+                      },
+                      {
+                          "id":  "005-40",
+                          "title":  "PRODUCT 005-40",
+                          "image":  "assets/patterns/batch-005/product-040.png",
+                          "logId":  "20260604T102925Z-2e733d52"
+                      },
+                      {
+                          "id":  "005-41",
+                          "title":  "PRODUCT 005-41",
+                          "image":  "assets/patterns/batch-005/product-041.png",
+                          "logId":  "20260604T103008Z-c2084726"
+                      },
+                      {
+                          "id":  "005-42",
+                          "title":  "PRODUCT 005-42",
+                          "image":  "assets/patterns/batch-005/product-042.png",
+                          "logId":  "20260604T103054Z-0f585380"
+                      },
+                      {
+                          "id":  "005-43",
+                          "title":  "PRODUCT 005-43",
+                          "image":  "assets/patterns/batch-005/product-043.png",
+                          "logId":  "20260604T103137Z-55488ff9"
+                      },
+                      {
+                          "id":  "005-44",
+                          "title":  "PRODUCT 005-44",
+                          "image":  "assets/patterns/batch-005/product-044.png",
+                          "logId":  "20260604T103217Z-9b85399c"
+                      },
+                      {
+                          "id":  "005-45",
+                          "title":  "PRODUCT 005-45",
+                          "image":  "assets/patterns/batch-005/product-045.png",
+                          "logId":  "20260604T103258Z-616f6af9"
+                      },
+                      {
+                          "id":  "005-46",
+                          "title":  "PRODUCT 005-46",
+                          "image":  "assets/patterns/batch-005/product-046.png",
+                          "logId":  "20260604T103340Z-bf989528"
+                      },
+                      {
+                          "id":  "005-47",
+                          "title":  "PRODUCT 005-47",
+                          "image":  "assets/patterns/batch-005/product-047.png",
+                          "logId":  "20260604T103425Z-eb873030"
+                      },
+                      {
+                          "id":  "005-48",
+                          "title":  "PRODUCT 005-48",
+                          "image":  "assets/patterns/batch-005/product-048.png",
+                          "logId":  "20260604T103509Z-9746ab8d"
+                      },
+                      {
+                          "id":  "005-49",
+                          "title":  "PRODUCT 005-49",
+                          "image":  "assets/patterns/batch-005/product-049.png",
+                          "logId":  "20260604T103552Z-334d7689"
+                      },
+                      {
+                          "id":  "005-50",
+                          "title":  "PRODUCT 005-50",
+                          "image":  "assets/patterns/batch-005/product-050.png",
+                          "logId":  "20260604T103634Z-25bd1a80"
+                      },
+                      {
+                          "id":  "005-51",
+                          "title":  "PRODUCT 005-51",
+                          "image":  "assets/patterns/batch-005/product-051.png",
+                          "logId":  "20260604T103715Z-7ff54cb2"
+                      },
+                      {
+                          "id":  "005-52",
+                          "title":  "PRODUCT 005-52",
+                          "image":  "assets/patterns/batch-005/product-052.png",
+                          "logId":  "20260604T103757Z-7c6a8186"
+                      },
+                      {
+                          "id":  "005-53",
+                          "title":  "PRODUCT 005-53",
+                          "image":  "assets/patterns/batch-005/product-053.png",
+                          "logId":  "20260604T103838Z-802e069c"
+                      },
+                      {
+                          "id":  "005-54",
+                          "title":  "PRODUCT 005-54",
+                          "image":  "assets/patterns/batch-005/product-054.png",
+                          "logId":  "20260604T103922Z-289e72d5"
+                      },
+                      {
+                          "id":  "005-55",
+                          "title":  "PRODUCT 005-55",
+                          "image":  "assets/patterns/batch-005/product-055.png",
+                          "logId":  "20260604T104005Z-e930aecd"
+                      },
+                      {
+                          "id":  "005-56",
+                          "title":  "PRODUCT 005-56",
+                          "image":  "assets/patterns/batch-005/product-056.png",
+                          "logId":  "20260604T104049Z-bb9e3a94"
+                      },
+                      {
+                          "id":  "005-57",
+                          "title":  "PRODUCT 005-57",
+                          "image":  "assets/patterns/batch-005/product-057.png",
+                          "logId":  "20260604T104132Z-7187b472"
+                      },
+                      {
+                          "id":  "005-58",
+                          "title":  "PRODUCT 005-58",
+                          "image":  "assets/patterns/batch-005/product-058.png",
+                          "logId":  "20260604T104216Z-cd5cbe2a"
+                      },
+                      {
+                          "id":  "005-59",
+                          "title":  "PRODUCT 005-59",
+                          "image":  "assets/patterns/batch-005/product-059.png",
+                          "logId":  "20260604T104300Z-bde3a164"
+                      },
+                      {
+                          "id":  "005-60",
+                          "title":  "PRODUCT 005-60",
+                          "image":  "assets/patterns/batch-005/product-060.png",
+                          "logId":  "20260604T104343Z-26feb263"
+                      },
+                      {
+                          "id":  "005-61",
+                          "title":  "PRODUCT 005-61",
+                          "image":  "assets/patterns/batch-005/product-061.png",
+                          "logId":  "20260604T104426Z-69075be7"
+                      },
+                      {
+                          "id":  "005-62",
+                          "title":  "PRODUCT 005-62",
+                          "image":  "assets/patterns/batch-005/product-062.png",
+                          "logId":  "20260604T110342Z-fe0a887f"
+                      },
+                      {
+                          "id":  "005-63",
+                          "title":  "PRODUCT 005-63",
+                          "image":  "assets/patterns/batch-005/product-063.png",
+                          "logId":  "20260604T110423Z-63c01d87"
+                      },
+                      {
+                          "id":  "005-64",
+                          "title":  "PRODUCT 005-64",
+                          "image":  "assets/patterns/batch-005/product-064.png",
+                          "logId":  "20260604T110507Z-4fb8ca66"
+                      },
+                      {
+                          "id":  "005-65",
+                          "title":  "PRODUCT 005-65",
+                          "image":  "assets/patterns/batch-005/product-065.png",
+                          "logId":  "20260604T110551Z-db4eba0f"
+                      },
+                      {
+                          "id":  "005-66",
+                          "title":  "PRODUCT 005-66",
+                          "image":  "assets/patterns/batch-005/product-066.png",
+                          "logId":  "20260604T110637Z-1deff5af"
+                      },
+                      {
+                          "id":  "005-67",
+                          "title":  "PRODUCT 005-67",
+                          "image":  "assets/patterns/batch-005/product-067.png",
+                          "logId":  "20260604T110720Z-dec4cc55"
+                      },
+                      {
+                          "id":  "005-68",
+                          "title":  "PRODUCT 005-68",
+                          "image":  "assets/patterns/batch-005/product-068.png",
+                          "logId":  "20260604T110805Z-644e6af7"
+                      },
+                      {
+                          "id":  "005-69",
+                          "title":  "PRODUCT 005-69",
+                          "image":  "assets/patterns/batch-005/product-069.png",
+                          "logId":  "20260604T110849Z-a5882efe"
+                      },
+                      {
+                          "id":  "005-70",
+                          "title":  "PRODUCT 005-70",
+                          "image":  "assets/patterns/batch-005/product-070.png",
+                          "logId":  "20260604T110934Z-5d745536"
+                      },
+                      {
+                          "id":  "005-71",
+                          "title":  "PRODUCT 005-71",
+                          "image":  "assets/patterns/batch-005/product-071.png",
+                          "logId":  "20260604T111020Z-808c90c1"
+                      },
+                      {
+                          "id":  "005-72",
+                          "title":  "PRODUCT 005-72",
+                          "image":  "assets/patterns/batch-005/product-072.png",
+                          "logId":  "20260604T111105Z-4958b389"
+                      },
+                      {
+                          "id":  "005-73",
+                          "title":  "PRODUCT 005-73",
+                          "image":  "assets/patterns/batch-005/product-073.png",
+                          "logId":  "20260604T111150Z-df34d83b"
+                      },
+                      {
+                          "id":  "005-74",
+                          "title":  "PRODUCT 005-74",
+                          "image":  "assets/patterns/batch-005/product-074.png",
+                          "logId":  "20260604T111233Z-952624a4"
+                      },
+                      {
+                          "id":  "005-75",
+                          "title":  "PRODUCT 005-75",
+                          "image":  "assets/patterns/batch-005/product-075.png",
+                          "logId":  "20260604T111316Z-51c9a233"
+                      },
+                      {
+                          "id":  "005-76",
+                          "title":  "PRODUCT 005-76",
+                          "image":  "assets/patterns/batch-005/product-076.png",
+                          "logId":  "20260604T111401Z-dc565e43"
+                      },
+                      {
+                          "id":  "005-77",
+                          "title":  "PRODUCT 005-77",
+                          "image":  "assets/patterns/batch-005/product-077.png",
+                          "logId":  "20260604T111447Z-f3abdec9"
+                      },
+                      {
+                          "id":  "005-78",
+                          "title":  "PRODUCT 005-78",
+                          "image":  "assets/patterns/batch-005/product-078.png",
+                          "logId":  "20260604T111531Z-a45f0b4e"
+                      },
+                      {
+                          "id":  "005-79",
+                          "title":  "PRODUCT 005-79",
+                          "image":  "assets/patterns/batch-005/product-079.png",
+                          "logId":  "20260604T111614Z-77d818b8"
+                      },
+                      {
+                          "id":  "005-80",
+                          "title":  "PRODUCT 005-80",
+                          "image":  "assets/patterns/batch-005/product-080.png",
+                          "logId":  "20260604T111659Z-59b77bd2"
+                      },
+                      {
+                          "id":  "005-81",
+                          "title":  "PRODUCT 005-81",
+                          "image":  "assets/patterns/batch-005/product-081.png",
+                          "logId":  "20260604T111742Z-37e45b2c"
+                      },
+                      {
+                          "id":  "005-82",
+                          "title":  "PRODUCT 005-82",
+                          "image":  "assets/patterns/batch-005/product-082.png",
+                          "logId":  "20260604T111825Z-5fb1f8e3"
+                      },
+                      {
+                          "id":  "005-83",
+                          "title":  "PRODUCT 005-83",
+                          "image":  "assets/patterns/batch-005/product-083.png",
+                          "logId":  "20260604T111907Z-7267a34e"
+                      },
+                      {
+                          "id":  "005-84",
+                          "title":  "PRODUCT 005-84",
+                          "image":  "assets/patterns/batch-005/product-084.png",
+                          "logId":  "20260604T111949Z-36d552cb"
+                      },
+                      {
+                          "id":  "005-85",
+                          "title":  "PRODUCT 005-85",
+                          "image":  "assets/patterns/batch-005/product-085.png",
+                          "logId":  "20260604T112033Z-bc26cbaa"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-006",
+        "title":  "ПАРТИЯ 006",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  85,
+        "archiveUrl":  "assets/archives/batch-006.zip",
+        "declarationNumber":  "FP-006-2026",
+        "items":  [
+                      {
+                          "id":  "006-01",
+                          "title":  "PRODUCT 006-01",
+                          "image":  "assets/patterns/batch-006/product-001.png",
+                          "logId":  "20260604T112114Z-d38be755"
+                      },
+                      {
+                          "id":  "006-02",
+                          "title":  "PRODUCT 006-02",
+                          "image":  "assets/patterns/batch-006/product-002.png",
+                          "logId":  "20260604T112158Z-e9f7e185"
+                      },
+                      {
+                          "id":  "006-03",
+                          "title":  "PRODUCT 006-03",
+                          "image":  "assets/patterns/batch-006/product-003.png",
+                          "logId":  "20260604T112246Z-eaaf7b76"
+                      },
+                      {
+                          "id":  "006-04",
+                          "title":  "PRODUCT 006-04",
+                          "image":  "assets/patterns/batch-006/product-004.png",
+                          "logId":  "20260604T112329Z-33e1e349"
+                      },
+                      {
+                          "id":  "006-05",
+                          "title":  "PRODUCT 006-05",
+                          "image":  "assets/patterns/batch-006/product-005.png",
+                          "logId":  "20260604T112414Z-1c084222"
+                      },
+                      {
+                          "id":  "006-06",
+                          "title":  "PRODUCT 006-06",
+                          "image":  "assets/patterns/batch-006/product-006.png",
+                          "logId":  "20260604T112458Z-a6bdf02f"
+                      },
+                      {
+                          "id":  "006-07",
+                          "title":  "PRODUCT 006-07",
+                          "image":  "assets/patterns/batch-006/product-007.png",
+                          "logId":  "20260604T112542Z-acb2ae5d"
+                      },
+                      {
+                          "id":  "006-08",
+                          "title":  "PRODUCT 006-08",
+                          "image":  "assets/patterns/batch-006/product-008.png",
+                          "logId":  "20260604T112626Z-1860197d"
+                      },
+                      {
+                          "id":  "006-09",
+                          "title":  "PRODUCT 006-09",
+                          "image":  "assets/patterns/batch-006/product-009.png",
+                          "logId":  "20260604T112709Z-6565808b"
+                      },
+                      {
+                          "id":  "006-10",
+                          "title":  "PRODUCT 006-10",
+                          "image":  "assets/patterns/batch-006/product-010.png",
+                          "logId":  "20260604T112752Z-889ab267"
+                      },
+                      {
+                          "id":  "006-11",
+                          "title":  "PRODUCT 006-11",
+                          "image":  "assets/patterns/batch-006/product-011.png",
+                          "logId":  "20260604T112837Z-1fb78f65"
+                      },
+                      {
+                          "id":  "006-12",
+                          "title":  "PRODUCT 006-12",
+                          "image":  "assets/patterns/batch-006/product-012.png",
+                          "logId":  "20260604T112920Z-15e08d1e"
+                      },
+                      {
+                          "id":  "006-13",
+                          "title":  "PRODUCT 006-13",
+                          "image":  "assets/patterns/batch-006/product-013.png",
+                          "logId":  "20260604T113004Z-e1e2ef44"
+                      },
+                      {
+                          "id":  "006-14",
+                          "title":  "PRODUCT 006-14",
+                          "image":  "assets/patterns/batch-006/product-014.png",
+                          "logId":  "20260604T113047Z-9a419d02"
+                      },
+                      {
+                          "id":  "006-15",
+                          "title":  "PRODUCT 006-15",
+                          "image":  "assets/patterns/batch-006/product-015.png",
+                          "logId":  "20260604T113131Z-f13fd86a"
+                      },
+                      {
+                          "id":  "006-16",
+                          "title":  "PRODUCT 006-16",
+                          "image":  "assets/patterns/batch-006/product-016.png",
+                          "logId":  "20260604T113210Z-67e59616"
+                      },
+                      {
+                          "id":  "006-17",
+                          "title":  "PRODUCT 006-17",
+                          "image":  "assets/patterns/batch-006/product-017.png",
+                          "logId":  "20260604T113251Z-5c7b8bad"
+                      },
+                      {
+                          "id":  "006-18",
+                          "title":  "PRODUCT 006-18",
+                          "image":  "assets/patterns/batch-006/product-018.png",
+                          "logId":  "20260604T113332Z-ea0518c8"
+                      },
+                      {
+                          "id":  "006-19",
+                          "title":  "PRODUCT 006-19",
+                          "image":  "assets/patterns/batch-006/product-019.png",
+                          "logId":  "20260604T113414Z-cd0e23d9"
+                      },
+                      {
+                          "id":  "006-20",
+                          "title":  "PRODUCT 006-20",
+                          "image":  "assets/patterns/batch-006/product-020.png",
+                          "logId":  "20260604T113456Z-cf00ed7a"
+                      },
+                      {
+                          "id":  "006-21",
+                          "title":  "PRODUCT 006-21",
+                          "image":  "assets/patterns/batch-006/product-021.png",
+                          "logId":  "20260604T113538Z-9e78ab83"
+                      },
+                      {
+                          "id":  "006-22",
+                          "title":  "PRODUCT 006-22",
+                          "image":  "assets/patterns/batch-006/product-022.png",
+                          "logId":  "20260604T113618Z-deff2eb8"
+                      },
+                      {
+                          "id":  "006-23",
+                          "title":  "PRODUCT 006-23",
+                          "image":  "assets/patterns/batch-006/product-023.png",
+                          "logId":  "20260604T113658Z-20f54647"
+                      },
+                      {
+                          "id":  "006-24",
+                          "title":  "PRODUCT 006-24",
+                          "image":  "assets/patterns/batch-006/product-024.png",
+                          "logId":  "20260604T113739Z-fc5d64d6"
+                      },
+                      {
+                          "id":  "006-25",
+                          "title":  "PRODUCT 006-25",
+                          "image":  "assets/patterns/batch-006/product-025.png",
+                          "logId":  "20260604T113822Z-907ebb8c"
+                      },
+                      {
+                          "id":  "006-26",
+                          "title":  "PRODUCT 006-26",
+                          "image":  "assets/patterns/batch-006/product-026.png",
+                          "logId":  "20260604T113906Z-f02fb938"
+                      },
+                      {
+                          "id":  "006-27",
+                          "title":  "PRODUCT 006-27",
+                          "image":  "assets/patterns/batch-006/product-027.png",
+                          "logId":  "20260604T113948Z-2811d4d1"
+                      },
+                      {
+                          "id":  "006-28",
+                          "title":  "PRODUCT 006-28",
+                          "image":  "assets/patterns/batch-006/product-028.png",
+                          "logId":  "20260604T114032Z-57d2cca4"
+                      },
+                      {
+                          "id":  "006-29",
+                          "title":  "PRODUCT 006-29",
+                          "image":  "assets/patterns/batch-006/product-029.png",
+                          "logId":  "20260604T114111Z-c523276f"
+                      },
+                      {
+                          "id":  "006-30",
+                          "title":  "PRODUCT 006-30",
+                          "image":  "assets/patterns/batch-006/product-030.png",
+                          "logId":  "20260604T114151Z-0aca1a78"
+                      },
+                      {
+                          "id":  "006-31",
+                          "title":  "PRODUCT 006-31",
+                          "image":  "assets/patterns/batch-006/product-031.png",
+                          "logId":  "20260604T114235Z-c2f0d441"
+                      },
+                      {
+                          "id":  "006-32",
+                          "title":  "PRODUCT 006-32",
+                          "image":  "assets/patterns/batch-006/product-032.png",
+                          "logId":  "20260604T114317Z-ec44a0cf"
+                      },
+                      {
+                          "id":  "006-33",
+                          "title":  "PRODUCT 006-33",
+                          "image":  "assets/patterns/batch-006/product-033.png",
+                          "logId":  "20260604T114401Z-b676b4dc"
+                      },
+                      {
+                          "id":  "006-34",
+                          "title":  "PRODUCT 006-34",
+                          "image":  "assets/patterns/batch-006/product-034.png",
+                          "logId":  "20260604T114441Z-dfed37f1"
+                      },
+                      {
+                          "id":  "006-35",
+                          "title":  "PRODUCT 006-35",
+                          "image":  "assets/patterns/batch-006/product-035.png",
+                          "logId":  "20260604T114522Z-9a456fa5"
+                      },
+                      {
+                          "id":  "006-36",
+                          "title":  "PRODUCT 006-36",
+                          "image":  "assets/patterns/batch-006/product-036.png",
+                          "logId":  "20260604T114605Z-2723c06a"
+                      },
+                      {
+                          "id":  "006-37",
+                          "title":  "PRODUCT 006-37",
+                          "image":  "assets/patterns/batch-006/product-037.png",
+                          "logId":  "20260604T114645Z-6765c66e"
+                      },
+                      {
+                          "id":  "006-38",
+                          "title":  "PRODUCT 006-38",
+                          "image":  "assets/patterns/batch-006/product-038.png",
+                          "logId":  "20260604T114731Z-159334bc"
+                      },
+                      {
+                          "id":  "006-39",
+                          "title":  "PRODUCT 006-39",
+                          "image":  "assets/patterns/batch-006/product-039.png",
+                          "logId":  "20260604T114813Z-f3a7dfd1"
+                      },
+                      {
+                          "id":  "006-40",
+                          "title":  "PRODUCT 006-40",
+                          "image":  "assets/patterns/batch-006/product-040.png",
+                          "logId":  "20260604T114857Z-c8199036"
+                      },
+                      {
+                          "id":  "006-41",
+                          "title":  "PRODUCT 006-41",
+                          "image":  "assets/patterns/batch-006/product-041.png",
+                          "logId":  "20260604T114940Z-48ca4443"
+                      },
+                      {
+                          "id":  "006-42",
+                          "title":  "PRODUCT 006-42",
+                          "image":  "assets/patterns/batch-006/product-042.png",
+                          "logId":  "20260604T115024Z-b2be1eb9"
+                      },
+                      {
+                          "id":  "006-43",
+                          "title":  "PRODUCT 006-43",
+                          "image":  "assets/patterns/batch-006/product-043.png",
+                          "logId":  "20260604T115104Z-ee027e0b"
+                      },
+                      {
+                          "id":  "006-44",
+                          "title":  "PRODUCT 006-44",
+                          "image":  "assets/patterns/batch-006/product-044.png",
+                          "logId":  "20260604T115143Z-4c9e2e81"
+                      },
+                      {
+                          "id":  "006-45",
+                          "title":  "PRODUCT 006-45",
+                          "image":  "assets/patterns/batch-006/product-045.png",
+                          "logId":  "20260604T115224Z-56425425"
+                      },
+                      {
+                          "id":  "006-46",
+                          "title":  "PRODUCT 006-46",
+                          "image":  "assets/patterns/batch-006/product-046.png",
+                          "logId":  "20260604T115306Z-9fb42db0"
+                      },
+                      {
+                          "id":  "006-47",
+                          "title":  "PRODUCT 006-47",
+                          "image":  "assets/patterns/batch-006/product-047.png",
+                          "logId":  "20260604T115349Z-03fc361c"
+                      },
+                      {
+                          "id":  "006-48",
+                          "title":  "PRODUCT 006-48",
+                          "image":  "assets/patterns/batch-006/product-048.png",
+                          "logId":  "20260604T115433Z-3f9a8321"
+                      },
+                      {
+                          "id":  "006-49",
+                          "title":  "PRODUCT 006-49",
+                          "image":  "assets/patterns/batch-006/product-049.png",
+                          "logId":  "20260604T115514Z-462b2fe7"
+                      },
+                      {
+                          "id":  "006-50",
+                          "title":  "PRODUCT 006-50",
+                          "image":  "assets/patterns/batch-006/product-050.png",
+                          "logId":  "20260604T115555Z-6f509b49"
+                      },
+                      {
+                          "id":  "006-51",
+                          "title":  "PRODUCT 006-51",
+                          "image":  "assets/patterns/batch-006/product-051.png",
+                          "logId":  "20260604T115634Z-b2f8a442"
+                      },
+                      {
+                          "id":  "006-52",
+                          "title":  "PRODUCT 006-52",
+                          "image":  "assets/patterns/batch-006/product-052.png",
+                          "logId":  "20260604T115716Z-e127794b"
+                      },
+                      {
+                          "id":  "006-53",
+                          "title":  "PRODUCT 006-53",
+                          "image":  "assets/patterns/batch-006/product-053.png",
+                          "logId":  "20260604T115756Z-f0a1d676"
+                      },
+                      {
+                          "id":  "006-54",
+                          "title":  "PRODUCT 006-54",
+                          "image":  "assets/patterns/batch-006/product-054.png",
+                          "logId":  "20260604T115839Z-91afcaf6"
+                      },
+                      {
+                          "id":  "006-55",
+                          "title":  "PRODUCT 006-55",
+                          "image":  "assets/patterns/batch-006/product-055.png",
+                          "logId":  "20260604T115923Z-5ac86d5a"
+                      },
+                      {
+                          "id":  "006-56",
+                          "title":  "PRODUCT 006-56",
+                          "image":  "assets/patterns/batch-006/product-056.png",
+                          "logId":  "20260604T120007Z-573e8ef4"
+                      },
+                      {
+                          "id":  "006-57",
+                          "title":  "PRODUCT 006-57",
+                          "image":  "assets/patterns/batch-006/product-057.png",
+                          "logId":  "20260604T120049Z-d144c44f"
+                      },
+                      {
+                          "id":  "006-58",
+                          "title":  "PRODUCT 006-58",
+                          "image":  "assets/patterns/batch-006/product-058.png",
+                          "logId":  "20260604T120130Z-bbe31d5c"
+                      },
+                      {
+                          "id":  "006-59",
+                          "title":  "PRODUCT 006-59",
+                          "image":  "assets/patterns/batch-006/product-059.png",
+                          "logId":  "20260604T120214Z-5480822e"
+                      },
+                      {
+                          "id":  "006-60",
+                          "title":  "PRODUCT 006-60",
+                          "image":  "assets/patterns/batch-006/product-060.png",
+                          "logId":  "20260604T120258Z-e22c5ee6"
+                      },
+                      {
+                          "id":  "006-61",
+                          "title":  "PRODUCT 006-61",
+                          "image":  "assets/patterns/batch-006/product-061.png",
+                          "logId":  "20260604T120338Z-86ea23a6"
+                      },
+                      {
+                          "id":  "006-62",
+                          "title":  "PRODUCT 006-62",
+                          "image":  "assets/patterns/batch-006/product-062.png",
+                          "logId":  "20260604T120853Z-9c9c0172"
+                      },
+                      {
+                          "id":  "006-63",
+                          "title":  "PRODUCT 006-63",
+                          "image":  "assets/patterns/batch-006/product-063.png",
+                          "logId":  "20260604T120855Z-cc8b4140"
+                      },
+                      {
+                          "id":  "006-64",
+                          "title":  "PRODUCT 006-64",
+                          "image":  "assets/patterns/batch-006/product-064.png",
+                          "logId":  "20260604T120856Z-f7aee919"
+                      },
+                      {
+                          "id":  "006-65",
+                          "title":  "PRODUCT 006-65",
+                          "image":  "assets/patterns/batch-006/product-065.png",
+                          "logId":  "20260604T120938Z-67cb1040"
+                      },
+                      {
+                          "id":  "006-66",
+                          "title":  "PRODUCT 006-66",
+                          "image":  "assets/patterns/batch-006/product-066.png",
+                          "logId":  "20260604T120939Z-df25dd53"
+                      },
+                      {
+                          "id":  "006-67",
+                          "title":  "PRODUCT 006-67",
+                          "image":  "assets/patterns/batch-006/product-067.png",
+                          "logId":  "20260604T120941Z-839b5ed1"
+                      },
+                      {
+                          "id":  "006-68",
+                          "title":  "PRODUCT 006-68",
+                          "image":  "assets/patterns/batch-006/product-068.png",
+                          "logId":  "20260604T121017Z-9df9a71e"
+                      },
+                      {
+                          "id":  "006-69",
+                          "title":  "PRODUCT 006-69",
+                          "image":  "assets/patterns/batch-006/product-069.png",
+                          "logId":  "20260604T121028Z-d45d9f90"
+                      },
+                      {
+                          "id":  "006-70",
+                          "title":  "PRODUCT 006-70",
+                          "image":  "assets/patterns/batch-006/product-070.png",
+                          "logId":  "20260604T121105Z-2f73ba79"
+                      },
+                      {
+                          "id":  "006-71",
+                          "title":  "PRODUCT 006-71",
+                          "image":  "assets/patterns/batch-006/product-071.png",
+                          "logId":  "20260604T121147Z-ec083162"
+                      },
+                      {
+                          "id":  "006-72",
+                          "title":  "PRODUCT 006-72",
+                          "image":  "assets/patterns/batch-006/product-072.png",
+                          "logId":  "20260604T121227Z-1e0fd618"
+                      },
+                      {
+                          "id":  "006-73",
+                          "title":  "PRODUCT 006-73",
+                          "image":  "assets/patterns/batch-006/product-073.png",
+                          "logId":  "20260604T121306Z-5620ab7d"
+                      },
+                      {
+                          "id":  "006-74",
+                          "title":  "PRODUCT 006-74",
+                          "image":  "assets/patterns/batch-006/product-074.png",
+                          "logId":  "20260604T121346Z-262847e2"
+                      },
+                      {
+                          "id":  "006-75",
+                          "title":  "PRODUCT 006-75",
+                          "image":  "assets/patterns/batch-006/product-075.png",
+                          "logId":  "20260604T121427Z-3e669636"
+                      },
+                      {
+                          "id":  "006-76",
+                          "title":  "PRODUCT 006-76",
+                          "image":  "assets/patterns/batch-006/product-076.png",
+                          "logId":  "20260604T121508Z-37b055ec"
+                      },
+                      {
+                          "id":  "006-77",
+                          "title":  "PRODUCT 006-77",
+                          "image":  "assets/patterns/batch-006/product-077.png",
+                          "logId":  "20260604T121549Z-4281e91e"
+                      },
+                      {
+                          "id":  "006-78",
+                          "title":  "PRODUCT 006-78",
+                          "image":  "assets/patterns/batch-006/product-078.png",
+                          "logId":  "20260604T121630Z-8d879bdb"
+                      },
+                      {
+                          "id":  "006-79",
+                          "title":  "PRODUCT 006-79",
+                          "image":  "assets/patterns/batch-006/product-079.png",
+                          "logId":  "20260604T121711Z-042420c2"
+                      },
+                      {
+                          "id":  "006-80",
+                          "title":  "PRODUCT 006-80",
+                          "image":  "assets/patterns/batch-006/product-080.png",
+                          "logId":  "20260604T121752Z-feca0238"
+                      },
+                      {
+                          "id":  "006-81",
+                          "title":  "PRODUCT 006-81",
+                          "image":  "assets/patterns/batch-006/product-081.png",
+                          "logId":  "20260604T121832Z-b20fbfa8"
+                      },
+                      {
+                          "id":  "006-82",
+                          "title":  "PRODUCT 006-82",
+                          "image":  "assets/patterns/batch-006/product-082.png",
+                          "logId":  "20260604T121915Z-f5166d04"
+                      },
+                      {
+                          "id":  "006-83",
+                          "title":  "PRODUCT 006-83",
+                          "image":  "assets/patterns/batch-006/product-083.png",
+                          "logId":  "20260604T121958Z-48e2a603"
+                      },
+                      {
+                          "id":  "006-84",
+                          "title":  "PRODUCT 006-84",
+                          "image":  "assets/patterns/batch-006/product-084.png",
+                          "logId":  "20260604T122045Z-e1ee010e"
+                      },
+                      {
+                          "id":  "006-85",
+                          "title":  "PRODUCT 006-85",
+                          "image":  "assets/patterns/batch-006/product-085.png",
+                          "logId":  "20260604T122131Z-451bcc27"
+                      }
+                  ]
+    },
+    {
+        "id":  "batch-007",
+        "title":  "ПАРТИЯ 007",
+        "status":  "ВЫДАНА",
+        "date":  "2026-06-04",
+        "source":  "CAMERA / FOUND IMAGE",
+        "itemsCount":  13,
+        "archiveUrl":  "assets/archives/batch-007.zip",
+        "declarationNumber":  "FP-007-2026",
+        "items":  [
+                      {
+                          "id":  "007-01",
+                          "title":  "PRODUCT 007-01",
+                          "image":  "assets/patterns/batch-007/product-001.png",
+                          "logId":  "20260604T122215Z-12f138e5"
+                      },
+                      {
+                          "id":  "007-02",
+                          "title":  "PRODUCT 007-02",
+                          "image":  "assets/patterns/batch-007/product-002.png",
+                          "logId":  "20260604T122258Z-e72ca3ee"
+                      },
+                      {
+                          "id":  "007-03",
+                          "title":  "PRODUCT 007-03",
+                          "image":  "assets/patterns/batch-007/product-003.png",
+                          "logId":  "20260604T122344Z-2446bd5d"
+                      },
+                      {
+                          "id":  "007-04",
+                          "title":  "PRODUCT 007-04",
+                          "image":  "assets/patterns/batch-007/product-004.png",
+                          "logId":  "20260604T122428Z-4d27c928"
+                      },
+                      {
+                          "id":  "007-05",
+                          "title":  "PRODUCT 007-05",
+                          "image":  "assets/patterns/batch-007/product-005.png",
+                          "logId":  "20260604T122508Z-9b57cd58"
+                      },
+                      {
+                          "id":  "007-06",
+                          "title":  "PRODUCT 007-06",
+                          "image":  "assets/patterns/batch-007/product-006.png",
+                          "logId":  "20260604T122549Z-29afba06"
+                      },
+                      {
+                          "id":  "007-07",
+                          "title":  "PRODUCT 007-07",
+                          "image":  "assets/patterns/batch-007/product-007.png",
+                          "logId":  "20260604T122635Z-d3b9c39c"
+                      },
+                      {
+                          "id":  "007-08",
+                          "title":  "PRODUCT 007-08",
+                          "image":  "assets/patterns/batch-007/product-008.png",
+                          "logId":  "20260604T122716Z-0b4f4cff"
+                      },
+                      {
+                          "id":  "007-09",
+                          "title":  "PRODUCT 007-09",
+                          "image":  "assets/patterns/batch-007/product-009.png",
+                          "logId":  "20260604T122758Z-cac74f62"
+                      },
+                      {
+                          "id":  "007-10",
+                          "title":  "PRODUCT 007-10",
+                          "image":  "assets/patterns/batch-007/product-010.png",
+                          "logId":  "20260604T122838Z-fb9e8bfb"
+                      },
+                      {
+                          "id":  "007-11",
+                          "title":  "PRODUCT 007-11",
+                          "image":  "assets/patterns/batch-007/product-011.png",
+                          "logId":  "20260604T122919Z-378c058e"
+                      },
+                      {
+                          "id":  "007-12",
+                          "title":  "PRODUCT 007-12",
+                          "image":  "assets/patterns/batch-007/product-012.png",
+                          "logId":  "20260604T122959Z-e982c91b"
+                      },
+                      {
+                          "id":  "007-13",
+                          "title":  "PRODUCT 007-13",
+                          "image":  "assets/patterns/batch-007/product-013.png",
+                          "logId":  "20260604T123042Z-2b1dbb9c"
+                      }
+                  ]
+    }
+]

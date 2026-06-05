@@ -1,0 +1,5102 @@
+[
+  {
+    "id":  "run-0001",
+    "batchId":  "batch-001",
+    "productId":  "001-14",
+    "time":  "14:42:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114236Z-f11a1fd3"
+  },
+  {
+    "id":  "run-0002",
+    "batchId":  "batch-001",
+    "productId":  "001-15",
+    "time":  "14:43:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114317Z-b1930e60"
+  },
+  {
+    "id":  "run-0003",
+    "batchId":  "batch-001",
+    "productId":  "001-16",
+    "time":  "14:44:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114400Z-c273ff44"
+  },
+  {
+    "id":  "run-0004",
+    "batchId":  "batch-001",
+    "productId":  "001-17",
+    "time":  "14:44:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114443Z-bde7d996"
+  },
+  {
+    "id":  "run-0005",
+    "batchId":  "batch-001",
+    "productId":  "001-18",
+    "time":  "14:45:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114525Z-fd21786e"
+  },
+  {
+    "id":  "run-0006",
+    "batchId":  "batch-001",
+    "productId":  "001-19",
+    "time":  "14:46:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114608Z-1defa043"
+  },
+  {
+    "id":  "run-0007",
+    "batchId":  "batch-001",
+    "productId":  "001-20",
+    "time":  "14:46:50",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114650Z-64db26de"
+  },
+  {
+    "id":  "run-0008",
+    "batchId":  "batch-001",
+    "productId":  "001-21",
+    "time":  "14:47:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T114730Z-8ea79c5d"
+  },
+  {
+    "id":  "run-0009",
+    "batchId":  "batch-001",
+    "productId":  "001-22",
+    "time":  "14:51:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115105Z-832e1457"
+  },
+  {
+    "id":  "run-0010",
+    "batchId":  "batch-001",
+    "productId":  "001-23",
+    "time":  "14:51:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115147Z-66092ece"
+  },
+  {
+    "id":  "run-0011",
+    "batchId":  "batch-001",
+    "productId":  "001-24",
+    "time":  "14:52:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115231Z-551e9adb"
+  },
+  {
+    "id":  "run-0012",
+    "batchId":  "batch-001",
+    "productId":  "001-25",
+    "time":  "14:53:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115319Z-14511315"
+  },
+  {
+    "id":  "run-0013",
+    "batchId":  "batch-001",
+    "productId":  "001-26",
+    "time":  "14:54:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115403Z-9a26b3c6"
+  },
+  {
+    "id":  "run-0014",
+    "batchId":  "batch-001",
+    "productId":  "001-27",
+    "time":  "14:56:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115629Z-b7ae54a4"
+  },
+  {
+    "id":  "run-0015",
+    "batchId":  "batch-001",
+    "productId":  "001-28",
+    "time":  "14:57:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115714Z-d62fb7f8"
+  },
+  {
+    "id":  "run-0016",
+    "batchId":  "batch-001",
+    "productId":  "001-29",
+    "time":  "14:57:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115758Z-64647adf"
+  },
+  {
+    "id":  "run-0017",
+    "batchId":  "batch-001",
+    "productId":  "001-30",
+    "time":  "14:58:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115842Z-20a0c24e"
+  },
+  {
+    "id":  "run-0018",
+    "batchId":  "batch-001",
+    "productId":  "001-31",
+    "time":  "14:59:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T115926Z-6cedb61b"
+  },
+  {
+    "id":  "run-0019",
+    "batchId":  "batch-001",
+    "productId":  "001-32",
+    "time":  "15:00:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120041Z-4661a199"
+  },
+  {
+    "id":  "run-0020",
+    "batchId":  "batch-001",
+    "productId":  "001-33",
+    "time":  "15:01:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120123Z-507c2e9e"
+  },
+  {
+    "id":  "run-0021",
+    "batchId":  "batch-001",
+    "productId":  "001-34",
+    "time":  "15:02:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120207Z-3d2a4b97"
+  },
+  {
+    "id":  "run-0022",
+    "batchId":  "batch-001",
+    "productId":  "001-35",
+    "time":  "15:02:50",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120250Z-d2b6ad8e"
+  },
+  {
+    "id":  "run-0023",
+    "batchId":  "batch-001",
+    "productId":  "001-36",
+    "time":  "15:03:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120338Z-d03a7cca"
+  },
+  {
+    "id":  "run-0024",
+    "batchId":  "batch-001",
+    "productId":  "001-37",
+    "time":  "15:06:40",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120640Z-b139430c"
+  },
+  {
+    "id":  "run-0025",
+    "batchId":  "batch-001",
+    "productId":  "001-38",
+    "time":  "15:07:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120721Z-08d25c52"
+  },
+  {
+    "id":  "run-0026",
+    "batchId":  "batch-001",
+    "productId":  "001-39",
+    "time":  "15:08:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120806Z-b4e05e87"
+  },
+  {
+    "id":  "run-0027",
+    "batchId":  "batch-001",
+    "productId":  "001-40",
+    "time":  "15:08:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120849Z-7f7cdb83"
+  },
+  {
+    "id":  "run-0028",
+    "batchId":  "batch-001",
+    "productId":  "001-41",
+    "time":  "15:09:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T120933Z-cc0e41b2"
+  },
+  {
+    "id":  "run-0029",
+    "batchId":  "batch-001",
+    "productId":  "001-42",
+    "time":  "15:11:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121122Z-d0a719a2"
+  },
+  {
+    "id":  "run-0030",
+    "batchId":  "batch-001",
+    "productId":  "001-43",
+    "time":  "15:12:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121206Z-80871c93"
+  },
+  {
+    "id":  "run-0031",
+    "batchId":  "batch-001",
+    "productId":  "001-44",
+    "time":  "15:12:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121249Z-b6753e5f"
+  },
+  {
+    "id":  "run-0032",
+    "batchId":  "batch-001",
+    "productId":  "001-45",
+    "time":  "15:13:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121333Z-e442c6c6"
+  },
+  {
+    "id":  "run-0033",
+    "batchId":  "batch-001",
+    "productId":  "001-46",
+    "time":  "15:14:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121416Z-fb2fcf8d"
+  },
+  {
+    "id":  "run-0034",
+    "batchId":  "batch-001",
+    "productId":  "001-47",
+    "time":  "15:15:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121516Z-6aa4334f"
+  },
+  {
+    "id":  "run-0035",
+    "batchId":  "batch-001",
+    "productId":  "001-48",
+    "time":  "15:16:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121603Z-54f67066"
+  },
+  {
+    "id":  "run-0036",
+    "batchId":  "batch-001",
+    "productId":  "001-49",
+    "time":  "15:16:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121648Z-13ada94e"
+  },
+  {
+    "id":  "run-0037",
+    "batchId":  "batch-001",
+    "productId":  "001-50",
+    "time":  "15:17:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121732Z-ca660974"
+  },
+  {
+    "id":  "run-0038",
+    "batchId":  "batch-001",
+    "productId":  "001-51",
+    "time":  "15:18:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T121816Z-16ea16d5"
+  },
+  {
+    "id":  "run-0039",
+    "batchId":  "batch-001",
+    "productId":  "001-52",
+    "time":  "15:30:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123018Z-eaeb14a5"
+  },
+  {
+    "id":  "run-0040",
+    "batchId":  "batch-001",
+    "productId":  "001-53",
+    "time":  "15:31:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123100Z-b36e5390"
+  },
+  {
+    "id":  "run-0041",
+    "batchId":  "batch-001",
+    "productId":  "001-54",
+    "time":  "15:31:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123142Z-4d52ec54"
+  },
+  {
+    "id":  "run-0042",
+    "batchId":  "batch-001",
+    "productId":  "001-55",
+    "time":  "15:32:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123224Z-fa8bc66c"
+  },
+  {
+    "id":  "run-0043",
+    "batchId":  "batch-001",
+    "productId":  "001-56",
+    "time":  "15:33:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123308Z-8ffdddee"
+  },
+  {
+    "id":  "run-0044",
+    "batchId":  "batch-001",
+    "productId":  "001-57",
+    "time":  "15:33:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123351Z-1ad9e1c7"
+  },
+  {
+    "id":  "run-0045",
+    "batchId":  "batch-001",
+    "productId":  "001-58",
+    "time":  "15:34:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123434Z-9b956c3c"
+  },
+  {
+    "id":  "run-0046",
+    "batchId":  "batch-001",
+    "productId":  "001-59",
+    "time":  "15:35:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123518Z-18f7f201"
+  },
+  {
+    "id":  "run-0047",
+    "batchId":  "batch-001",
+    "productId":  "001-60",
+    "time":  "15:36:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123602Z-1563501a"
+  },
+  {
+    "id":  "run-0048",
+    "batchId":  "batch-001",
+    "productId":  "001-61",
+    "time":  "15:36:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T123646Z-3db7e260"
+  },
+  {
+    "id":  "run-0049",
+    "batchId":  "batch-001",
+    "productId":  "001-62",
+    "time":  "15:43:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124303Z-dcb7dea8"
+  },
+  {
+    "id":  "run-0050",
+    "batchId":  "batch-001",
+    "productId":  "001-63",
+    "time":  "15:43:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124344Z-3287714c"
+  },
+  {
+    "id":  "run-0051",
+    "batchId":  "batch-001",
+    "productId":  "001-64",
+    "time":  "15:44:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124430Z-606ac80b"
+  },
+  {
+    "id":  "run-0052",
+    "batchId":  "batch-001",
+    "productId":  "001-65",
+    "time":  "15:45:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124513Z-a5d30682"
+  },
+  {
+    "id":  "run-0053",
+    "batchId":  "batch-001",
+    "productId":  "001-66",
+    "time":  "15:46:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124601Z-4295ea5d"
+  },
+  {
+    "id":  "run-0054",
+    "batchId":  "batch-001",
+    "productId":  "001-67",
+    "time":  "15:46:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124644Z-263757ab"
+  },
+  {
+    "id":  "run-0055",
+    "batchId":  "batch-001",
+    "productId":  "001-68",
+    "time":  "15:47:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124727Z-919618c1"
+  },
+  {
+    "id":  "run-0056",
+    "batchId":  "batch-001",
+    "productId":  "001-69",
+    "time":  "15:48:20",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124820Z-6843a14c"
+  },
+  {
+    "id":  "run-0057",
+    "batchId":  "batch-001",
+    "productId":  "001-70",
+    "time":  "15:49:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124903Z-45033182"
+  },
+  {
+    "id":  "run-0058",
+    "batchId":  "batch-001",
+    "productId":  "001-71",
+    "time":  "15:49:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T124946Z-43b78367"
+  },
+  {
+    "id":  "run-0059",
+    "batchId":  "batch-001",
+    "productId":  "001-72",
+    "time":  "15:50:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125033Z-05c6d03e"
+  },
+  {
+    "id":  "run-0060",
+    "batchId":  "batch-001",
+    "productId":  "001-73",
+    "time":  "15:51:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125116Z-b39194f2"
+  },
+  {
+    "id":  "run-0061",
+    "batchId":  "batch-001",
+    "productId":  "001-74",
+    "time":  "15:51:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125159Z-f877b171"
+  },
+  {
+    "id":  "run-0062",
+    "batchId":  "batch-001",
+    "productId":  "001-75",
+    "time":  "15:52:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125242Z-fcf599a2"
+  },
+  {
+    "id":  "run-0063",
+    "batchId":  "batch-001",
+    "productId":  "001-76",
+    "time":  "15:53:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125325Z-b8ee2468"
+  },
+  {
+    "id":  "run-0064",
+    "batchId":  "batch-001",
+    "productId":  "001-77",
+    "time":  "15:54:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125408Z-d35c910f"
+  },
+  {
+    "id":  "run-0065",
+    "batchId":  "batch-001",
+    "productId":  "001-78",
+    "time":  "15:54:53",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125453Z-31b5dbc6"
+  },
+  {
+    "id":  "run-0066",
+    "batchId":  "batch-001",
+    "productId":  "001-79",
+    "time":  "15:55:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125535Z-e1fd3b44"
+  },
+  {
+    "id":  "run-0067",
+    "batchId":  "batch-001",
+    "productId":  "001-80",
+    "time":  "15:56:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125616Z-d5de92dd"
+  },
+  {
+    "id":  "run-0068",
+    "batchId":  "batch-001",
+    "productId":  "001-81",
+    "time":  "15:57:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125700Z-0e320a6e"
+  },
+  {
+    "id":  "run-0069",
+    "batchId":  "batch-001",
+    "productId":  "001-82",
+    "time":  "15:57:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125745Z-79adaf26"
+  },
+  {
+    "id":  "run-0070",
+    "batchId":  "batch-001",
+    "productId":  "001-83",
+    "time":  "15:58:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125827Z-180e3f9b"
+  },
+  {
+    "id":  "run-0071",
+    "batchId":  "batch-001",
+    "productId":  "001-84",
+    "time":  "15:59:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125912Z-1abdb3f2"
+  },
+  {
+    "id":  "run-0072",
+    "batchId":  "batch-001",
+    "productId":  "001-85",
+    "time":  "15:59:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T125955Z-ffae4730"
+  },
+  {
+    "id":  "run-0073",
+    "batchId":  "batch-002",
+    "productId":  "002-01",
+    "time":  "16:00:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130039Z-27862030"
+  },
+  {
+    "id":  "run-0074",
+    "batchId":  "batch-002",
+    "productId":  "002-02",
+    "time":  "16:01:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130121Z-8dbda23e"
+  },
+  {
+    "id":  "run-0075",
+    "batchId":  "batch-002",
+    "productId":  "002-03",
+    "time":  "16:02:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130202Z-a8d21b4a"
+  },
+  {
+    "id":  "run-0076",
+    "batchId":  "batch-002",
+    "productId":  "002-04",
+    "time":  "16:02:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130248Z-f0edc412"
+  },
+  {
+    "id":  "run-0077",
+    "batchId":  "batch-002",
+    "productId":  "002-05",
+    "time":  "16:03:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130332Z-9057f249"
+  },
+  {
+    "id":  "run-0078",
+    "batchId":  "batch-002",
+    "productId":  "002-06",
+    "time":  "16:04:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130415Z-baf05d99"
+  },
+  {
+    "id":  "run-0079",
+    "batchId":  "batch-002",
+    "productId":  "002-07",
+    "time":  "16:04:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130458Z-a8443786"
+  },
+  {
+    "id":  "run-0080",
+    "batchId":  "batch-002",
+    "productId":  "002-08",
+    "time":  "16:05:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130541Z-46234315"
+  },
+  {
+    "id":  "run-0081",
+    "batchId":  "batch-002",
+    "productId":  "002-09",
+    "time":  "16:06:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130624Z-dae8b7cc"
+  },
+  {
+    "id":  "run-0082",
+    "batchId":  "batch-002",
+    "productId":  "002-10",
+    "time":  "16:07:10",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130710Z-6340cf5d"
+  },
+  {
+    "id":  "run-0083",
+    "batchId":  "batch-002",
+    "productId":  "002-11",
+    "time":  "16:07:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130751Z-9a398ab5"
+  },
+  {
+    "id":  "run-0084",
+    "batchId":  "batch-002",
+    "productId":  "002-12",
+    "time":  "16:08:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130836Z-6ff0912a"
+  },
+  {
+    "id":  "run-0085",
+    "batchId":  "batch-002",
+    "productId":  "002-13",
+    "time":  "16:09:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T130921Z-417ad865"
+  },
+  {
+    "id":  "run-0086",
+    "batchId":  "batch-002",
+    "productId":  "002-14",
+    "time":  "16:10:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131004Z-6201fc4a"
+  },
+  {
+    "id":  "run-0087",
+    "batchId":  "batch-002",
+    "productId":  "002-15",
+    "time":  "16:10:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131047Z-ab039ec6"
+  },
+  {
+    "id":  "run-0088",
+    "batchId":  "batch-002",
+    "productId":  "002-16",
+    "time":  "16:11:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131131Z-6def38f0"
+  },
+  {
+    "id":  "run-0089",
+    "batchId":  "batch-002",
+    "productId":  "002-17",
+    "time":  "16:12:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131215Z-56fcab7f"
+  },
+  {
+    "id":  "run-0090",
+    "batchId":  "batch-002",
+    "productId":  "002-18",
+    "time":  "16:12:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131258Z-5ac38645"
+  },
+  {
+    "id":  "run-0091",
+    "batchId":  "batch-002",
+    "productId":  "002-19",
+    "time":  "16:13:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131341Z-b08c6fce"
+  },
+  {
+    "id":  "run-0092",
+    "batchId":  "batch-002",
+    "productId":  "002-20",
+    "time":  "16:14:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131425Z-68d87751"
+  },
+  {
+    "id":  "run-0093",
+    "batchId":  "batch-002",
+    "productId":  "002-21",
+    "time":  "16:15:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131509Z-b68685c3"
+  },
+  {
+    "id":  "run-0094",
+    "batchId":  "batch-002",
+    "productId":  "002-22",
+    "time":  "16:15:53",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131553Z-a1d3f283"
+  },
+  {
+    "id":  "run-0095",
+    "batchId":  "batch-002",
+    "productId":  "002-23",
+    "time":  "16:16:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131639Z-d2b24bfe"
+  },
+  {
+    "id":  "run-0096",
+    "batchId":  "batch-002",
+    "productId":  "002-24",
+    "time":  "16:17:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131724Z-fdb7ca82"
+  },
+  {
+    "id":  "run-0097",
+    "batchId":  "batch-002",
+    "productId":  "002-25",
+    "time":  "16:18:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131806Z-bf212dab"
+  },
+  {
+    "id":  "run-0098",
+    "batchId":  "batch-002",
+    "productId":  "002-26",
+    "time":  "16:18:50",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131850Z-f3b138a0"
+  },
+  {
+    "id":  "run-0099",
+    "batchId":  "batch-002",
+    "productId":  "002-27",
+    "time":  "16:19:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T131934Z-a9591a8d"
+  },
+  {
+    "id":  "run-0100",
+    "batchId":  "batch-002",
+    "productId":  "002-28",
+    "time":  "16:20:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132018Z-51d8fddf"
+  },
+  {
+    "id":  "run-0101",
+    "batchId":  "batch-002",
+    "productId":  "002-29",
+    "time":  "16:21:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132101Z-d202741b"
+  },
+  {
+    "id":  "run-0102",
+    "batchId":  "batch-002",
+    "productId":  "002-30",
+    "time":  "16:21:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132146Z-dff1e65e"
+  },
+  {
+    "id":  "run-0103",
+    "batchId":  "batch-002",
+    "productId":  "002-31",
+    "time":  "16:22:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132229Z-9b9437fb"
+  },
+  {
+    "id":  "run-0104",
+    "batchId":  "batch-002",
+    "productId":  "002-32",
+    "time":  "16:23:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132312Z-9e47e714"
+  },
+  {
+    "id":  "run-0105",
+    "batchId":  "batch-002",
+    "productId":  "002-33",
+    "time":  "16:23:54",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132354Z-d865725c"
+  },
+  {
+    "id":  "run-0106",
+    "batchId":  "batch-002",
+    "productId":  "002-34",
+    "time":  "16:24:40",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132440Z-761957a6"
+  },
+  {
+    "id":  "run-0107",
+    "batchId":  "batch-002",
+    "productId":  "002-35",
+    "time":  "16:25:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132523Z-b685fc1e"
+  },
+  {
+    "id":  "run-0108",
+    "batchId":  "batch-002",
+    "productId":  "002-36",
+    "time":  "16:26:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132607Z-6e08a298"
+  },
+  {
+    "id":  "run-0109",
+    "batchId":  "batch-002",
+    "productId":  "002-37",
+    "time":  "16:26:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132648Z-39d0db66"
+  },
+  {
+    "id":  "run-0110",
+    "batchId":  "batch-002",
+    "productId":  "002-38",
+    "time":  "16:27:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132731Z-3082c97c"
+  },
+  {
+    "id":  "run-0111",
+    "batchId":  "batch-002",
+    "productId":  "002-39",
+    "time":  "16:28:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132813Z-fffcd22c"
+  },
+  {
+    "id":  "run-0112",
+    "batchId":  "batch-002",
+    "productId":  "002-40",
+    "time":  "16:28:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132856Z-fe830bec"
+  },
+  {
+    "id":  "run-0113",
+    "batchId":  "batch-002",
+    "productId":  "002-41",
+    "time":  "16:29:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T132943Z-6a94a28a"
+  },
+  {
+    "id":  "run-0114",
+    "batchId":  "batch-002",
+    "productId":  "002-42",
+    "time":  "16:30:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T133027Z-602edbf2"
+  },
+  {
+    "id":  "run-0115",
+    "batchId":  "batch-002",
+    "productId":  "002-43",
+    "time":  "16:31:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T133111Z-8c5dba0d"
+  },
+  {
+    "id":  "run-0116",
+    "batchId":  "batch-002",
+    "productId":  "002-44",
+    "time":  "16:31:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T133155Z-066acc50"
+  },
+  {
+    "id":  "run-0117",
+    "batchId":  "batch-002",
+    "productId":  "002-45",
+    "time":  "16:32:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T133238Z-b8c8cecd"
+  },
+  {
+    "id":  "run-0118",
+    "batchId":  "batch-002",
+    "productId":  "002-46",
+    "time":  "16:33:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T133322Z-5906b290"
+  },
+  {
+    "id":  "run-0119",
+    "batchId":  "batch-002",
+    "productId":  "002-47",
+    "time":  "16:40:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134042Z-12c4949f"
+  },
+  {
+    "id":  "run-0120",
+    "batchId":  "batch-002",
+    "productId":  "002-48",
+    "time":  "16:41:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134124Z-b7c42fd7"
+  },
+  {
+    "id":  "run-0121",
+    "batchId":  "batch-002",
+    "productId":  "002-49",
+    "time":  "16:42:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134208Z-f3d83473"
+  },
+  {
+    "id":  "run-0122",
+    "batchId":  "batch-002",
+    "productId":  "002-50",
+    "time":  "16:42:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134251Z-51470ee8"
+  },
+  {
+    "id":  "run-0123",
+    "batchId":  "batch-002",
+    "productId":  "002-51",
+    "time":  "16:43:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134335Z-f4168e2d"
+  },
+  {
+    "id":  "run-0124",
+    "batchId":  "batch-002",
+    "productId":  "002-52",
+    "time":  "16:44:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134419Z-54ac85d3"
+  },
+  {
+    "id":  "run-0125",
+    "batchId":  "batch-002",
+    "productId":  "002-53",
+    "time":  "16:45:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134502Z-a2e3645d"
+  },
+  {
+    "id":  "run-0126",
+    "batchId":  "batch-002",
+    "productId":  "002-54",
+    "time":  "16:45:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134544Z-b92f320c"
+  },
+  {
+    "id":  "run-0127",
+    "batchId":  "batch-002",
+    "productId":  "002-55",
+    "time":  "16:46:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134628Z-541bde2b"
+  },
+  {
+    "id":  "run-0128",
+    "batchId":  "batch-002",
+    "productId":  "002-56",
+    "time":  "16:47:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T134711Z-aa5826d9"
+  },
+  {
+    "id":  "run-0129",
+    "batchId":  "batch-002",
+    "productId":  "002-57",
+    "time":  "16:54:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T135435Z-70d4ff40"
+  },
+  {
+    "id":  "run-0130",
+    "batchId":  "batch-002",
+    "productId":  "002-58",
+    "time":  "16:55:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T135516Z-8e1f8b15"
+  },
+  {
+    "id":  "run-0131",
+    "batchId":  "batch-002",
+    "productId":  "002-59",
+    "time":  "16:55:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T135559Z-f9418880"
+  },
+  {
+    "id":  "run-0132",
+    "batchId":  "batch-002",
+    "productId":  "002-60",
+    "time":  "16:56:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T135644Z-14ed2872"
+  },
+  {
+    "id":  "run-0133",
+    "batchId":  "batch-002",
+    "productId":  "002-61",
+    "time":  "16:57:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T135729Z-37b32538"
+  },
+  {
+    "id":  "run-0134",
+    "batchId":  "batch-002",
+    "productId":  "002-62",
+    "time":  "17:14:10",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141410Z-bdb5d4b7"
+  },
+  {
+    "id":  "run-0135",
+    "batchId":  "batch-002",
+    "productId":  "002-63",
+    "time":  "17:14:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141451Z-21dd315c"
+  },
+  {
+    "id":  "run-0136",
+    "batchId":  "batch-002",
+    "productId":  "002-64",
+    "time":  "17:15:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141536Z-e486bb36"
+  },
+  {
+    "id":  "run-0137",
+    "batchId":  "batch-002",
+    "productId":  "002-65",
+    "time":  "17:16:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141619Z-6c78fb2d"
+  },
+  {
+    "id":  "run-0138",
+    "batchId":  "batch-002",
+    "productId":  "002-66",
+    "time":  "17:17:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141702Z-b4bc7e66"
+  },
+  {
+    "id":  "run-0139",
+    "batchId":  "batch-002",
+    "productId":  "002-67",
+    "time":  "17:17:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141745Z-cea2c1ec"
+  },
+  {
+    "id":  "run-0140",
+    "batchId":  "batch-002",
+    "productId":  "002-68",
+    "time":  "17:18:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141829Z-327f8a56"
+  },
+  {
+    "id":  "run-0141",
+    "batchId":  "batch-002",
+    "productId":  "002-69",
+    "time":  "17:19:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141912Z-e463bf8e"
+  },
+  {
+    "id":  "run-0142",
+    "batchId":  "batch-002",
+    "productId":  "002-70",
+    "time":  "17:19:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T141956Z-e0bf6b1f"
+  },
+  {
+    "id":  "run-0143",
+    "batchId":  "batch-002",
+    "productId":  "002-71",
+    "time":  "17:20:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142038Z-52c57b36"
+  },
+  {
+    "id":  "run-0144",
+    "batchId":  "batch-002",
+    "productId":  "002-72",
+    "time":  "17:21:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142123Z-3834077e"
+  },
+  {
+    "id":  "run-0145",
+    "batchId":  "batch-002",
+    "productId":  "002-73",
+    "time":  "17:22:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142205Z-eb594be6"
+  },
+  {
+    "id":  "run-0146",
+    "batchId":  "batch-002",
+    "productId":  "002-74",
+    "time":  "17:22:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142248Z-62296fe7"
+  },
+  {
+    "id":  "run-0147",
+    "batchId":  "batch-002",
+    "productId":  "002-75",
+    "time":  "17:23:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142330Z-d238b74b"
+  },
+  {
+    "id":  "run-0148",
+    "batchId":  "batch-002",
+    "productId":  "002-76",
+    "time":  "17:24:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142413Z-21b4d391"
+  },
+  {
+    "id":  "run-0149",
+    "batchId":  "batch-002",
+    "productId":  "002-77",
+    "time":  "17:24:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142455Z-e1edc0bc"
+  },
+  {
+    "id":  "run-0150",
+    "batchId":  "batch-002",
+    "productId":  "002-78",
+    "time":  "17:25:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142539Z-446a61a9"
+  },
+  {
+    "id":  "run-0151",
+    "batchId":  "batch-002",
+    "productId":  "002-79",
+    "time":  "17:26:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142621Z-6da64a76"
+  },
+  {
+    "id":  "run-0152",
+    "batchId":  "batch-002",
+    "productId":  "002-80",
+    "time":  "17:27:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142704Z-d59ae402"
+  },
+  {
+    "id":  "run-0153",
+    "batchId":  "batch-002",
+    "productId":  "002-81",
+    "time":  "17:27:50",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142750Z-a0435c17"
+  },
+  {
+    "id":  "run-0154",
+    "batchId":  "batch-002",
+    "productId":  "002-82",
+    "time":  "17:28:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142834Z-2792af86"
+  },
+  {
+    "id":  "run-0155",
+    "batchId":  "batch-002",
+    "productId":  "002-83",
+    "time":  "17:29:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142917Z-9c2bd7be"
+  },
+  {
+    "id":  "run-0156",
+    "batchId":  "batch-002",
+    "productId":  "002-84",
+    "time":  "17:29:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T142959Z-be7d40d1"
+  },
+  {
+    "id":  "run-0157",
+    "batchId":  "batch-002",
+    "productId":  "002-85",
+    "time":  "17:30:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143044Z-b04f0e13"
+  },
+  {
+    "id":  "run-0158",
+    "batchId":  "batch-003",
+    "productId":  "003-01",
+    "time":  "17:31:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143126Z-9a41a840"
+  },
+  {
+    "id":  "run-0159",
+    "batchId":  "batch-003",
+    "productId":  "003-02",
+    "time":  "17:32:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143209Z-62310f47"
+  },
+  {
+    "id":  "run-0160",
+    "batchId":  "batch-003",
+    "productId":  "003-03",
+    "time":  "17:32:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143251Z-eea56089"
+  },
+  {
+    "id":  "run-0161",
+    "batchId":  "batch-003",
+    "productId":  "003-04",
+    "time":  "17:33:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143334Z-d18b497f"
+  },
+  {
+    "id":  "run-0162",
+    "batchId":  "batch-003",
+    "productId":  "003-05",
+    "time":  "17:34:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143417Z-39f65684"
+  },
+  {
+    "id":  "run-0163",
+    "batchId":  "batch-003",
+    "productId":  "003-06",
+    "time":  "17:35:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143500Z-6e9ab38d"
+  },
+  {
+    "id":  "run-0164",
+    "batchId":  "batch-003",
+    "productId":  "003-07",
+    "time":  "17:35:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143542Z-23c6512c"
+  },
+  {
+    "id":  "run-0165",
+    "batchId":  "batch-003",
+    "productId":  "003-08",
+    "time":  "17:36:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143624Z-8b558a2d"
+  },
+  {
+    "id":  "run-0166",
+    "batchId":  "batch-003",
+    "productId":  "003-09",
+    "time":  "17:37:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143706Z-719beb62"
+  },
+  {
+    "id":  "run-0167",
+    "batchId":  "batch-003",
+    "productId":  "003-10",
+    "time":  "17:37:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143749Z-01c09db3"
+  },
+  {
+    "id":  "run-0168",
+    "batchId":  "batch-003",
+    "productId":  "003-11",
+    "time":  "17:38:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143833Z-07405ad9"
+  },
+  {
+    "id":  "run-0169",
+    "batchId":  "batch-003",
+    "productId":  "003-12",
+    "time":  "17:39:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143915Z-d14bd4a3"
+  },
+  {
+    "id":  "run-0170",
+    "batchId":  "batch-003",
+    "productId":  "003-13",
+    "time":  "17:39:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T143959Z-44ef2a45"
+  },
+  {
+    "id":  "run-0171",
+    "batchId":  "batch-003",
+    "productId":  "003-14",
+    "time":  "17:40:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144041Z-b06be17c"
+  },
+  {
+    "id":  "run-0172",
+    "batchId":  "batch-003",
+    "productId":  "003-15",
+    "time":  "17:41:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144123Z-700c6346"
+  },
+  {
+    "id":  "run-0173",
+    "batchId":  "batch-003",
+    "productId":  "003-16",
+    "time":  "17:42:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144207Z-bb10baa2"
+  },
+  {
+    "id":  "run-0174",
+    "batchId":  "batch-003",
+    "productId":  "003-17",
+    "time":  "17:42:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144249Z-711be09c"
+  },
+  {
+    "id":  "run-0175",
+    "batchId":  "batch-003",
+    "productId":  "003-18",
+    "time":  "17:43:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144332Z-59ad931c"
+  },
+  {
+    "id":  "run-0176",
+    "batchId":  "batch-003",
+    "productId":  "003-19",
+    "time":  "17:44:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144416Z-8dd1c5e9"
+  },
+  {
+    "id":  "run-0177",
+    "batchId":  "batch-003",
+    "productId":  "003-20",
+    "time":  "17:44:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144459Z-7fcdf27b"
+  },
+  {
+    "id":  "run-0178",
+    "batchId":  "batch-003",
+    "productId":  "003-21",
+    "time":  "17:45:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144541Z-9e8e0995"
+  },
+  {
+    "id":  "run-0179",
+    "batchId":  "batch-003",
+    "productId":  "003-22",
+    "time":  "17:46:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144624Z-c694b3d2"
+  },
+  {
+    "id":  "run-0180",
+    "batchId":  "batch-003",
+    "productId":  "003-23",
+    "time":  "17:47:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144707Z-7d3d39e4"
+  },
+  {
+    "id":  "run-0181",
+    "batchId":  "batch-003",
+    "productId":  "003-24",
+    "time":  "17:47:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144751Z-6f2eccac"
+  },
+  {
+    "id":  "run-0182",
+    "batchId":  "batch-003",
+    "productId":  "003-25",
+    "time":  "17:48:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144834Z-cffd33ba"
+  },
+  {
+    "id":  "run-0183",
+    "batchId":  "batch-003",
+    "productId":  "003-26",
+    "time":  "17:49:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144917Z-c17727e3"
+  },
+  {
+    "id":  "run-0184",
+    "batchId":  "batch-003",
+    "productId":  "003-27",
+    "time":  "17:49:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T144958Z-75204690"
+  },
+  {
+    "id":  "run-0185",
+    "batchId":  "batch-003",
+    "productId":  "003-28",
+    "time":  "17:50:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145039Z-5a5ca7ad"
+  },
+  {
+    "id":  "run-0186",
+    "batchId":  "batch-003",
+    "productId":  "003-29",
+    "time":  "17:51:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145122Z-0c73f4bd"
+  },
+  {
+    "id":  "run-0187",
+    "batchId":  "batch-003",
+    "productId":  "003-30",
+    "time":  "17:52:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145205Z-adfa436f"
+  },
+  {
+    "id":  "run-0188",
+    "batchId":  "batch-003",
+    "productId":  "003-31",
+    "time":  "17:52:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145247Z-36aeddd2"
+  },
+  {
+    "id":  "run-0189",
+    "batchId":  "batch-003",
+    "productId":  "003-32",
+    "time":  "17:53:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145330Z-a37d3eed"
+  },
+  {
+    "id":  "run-0190",
+    "batchId":  "batch-003",
+    "productId":  "003-33",
+    "time":  "17:54:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145413Z-17161ebc"
+  },
+  {
+    "id":  "run-0191",
+    "batchId":  "batch-003",
+    "productId":  "003-34",
+    "time":  "17:54:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145458Z-9abc8d8b"
+  },
+  {
+    "id":  "run-0192",
+    "batchId":  "batch-003",
+    "productId":  "003-35",
+    "time":  "17:55:40",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145540Z-8fec6ef2"
+  },
+  {
+    "id":  "run-0193",
+    "batchId":  "batch-003",
+    "productId":  "003-36",
+    "time":  "17:56:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145624Z-28b82571"
+  },
+  {
+    "id":  "run-0194",
+    "batchId":  "batch-003",
+    "productId":  "003-37",
+    "time":  "17:57:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145707Z-fe33321e"
+  },
+  {
+    "id":  "run-0195",
+    "batchId":  "batch-003",
+    "productId":  "003-38",
+    "time":  "17:57:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145749Z-6978af14"
+  },
+  {
+    "id":  "run-0196",
+    "batchId":  "batch-003",
+    "productId":  "003-39",
+    "time":  "17:58:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145838Z-cb7fe28a"
+  },
+  {
+    "id":  "run-0197",
+    "batchId":  "batch-003",
+    "productId":  "003-40",
+    "time":  "17:59:20",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T145920Z-c859ae01"
+  },
+  {
+    "id":  "run-0198",
+    "batchId":  "batch-003",
+    "productId":  "003-41",
+    "time":  "18:00:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150003Z-3060e5ae"
+  },
+  {
+    "id":  "run-0199",
+    "batchId":  "batch-003",
+    "productId":  "003-42",
+    "time":  "18:00:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150049Z-7329367b"
+  },
+  {
+    "id":  "run-0200",
+    "batchId":  "batch-003",
+    "productId":  "003-43",
+    "time":  "18:01:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150134Z-2a0fd878"
+  },
+  {
+    "id":  "run-0201",
+    "batchId":  "batch-003",
+    "productId":  "003-44",
+    "time":  "18:02:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150216Z-4d8140e3"
+  },
+  {
+    "id":  "run-0202",
+    "batchId":  "batch-003",
+    "productId":  "003-45",
+    "time":  "18:03:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150301Z-a7e81c32"
+  },
+  {
+    "id":  "run-0203",
+    "batchId":  "batch-003",
+    "productId":  "003-46",
+    "time":  "18:03:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150344Z-83d7a6da"
+  },
+  {
+    "id":  "run-0204",
+    "batchId":  "batch-003",
+    "productId":  "003-47",
+    "time":  "18:04:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150428Z-0d4be577"
+  },
+  {
+    "id":  "run-0205",
+    "batchId":  "batch-003",
+    "productId":  "003-48",
+    "time":  "18:05:10",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150510Z-cbd23de8"
+  },
+  {
+    "id":  "run-0206",
+    "batchId":  "batch-003",
+    "productId":  "003-49",
+    "time":  "18:05:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150552Z-f472b636"
+  },
+  {
+    "id":  "run-0207",
+    "batchId":  "batch-003",
+    "productId":  "003-50",
+    "time":  "18:06:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150636Z-87ae842a"
+  },
+  {
+    "id":  "run-0208",
+    "batchId":  "batch-003",
+    "productId":  "003-51",
+    "time":  "18:07:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150719Z-a0125b3c"
+  },
+  {
+    "id":  "run-0209",
+    "batchId":  "batch-003",
+    "productId":  "003-52",
+    "time":  "18:08:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150806Z-e71589f4"
+  },
+  {
+    "id":  "run-0210",
+    "batchId":  "batch-003",
+    "productId":  "003-53",
+    "time":  "18:08:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150849Z-7968dd2a"
+  },
+  {
+    "id":  "run-0211",
+    "batchId":  "batch-003",
+    "productId":  "003-54",
+    "time":  "18:09:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T150931Z-53c65f37"
+  },
+  {
+    "id":  "run-0212",
+    "batchId":  "batch-003",
+    "productId":  "003-55",
+    "time":  "18:10:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151012Z-597b0018"
+  },
+  {
+    "id":  "run-0213",
+    "batchId":  "batch-003",
+    "productId":  "003-56",
+    "time":  "18:10:57",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151057Z-b8a365d1"
+  },
+  {
+    "id":  "run-0214",
+    "batchId":  "batch-003",
+    "productId":  "003-57",
+    "time":  "18:11:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151141Z-9298330d"
+  },
+  {
+    "id":  "run-0215",
+    "batchId":  "batch-003",
+    "productId":  "003-58",
+    "time":  "18:12:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151224Z-e92b47a1"
+  },
+  {
+    "id":  "run-0216",
+    "batchId":  "batch-003",
+    "productId":  "003-59",
+    "time":  "18:13:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151311Z-92fcffbe"
+  },
+  {
+    "id":  "run-0217",
+    "batchId":  "batch-003",
+    "productId":  "003-60",
+    "time":  "18:13:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151356Z-ef1843f2"
+  },
+  {
+    "id":  "run-0218",
+    "batchId":  "batch-003",
+    "productId":  "003-61",
+    "time":  "18:14:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260603T151438Z-5505abb2"
+  },
+  {
+    "id":  "run-0219",
+    "batchId":  "batch-003",
+    "productId":  "003-62",
+    "time":  "20:35:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173552Z-74c37a2a"
+  },
+  {
+    "id":  "run-0220",
+    "batchId":  "batch-003",
+    "productId":  "003-63",
+    "time":  "20:36:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173639Z-9b59834b"
+  },
+  {
+    "id":  "run-0221",
+    "batchId":  "batch-003",
+    "productId":  "003-64",
+    "time":  "20:37:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173722Z-12c4bd7a"
+  },
+  {
+    "id":  "run-0222",
+    "batchId":  "batch-003",
+    "productId":  "003-65",
+    "time":  "20:38:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173806Z-90bdbd76"
+  },
+  {
+    "id":  "run-0223",
+    "batchId":  "batch-003",
+    "productId":  "003-66",
+    "time":  "20:38:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173852Z-86e920de"
+  },
+  {
+    "id":  "run-0224",
+    "batchId":  "batch-003",
+    "productId":  "003-67",
+    "time":  "20:39:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T173935Z-58451fe3"
+  },
+  {
+    "id":  "run-0225",
+    "batchId":  "batch-003",
+    "productId":  "003-68",
+    "time":  "20:40:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174017Z-f487dc4d"
+  },
+  {
+    "id":  "run-0226",
+    "batchId":  "batch-003",
+    "productId":  "003-69",
+    "time":  "20:41:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174101Z-997b9307"
+  },
+  {
+    "id":  "run-0227",
+    "batchId":  "batch-003",
+    "productId":  "003-70",
+    "time":  "20:41:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174145Z-d8eadb79"
+  },
+  {
+    "id":  "run-0228",
+    "batchId":  "batch-003",
+    "productId":  "003-71",
+    "time":  "20:42:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174233Z-55d1f5cb"
+  },
+  {
+    "id":  "run-0229",
+    "batchId":  "batch-003",
+    "productId":  "003-72",
+    "time":  "20:43:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174319Z-abbd711d"
+  },
+  {
+    "id":  "run-0230",
+    "batchId":  "batch-003",
+    "productId":  "003-73",
+    "time":  "20:44:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174405Z-cbe7eb1e"
+  },
+  {
+    "id":  "run-0231",
+    "batchId":  "batch-003",
+    "productId":  "003-74",
+    "time":  "20:44:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174449Z-29f4edf2"
+  },
+  {
+    "id":  "run-0232",
+    "batchId":  "batch-003",
+    "productId":  "003-75",
+    "time":  "20:45:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174536Z-77bb6a1e"
+  },
+  {
+    "id":  "run-0233",
+    "batchId":  "batch-003",
+    "productId":  "003-76",
+    "time":  "20:46:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174624Z-5f8fd7d6"
+  },
+  {
+    "id":  "run-0234",
+    "batchId":  "batch-003",
+    "productId":  "003-77",
+    "time":  "20:47:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174712Z-068a63e8"
+  },
+  {
+    "id":  "run-0235",
+    "batchId":  "batch-003",
+    "productId":  "003-78",
+    "time":  "20:48:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174802Z-1936daab"
+  },
+  {
+    "id":  "run-0236",
+    "batchId":  "batch-003",
+    "productId":  "003-79",
+    "time":  "20:48:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174852Z-fce9edc9"
+  },
+  {
+    "id":  "run-0237",
+    "batchId":  "batch-003",
+    "productId":  "003-80",
+    "time":  "20:49:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T174942Z-d6805bd9"
+  },
+  {
+    "id":  "run-0238",
+    "batchId":  "batch-003",
+    "productId":  "003-81",
+    "time":  "20:50:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175029Z-0d4694b0"
+  },
+  {
+    "id":  "run-0239",
+    "batchId":  "batch-003",
+    "productId":  "003-82",
+    "time":  "20:51:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175118Z-d7c32710"
+  },
+  {
+    "id":  "run-0240",
+    "batchId":  "batch-003",
+    "productId":  "003-83",
+    "time":  "20:52:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175206Z-d2dad411"
+  },
+  {
+    "id":  "run-0241",
+    "batchId":  "batch-003",
+    "productId":  "003-84",
+    "time":  "20:52:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175258Z-e8d7edcf"
+  },
+  {
+    "id":  "run-0242",
+    "batchId":  "batch-003",
+    "productId":  "003-85",
+    "time":  "20:53:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175348Z-8d75b7da"
+  },
+  {
+    "id":  "run-0243",
+    "batchId":  "batch-004",
+    "productId":  "004-01",
+    "time":  "20:54:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175436Z-8bc89fb7"
+  },
+  {
+    "id":  "run-0244",
+    "batchId":  "batch-004",
+    "productId":  "004-02",
+    "time":  "20:55:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175522Z-4e9cd1e7"
+  },
+  {
+    "id":  "run-0245",
+    "batchId":  "batch-004",
+    "productId":  "004-03",
+    "time":  "20:56:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175612Z-da7708bb"
+  },
+  {
+    "id":  "run-0246",
+    "batchId":  "batch-004",
+    "productId":  "004-04",
+    "time":  "20:57:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175702Z-3c765c13"
+  },
+  {
+    "id":  "run-0247",
+    "batchId":  "batch-004",
+    "productId":  "004-05",
+    "time":  "20:57:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175752Z-63a17498"
+  },
+  {
+    "id":  "run-0248",
+    "batchId":  "batch-004",
+    "productId":  "004-06",
+    "time":  "20:58:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175845Z-d29b6c44"
+  },
+  {
+    "id":  "run-0249",
+    "batchId":  "batch-004",
+    "productId":  "004-07",
+    "time":  "20:59:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T175934Z-4ef5d7a7"
+  },
+  {
+    "id":  "run-0250",
+    "batchId":  "batch-004",
+    "productId":  "004-08",
+    "time":  "21:00:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180022Z-90df834e"
+  },
+  {
+    "id":  "run-0251",
+    "batchId":  "batch-004",
+    "productId":  "004-09",
+    "time":  "21:01:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180111Z-0ffb5249"
+  },
+  {
+    "id":  "run-0252",
+    "batchId":  "batch-004",
+    "productId":  "004-10",
+    "time":  "21:01:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180158Z-db2c740c"
+  },
+  {
+    "id":  "run-0253",
+    "batchId":  "batch-004",
+    "productId":  "004-11",
+    "time":  "21:02:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180246Z-31b51a92"
+  },
+  {
+    "id":  "run-0254",
+    "batchId":  "batch-004",
+    "productId":  "004-12",
+    "time":  "21:03:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180333Z-96ffd2d8"
+  },
+  {
+    "id":  "run-0255",
+    "batchId":  "batch-004",
+    "productId":  "004-13",
+    "time":  "21:04:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180423Z-621a64fc"
+  },
+  {
+    "id":  "run-0256",
+    "batchId":  "batch-004",
+    "productId":  "004-14",
+    "time":  "21:05:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180511Z-0d3026d6"
+  },
+  {
+    "id":  "run-0257",
+    "batchId":  "batch-004",
+    "productId":  "004-15",
+    "time":  "21:05:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180559Z-d6b81a1a"
+  },
+  {
+    "id":  "run-0258",
+    "batchId":  "batch-004",
+    "productId":  "004-16",
+    "time":  "21:06:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180647Z-2f94b5a8"
+  },
+  {
+    "id":  "run-0259",
+    "batchId":  "batch-004",
+    "productId":  "004-17",
+    "time":  "21:07:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180735Z-5dbb1e0b"
+  },
+  {
+    "id":  "run-0260",
+    "batchId":  "batch-004",
+    "productId":  "004-18",
+    "time":  "21:08:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180823Z-e88057ce"
+  },
+  {
+    "id":  "run-0261",
+    "batchId":  "batch-004",
+    "productId":  "004-19",
+    "time":  "21:09:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T180912Z-0a97ed67"
+  },
+  {
+    "id":  "run-0262",
+    "batchId":  "batch-004",
+    "productId":  "004-20",
+    "time":  "21:10:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181000Z-fabb4cde"
+  },
+  {
+    "id":  "run-0263",
+    "batchId":  "batch-004",
+    "productId":  "004-21",
+    "time":  "21:10:57",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181057Z-9e51e83f"
+  },
+  {
+    "id":  "run-0264",
+    "batchId":  "batch-004",
+    "productId":  "004-22",
+    "time":  "21:11:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181145Z-d8197f7a"
+  },
+  {
+    "id":  "run-0265",
+    "batchId":  "batch-004",
+    "productId":  "004-23",
+    "time":  "21:12:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181235Z-7c5ac22d"
+  },
+  {
+    "id":  "run-0266",
+    "batchId":  "batch-004",
+    "productId":  "004-24",
+    "time":  "21:13:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181321Z-aa732319"
+  },
+  {
+    "id":  "run-0267",
+    "batchId":  "batch-004",
+    "productId":  "004-25",
+    "time":  "21:14:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181409Z-9bcfba3b"
+  },
+  {
+    "id":  "run-0268",
+    "batchId":  "batch-004",
+    "productId":  "004-26",
+    "time":  "21:14:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181456Z-e3bbbefa"
+  },
+  {
+    "id":  "run-0269",
+    "batchId":  "batch-004",
+    "productId":  "004-27",
+    "time":  "21:15:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181542Z-b118a03f"
+  },
+  {
+    "id":  "run-0270",
+    "batchId":  "batch-004",
+    "productId":  "004-28",
+    "time":  "21:16:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181628Z-a5a62733"
+  },
+  {
+    "id":  "run-0271",
+    "batchId":  "batch-004",
+    "productId":  "004-29",
+    "time":  "21:17:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181715Z-39279680"
+  },
+  {
+    "id":  "run-0272",
+    "batchId":  "batch-004",
+    "productId":  "004-30",
+    "time":  "21:18:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181802Z-ff67b742"
+  },
+  {
+    "id":  "run-0273",
+    "batchId":  "batch-004",
+    "productId":  "004-31",
+    "time":  "21:18:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181847Z-19bdcac3"
+  },
+  {
+    "id":  "run-0274",
+    "batchId":  "batch-004",
+    "productId":  "004-32",
+    "time":  "21:19:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T181935Z-2625442a"
+  },
+  {
+    "id":  "run-0275",
+    "batchId":  "batch-004",
+    "productId":  "004-33",
+    "time":  "21:20:21",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182021Z-cee43320"
+  },
+  {
+    "id":  "run-0276",
+    "batchId":  "batch-004",
+    "productId":  "004-34",
+    "time":  "21:21:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182108Z-2a66b421"
+  },
+  {
+    "id":  "run-0277",
+    "batchId":  "batch-004",
+    "productId":  "004-35",
+    "time":  "21:21:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182155Z-d5d0215d"
+  },
+  {
+    "id":  "run-0278",
+    "batchId":  "batch-004",
+    "productId":  "004-36",
+    "time":  "21:22:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182241Z-dea79845"
+  },
+  {
+    "id":  "run-0279",
+    "batchId":  "batch-004",
+    "productId":  "004-37",
+    "time":  "21:23:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182330Z-6a317228"
+  },
+  {
+    "id":  "run-0280",
+    "batchId":  "batch-004",
+    "productId":  "004-38",
+    "time":  "21:24:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182417Z-3d90a7e0"
+  },
+  {
+    "id":  "run-0281",
+    "batchId":  "batch-004",
+    "productId":  "004-39",
+    "time":  "21:25:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182504Z-b40029d0"
+  },
+  {
+    "id":  "run-0282",
+    "batchId":  "batch-004",
+    "productId":  "004-40",
+    "time":  "21:25:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182551Z-4957172c"
+  },
+  {
+    "id":  "run-0283",
+    "batchId":  "batch-004",
+    "productId":  "004-41",
+    "time":  "21:26:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182639Z-92caf36d"
+  },
+  {
+    "id":  "run-0284",
+    "batchId":  "batch-004",
+    "productId":  "004-42",
+    "time":  "21:27:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182728Z-a184aa8b"
+  },
+  {
+    "id":  "run-0285",
+    "batchId":  "batch-004",
+    "productId":  "004-43",
+    "time":  "21:28:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182818Z-bc24b782"
+  },
+  {
+    "id":  "run-0286",
+    "batchId":  "batch-004",
+    "productId":  "004-44",
+    "time":  "21:29:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182909Z-2bd4e149"
+  },
+  {
+    "id":  "run-0287",
+    "batchId":  "batch-004",
+    "productId":  "004-45",
+    "time":  "21:29:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T182956Z-1cb4b493"
+  },
+  {
+    "id":  "run-0288",
+    "batchId":  "batch-004",
+    "productId":  "004-46",
+    "time":  "21:30:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183046Z-023f8f8c"
+  },
+  {
+    "id":  "run-0289",
+    "batchId":  "batch-004",
+    "productId":  "004-47",
+    "time":  "21:31:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183133Z-5ce458b6"
+  },
+  {
+    "id":  "run-0290",
+    "batchId":  "batch-004",
+    "productId":  "004-48",
+    "time":  "21:32:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183219Z-53567dad"
+  },
+  {
+    "id":  "run-0291",
+    "batchId":  "batch-004",
+    "productId":  "004-49",
+    "time":  "21:33:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183308Z-124a7e28"
+  },
+  {
+    "id":  "run-0292",
+    "batchId":  "batch-004",
+    "productId":  "004-50",
+    "time":  "21:33:54",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183354Z-651bbb53"
+  },
+  {
+    "id":  "run-0293",
+    "batchId":  "batch-004",
+    "productId":  "004-51",
+    "time":  "21:34:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183442Z-4999b61a"
+  },
+  {
+    "id":  "run-0294",
+    "batchId":  "batch-004",
+    "productId":  "004-52",
+    "time":  "21:35:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183530Z-8f194d8a"
+  },
+  {
+    "id":  "run-0295",
+    "batchId":  "batch-004",
+    "productId":  "004-53",
+    "time":  "21:36:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183615Z-1c3b3e94"
+  },
+  {
+    "id":  "run-0296",
+    "batchId":  "batch-004",
+    "productId":  "004-54",
+    "time":  "21:37:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183702Z-0620bbb4"
+  },
+  {
+    "id":  "run-0297",
+    "batchId":  "batch-004",
+    "productId":  "004-55",
+    "time":  "21:37:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183749Z-017ff7ba"
+  },
+  {
+    "id":  "run-0298",
+    "batchId":  "batch-004",
+    "productId":  "004-56",
+    "time":  "21:38:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183836Z-76cb7018"
+  },
+  {
+    "id":  "run-0299",
+    "batchId":  "batch-004",
+    "productId":  "004-57",
+    "time":  "21:39:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T183924Z-5c22fce9"
+  },
+  {
+    "id":  "run-0300",
+    "batchId":  "batch-004",
+    "productId":  "004-58",
+    "time":  "21:40:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T184013Z-d6116e28"
+  },
+  {
+    "id":  "run-0301",
+    "batchId":  "batch-004",
+    "productId":  "004-59",
+    "time":  "21:41:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T184100Z-f3d6280f"
+  },
+  {
+    "id":  "run-0302",
+    "batchId":  "batch-004",
+    "productId":  "004-60",
+    "time":  "21:41:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T184145Z-0e5baf0f"
+  },
+  {
+    "id":  "run-0303",
+    "batchId":  "batch-004",
+    "productId":  "004-61",
+    "time":  "21:42:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260603T184233Z-6d30ee9b"
+  },
+  {
+    "id":  "run-0304",
+    "batchId":  "batch-004",
+    "productId":  "004-62",
+    "time":  "12:45:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094513Z-07380b9a"
+  },
+  {
+    "id":  "run-0305",
+    "batchId":  "batch-004",
+    "productId":  "004-63",
+    "time":  "12:45:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094552Z-c24cab8e"
+  },
+  {
+    "id":  "run-0306",
+    "batchId":  "batch-004",
+    "productId":  "004-64",
+    "time":  "12:46:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094632Z-c4fe5f6e"
+  },
+  {
+    "id":  "run-0307",
+    "batchId":  "batch-004",
+    "productId":  "004-65",
+    "time":  "12:47:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094714Z-2f731f89"
+  },
+  {
+    "id":  "run-0308",
+    "batchId":  "batch-004",
+    "productId":  "004-66",
+    "time":  "12:47:54",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094754Z-87c9eb8e"
+  },
+  {
+    "id":  "run-0309",
+    "batchId":  "batch-004",
+    "productId":  "004-67",
+    "time":  "12:48:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094835Z-cf96a474"
+  },
+  {
+    "id":  "run-0310",
+    "batchId":  "batch-004",
+    "productId":  "004-68",
+    "time":  "12:49:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094915Z-b142b299"
+  },
+  {
+    "id":  "run-0311",
+    "batchId":  "batch-004",
+    "productId":  "004-69",
+    "time":  "12:49:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T094956Z-dec83d12"
+  },
+  {
+    "id":  "run-0312",
+    "batchId":  "batch-004",
+    "productId":  "004-70",
+    "time":  "12:50:36",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095036Z-872ea904"
+  },
+  {
+    "id":  "run-0313",
+    "batchId":  "batch-004",
+    "productId":  "004-71",
+    "time":  "12:51:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095116Z-f3ba8783"
+  },
+  {
+    "id":  "run-0314",
+    "batchId":  "batch-004",
+    "productId":  "004-72",
+    "time":  "12:51:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095158Z-ff3cd6ec"
+  },
+  {
+    "id":  "run-0315",
+    "batchId":  "batch-004",
+    "productId":  "004-73",
+    "time":  "12:52:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095242Z-c00724a5"
+  },
+  {
+    "id":  "run-0316",
+    "batchId":  "batch-004",
+    "productId":  "004-74",
+    "time":  "12:53:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095325Z-1016d489"
+  },
+  {
+    "id":  "run-0317",
+    "batchId":  "batch-004",
+    "productId":  "004-75",
+    "time":  "12:54:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095409Z-e5664672"
+  },
+  {
+    "id":  "run-0318",
+    "batchId":  "batch-004",
+    "productId":  "004-76",
+    "time":  "12:54:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095452Z-8bcdf1f3"
+  },
+  {
+    "id":  "run-0319",
+    "batchId":  "batch-004",
+    "productId":  "004-77",
+    "time":  "12:55:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095535Z-8217a5a7"
+  },
+  {
+    "id":  "run-0320",
+    "batchId":  "batch-004",
+    "productId":  "004-78",
+    "time":  "12:56:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095619Z-d28231ac"
+  },
+  {
+    "id":  "run-0321",
+    "batchId":  "batch-004",
+    "productId":  "004-79",
+    "time":  "12:57:03",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095703Z-ab7b51d9"
+  },
+  {
+    "id":  "run-0322",
+    "batchId":  "batch-004",
+    "productId":  "004-80",
+    "time":  "12:57:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095741Z-db99d383"
+  },
+  {
+    "id":  "run-0323",
+    "batchId":  "batch-004",
+    "productId":  "004-81",
+    "time":  "12:58:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095818Z-45738ea2"
+  },
+  {
+    "id":  "run-0324",
+    "batchId":  "batch-004",
+    "productId":  "004-82",
+    "time":  "12:59:02",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095902Z-dc23db2b"
+  },
+  {
+    "id":  "run-0325",
+    "batchId":  "batch-004",
+    "productId":  "004-83",
+    "time":  "12:59:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T095944Z-c34a4743"
+  },
+  {
+    "id":  "run-0326",
+    "batchId":  "batch-004",
+    "productId":  "004-84",
+    "time":  "13:00:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100026Z-5fdf093e"
+  },
+  {
+    "id":  "run-0327",
+    "batchId":  "batch-004",
+    "productId":  "004-85",
+    "time":  "13:01:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100109Z-01c1e745"
+  },
+  {
+    "id":  "run-0328",
+    "batchId":  "batch-005",
+    "productId":  "005-01",
+    "time":  "13:01:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100149Z-7180020b"
+  },
+  {
+    "id":  "run-0329",
+    "batchId":  "batch-005",
+    "productId":  "005-02",
+    "time":  "13:02:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100235Z-06be8bc1"
+  },
+  {
+    "id":  "run-0330",
+    "batchId":  "batch-005",
+    "productId":  "005-03",
+    "time":  "13:03:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100316Z-a1b7fe66"
+  },
+  {
+    "id":  "run-0331",
+    "batchId":  "batch-005",
+    "productId":  "005-04",
+    "time":  "13:04:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100400Z-7307ba48"
+  },
+  {
+    "id":  "run-0332",
+    "batchId":  "batch-005",
+    "productId":  "005-05",
+    "time":  "13:04:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100443Z-110d1650"
+  },
+  {
+    "id":  "run-0333",
+    "batchId":  "batch-005",
+    "productId":  "005-06",
+    "time":  "13:05:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100524Z-b76913b3"
+  },
+  {
+    "id":  "run-0334",
+    "batchId":  "batch-005",
+    "productId":  "005-07",
+    "time":  "13:06:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100604Z-e48997b2"
+  },
+  {
+    "id":  "run-0335",
+    "batchId":  "batch-005",
+    "productId":  "005-08",
+    "time":  "13:06:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100643Z-9c56e8ca"
+  },
+  {
+    "id":  "run-0336",
+    "batchId":  "batch-005",
+    "productId":  "005-09",
+    "time":  "13:07:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100730Z-827397bb"
+  },
+  {
+    "id":  "run-0337",
+    "batchId":  "batch-005",
+    "productId":  "005-10",
+    "time":  "13:08:12",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100812Z-1dd8c27a"
+  },
+  {
+    "id":  "run-0338",
+    "batchId":  "batch-005",
+    "productId":  "005-11",
+    "time":  "13:08:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100855Z-e1e97bce"
+  },
+  {
+    "id":  "run-0339",
+    "batchId":  "batch-005",
+    "productId":  "005-12",
+    "time":  "13:09:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T100935Z-cdcfb7ec"
+  },
+  {
+    "id":  "run-0340",
+    "batchId":  "batch-005",
+    "productId":  "005-13",
+    "time":  "13:10:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101016Z-cbf49387"
+  },
+  {
+    "id":  "run-0341",
+    "batchId":  "batch-005",
+    "productId":  "005-14",
+    "time":  "13:10:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101059Z-36b258f1"
+  },
+  {
+    "id":  "run-0342",
+    "batchId":  "batch-005",
+    "productId":  "005-15",
+    "time":  "13:11:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101141Z-fac098ac"
+  },
+  {
+    "id":  "run-0343",
+    "batchId":  "batch-005",
+    "productId":  "005-16",
+    "time":  "13:12:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101225Z-300427bf"
+  },
+  {
+    "id":  "run-0344",
+    "batchId":  "batch-005",
+    "productId":  "005-17",
+    "time":  "13:13:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101304Z-5d3cc754"
+  },
+  {
+    "id":  "run-0345",
+    "batchId":  "batch-005",
+    "productId":  "005-18",
+    "time":  "13:13:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101346Z-74b3f54c"
+  },
+  {
+    "id":  "run-0346",
+    "batchId":  "batch-005",
+    "productId":  "005-19",
+    "time":  "13:14:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101427Z-71635d62"
+  },
+  {
+    "id":  "run-0347",
+    "batchId":  "batch-005",
+    "productId":  "005-20",
+    "time":  "13:15:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101508Z-e74c81d5"
+  },
+  {
+    "id":  "run-0348",
+    "batchId":  "batch-005",
+    "productId":  "005-21",
+    "time":  "13:15:54",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101554Z-52a9454b"
+  },
+  {
+    "id":  "run-0349",
+    "batchId":  "batch-005",
+    "productId":  "005-22",
+    "time":  "13:16:37",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101637Z-a13ac216"
+  },
+  {
+    "id":  "run-0350",
+    "batchId":  "batch-005",
+    "productId":  "005-23",
+    "time":  "13:17:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101718Z-480ce838"
+  },
+  {
+    "id":  "run-0351",
+    "batchId":  "batch-005",
+    "productId":  "005-24",
+    "time":  "13:17:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101759Z-40039467"
+  },
+  {
+    "id":  "run-0352",
+    "batchId":  "batch-005",
+    "productId":  "005-25",
+    "time":  "13:18:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101841Z-77e3ae3c"
+  },
+  {
+    "id":  "run-0353",
+    "batchId":  "batch-005",
+    "productId":  "005-26",
+    "time":  "13:19:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T101926Z-0fe531ec"
+  },
+  {
+    "id":  "run-0354",
+    "batchId":  "batch-005",
+    "productId":  "005-27",
+    "time":  "13:20:10",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102010Z-678947af"
+  },
+  {
+    "id":  "run-0355",
+    "batchId":  "batch-005",
+    "productId":  "005-28",
+    "time":  "13:20:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102049Z-c668e70b"
+  },
+  {
+    "id":  "run-0356",
+    "batchId":  "batch-005",
+    "productId":  "005-29",
+    "time":  "13:21:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102132Z-da6f3d00"
+  },
+  {
+    "id":  "run-0357",
+    "batchId":  "batch-005",
+    "productId":  "005-30",
+    "time":  "13:22:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102219Z-33175e50"
+  },
+  {
+    "id":  "run-0358",
+    "batchId":  "batch-005",
+    "productId":  "005-31",
+    "time":  "13:23:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102301Z-339cfdd7"
+  },
+  {
+    "id":  "run-0359",
+    "batchId":  "batch-005",
+    "productId":  "005-32",
+    "time":  "13:23:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102345Z-0af06251"
+  },
+  {
+    "id":  "run-0360",
+    "batchId":  "batch-005",
+    "productId":  "005-33",
+    "time":  "13:24:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102430Z-e05fada1"
+  },
+  {
+    "id":  "run-0361",
+    "batchId":  "batch-005",
+    "productId":  "005-34",
+    "time":  "13:25:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102511Z-ff53df12"
+  },
+  {
+    "id":  "run-0362",
+    "batchId":  "batch-005",
+    "productId":  "005-35",
+    "time":  "13:25:57",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102557Z-56515200"
+  },
+  {
+    "id":  "run-0363",
+    "batchId":  "batch-005",
+    "productId":  "005-36",
+    "time":  "13:26:37",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102637Z-a816639f"
+  },
+  {
+    "id":  "run-0364",
+    "batchId":  "batch-005",
+    "productId":  "005-37",
+    "time":  "13:27:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102718Z-3538f2a1"
+  },
+  {
+    "id":  "run-0365",
+    "batchId":  "batch-005",
+    "productId":  "005-38",
+    "time":  "13:27:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102759Z-68cda7da"
+  },
+  {
+    "id":  "run-0366",
+    "batchId":  "batch-005",
+    "productId":  "005-39",
+    "time":  "13:28:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102842Z-1037479a"
+  },
+  {
+    "id":  "run-0367",
+    "batchId":  "batch-005",
+    "productId":  "005-40",
+    "time":  "13:29:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T102925Z-2e733d52"
+  },
+  {
+    "id":  "run-0368",
+    "batchId":  "batch-005",
+    "productId":  "005-41",
+    "time":  "13:30:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103008Z-c2084726"
+  },
+  {
+    "id":  "run-0369",
+    "batchId":  "batch-005",
+    "productId":  "005-42",
+    "time":  "13:30:54",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103054Z-0f585380"
+  },
+  {
+    "id":  "run-0370",
+    "batchId":  "batch-005",
+    "productId":  "005-43",
+    "time":  "13:31:37",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103137Z-55488ff9"
+  },
+  {
+    "id":  "run-0371",
+    "batchId":  "batch-005",
+    "productId":  "005-44",
+    "time":  "13:32:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103217Z-9b85399c"
+  },
+  {
+    "id":  "run-0372",
+    "batchId":  "batch-005",
+    "productId":  "005-45",
+    "time":  "13:32:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103258Z-616f6af9"
+  },
+  {
+    "id":  "run-0373",
+    "batchId":  "batch-005",
+    "productId":  "005-46",
+    "time":  "13:33:40",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103340Z-bf989528"
+  },
+  {
+    "id":  "run-0374",
+    "batchId":  "batch-005",
+    "productId":  "005-47",
+    "time":  "13:34:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103425Z-eb873030"
+  },
+  {
+    "id":  "run-0375",
+    "batchId":  "batch-005",
+    "productId":  "005-48",
+    "time":  "13:35:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103509Z-9746ab8d"
+  },
+  {
+    "id":  "run-0376",
+    "batchId":  "batch-005",
+    "productId":  "005-49",
+    "time":  "13:35:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103552Z-334d7689"
+  },
+  {
+    "id":  "run-0377",
+    "batchId":  "batch-005",
+    "productId":  "005-50",
+    "time":  "13:36:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103634Z-25bd1a80"
+  },
+  {
+    "id":  "run-0378",
+    "batchId":  "batch-005",
+    "productId":  "005-51",
+    "time":  "13:37:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103715Z-7ff54cb2"
+  },
+  {
+    "id":  "run-0379",
+    "batchId":  "batch-005",
+    "productId":  "005-52",
+    "time":  "13:37:57",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103757Z-7c6a8186"
+  },
+  {
+    "id":  "run-0380",
+    "batchId":  "batch-005",
+    "productId":  "005-53",
+    "time":  "13:38:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103838Z-802e069c"
+  },
+  {
+    "id":  "run-0381",
+    "batchId":  "batch-005",
+    "productId":  "005-54",
+    "time":  "13:39:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T103922Z-289e72d5"
+  },
+  {
+    "id":  "run-0382",
+    "batchId":  "batch-005",
+    "productId":  "005-55",
+    "time":  "13:40:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104005Z-e930aecd"
+  },
+  {
+    "id":  "run-0383",
+    "batchId":  "batch-005",
+    "productId":  "005-56",
+    "time":  "13:40:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104049Z-bb9e3a94"
+  },
+  {
+    "id":  "run-0384",
+    "batchId":  "batch-005",
+    "productId":  "005-57",
+    "time":  "13:41:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104132Z-7187b472"
+  },
+  {
+    "id":  "run-0385",
+    "batchId":  "batch-005",
+    "productId":  "005-58",
+    "time":  "13:42:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104216Z-cd5cbe2a"
+  },
+  {
+    "id":  "run-0386",
+    "batchId":  "batch-005",
+    "productId":  "005-59",
+    "time":  "13:43:00",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104300Z-bde3a164"
+  },
+  {
+    "id":  "run-0387",
+    "batchId":  "batch-005",
+    "productId":  "005-60",
+    "time":  "13:43:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104343Z-26feb263"
+  },
+  {
+    "id":  "run-0388",
+    "batchId":  "batch-005",
+    "productId":  "005-61",
+    "time":  "13:44:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T104426Z-69075be7"
+  },
+  {
+    "id":  "run-0389",
+    "batchId":  "batch-005",
+    "productId":  "005-62",
+    "time":  "14:03:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110342Z-fe0a887f"
+  },
+  {
+    "id":  "run-0390",
+    "batchId":  "batch-005",
+    "productId":  "005-63",
+    "time":  "14:04:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110423Z-63c01d87"
+  },
+  {
+    "id":  "run-0391",
+    "batchId":  "batch-005",
+    "productId":  "005-64",
+    "time":  "14:05:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110507Z-4fb8ca66"
+  },
+  {
+    "id":  "run-0392",
+    "batchId":  "batch-005",
+    "productId":  "005-65",
+    "time":  "14:05:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110551Z-db4eba0f"
+  },
+  {
+    "id":  "run-0393",
+    "batchId":  "batch-005",
+    "productId":  "005-66",
+    "time":  "14:06:37",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110637Z-1deff5af"
+  },
+  {
+    "id":  "run-0394",
+    "batchId":  "batch-005",
+    "productId":  "005-67",
+    "time":  "14:07:20",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110720Z-dec4cc55"
+  },
+  {
+    "id":  "run-0395",
+    "batchId":  "batch-005",
+    "productId":  "005-68",
+    "time":  "14:08:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110805Z-644e6af7"
+  },
+  {
+    "id":  "run-0396",
+    "batchId":  "batch-005",
+    "productId":  "005-69",
+    "time":  "14:08:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110849Z-a5882efe"
+  },
+  {
+    "id":  "run-0397",
+    "batchId":  "batch-005",
+    "productId":  "005-70",
+    "time":  "14:09:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T110934Z-5d745536"
+  },
+  {
+    "id":  "run-0398",
+    "batchId":  "batch-005",
+    "productId":  "005-71",
+    "time":  "14:10:20",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111020Z-808c90c1"
+  },
+  {
+    "id":  "run-0399",
+    "batchId":  "batch-005",
+    "productId":  "005-72",
+    "time":  "14:11:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111105Z-4958b389"
+  },
+  {
+    "id":  "run-0400",
+    "batchId":  "batch-005",
+    "productId":  "005-73",
+    "time":  "14:11:50",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111150Z-df34d83b"
+  },
+  {
+    "id":  "run-0401",
+    "batchId":  "batch-005",
+    "productId":  "005-74",
+    "time":  "14:12:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111233Z-952624a4"
+  },
+  {
+    "id":  "run-0402",
+    "batchId":  "batch-005",
+    "productId":  "005-75",
+    "time":  "14:13:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111316Z-51c9a233"
+  },
+  {
+    "id":  "run-0403",
+    "batchId":  "batch-005",
+    "productId":  "005-76",
+    "time":  "14:14:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111401Z-dc565e43"
+  },
+  {
+    "id":  "run-0404",
+    "batchId":  "batch-005",
+    "productId":  "005-77",
+    "time":  "14:14:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111447Z-f3abdec9"
+  },
+  {
+    "id":  "run-0405",
+    "batchId":  "batch-005",
+    "productId":  "005-78",
+    "time":  "14:15:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111531Z-a45f0b4e"
+  },
+  {
+    "id":  "run-0406",
+    "batchId":  "batch-005",
+    "productId":  "005-79",
+    "time":  "14:16:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111614Z-77d818b8"
+  },
+  {
+    "id":  "run-0407",
+    "batchId":  "batch-005",
+    "productId":  "005-80",
+    "time":  "14:16:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111659Z-59b77bd2"
+  },
+  {
+    "id":  "run-0408",
+    "batchId":  "batch-005",
+    "productId":  "005-81",
+    "time":  "14:17:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111742Z-37e45b2c"
+  },
+  {
+    "id":  "run-0409",
+    "batchId":  "batch-005",
+    "productId":  "005-82",
+    "time":  "14:18:25",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111825Z-5fb1f8e3"
+  },
+  {
+    "id":  "run-0410",
+    "batchId":  "batch-005",
+    "productId":  "005-83",
+    "time":  "14:19:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111907Z-7267a34e"
+  },
+  {
+    "id":  "run-0411",
+    "batchId":  "batch-005",
+    "productId":  "005-84",
+    "time":  "14:19:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T111949Z-36d552cb"
+  },
+  {
+    "id":  "run-0412",
+    "batchId":  "batch-005",
+    "productId":  "005-85",
+    "time":  "14:20:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112033Z-bc26cbaa"
+  },
+  {
+    "id":  "run-0413",
+    "batchId":  "batch-006",
+    "productId":  "006-01",
+    "time":  "14:21:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112114Z-d38be755"
+  },
+  {
+    "id":  "run-0414",
+    "batchId":  "batch-006",
+    "productId":  "006-02",
+    "time":  "14:21:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112158Z-e9f7e185"
+  },
+  {
+    "id":  "run-0415",
+    "batchId":  "batch-006",
+    "productId":  "006-03",
+    "time":  "14:22:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112246Z-eaaf7b76"
+  },
+  {
+    "id":  "run-0416",
+    "batchId":  "batch-006",
+    "productId":  "006-04",
+    "time":  "14:23:29",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112329Z-33e1e349"
+  },
+  {
+    "id":  "run-0417",
+    "batchId":  "batch-006",
+    "productId":  "006-05",
+    "time":  "14:24:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112414Z-1c084222"
+  },
+  {
+    "id":  "run-0418",
+    "batchId":  "batch-006",
+    "productId":  "006-06",
+    "time":  "14:24:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112458Z-a6bdf02f"
+  },
+  {
+    "id":  "run-0419",
+    "batchId":  "batch-006",
+    "productId":  "006-07",
+    "time":  "14:25:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112542Z-acb2ae5d"
+  },
+  {
+    "id":  "run-0420",
+    "batchId":  "batch-006",
+    "productId":  "006-08",
+    "time":  "14:26:26",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112626Z-1860197d"
+  },
+  {
+    "id":  "run-0421",
+    "batchId":  "batch-006",
+    "productId":  "006-09",
+    "time":  "14:27:09",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112709Z-6565808b"
+  },
+  {
+    "id":  "run-0422",
+    "batchId":  "batch-006",
+    "productId":  "006-10",
+    "time":  "14:27:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112752Z-889ab267"
+  },
+  {
+    "id":  "run-0423",
+    "batchId":  "batch-006",
+    "productId":  "006-11",
+    "time":  "14:28:37",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112837Z-1fb78f65"
+  },
+  {
+    "id":  "run-0424",
+    "batchId":  "batch-006",
+    "productId":  "006-12",
+    "time":  "14:29:20",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T112920Z-15e08d1e"
+  },
+  {
+    "id":  "run-0425",
+    "batchId":  "batch-006",
+    "productId":  "006-13",
+    "time":  "14:30:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113004Z-e1e2ef44"
+  },
+  {
+    "id":  "run-0426",
+    "batchId":  "batch-006",
+    "productId":  "006-14",
+    "time":  "14:30:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113047Z-9a419d02"
+  },
+  {
+    "id":  "run-0427",
+    "batchId":  "batch-006",
+    "productId":  "006-15",
+    "time":  "14:31:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113131Z-f13fd86a"
+  },
+  {
+    "id":  "run-0428",
+    "batchId":  "batch-006",
+    "productId":  "006-16",
+    "time":  "14:32:10",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113210Z-67e59616"
+  },
+  {
+    "id":  "run-0429",
+    "batchId":  "batch-006",
+    "productId":  "006-17",
+    "time":  "14:32:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113251Z-5c7b8bad"
+  },
+  {
+    "id":  "run-0430",
+    "batchId":  "batch-006",
+    "productId":  "006-18",
+    "time":  "14:33:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113332Z-ea0518c8"
+  },
+  {
+    "id":  "run-0431",
+    "batchId":  "batch-006",
+    "productId":  "006-19",
+    "time":  "14:34:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113414Z-cd0e23d9"
+  },
+  {
+    "id":  "run-0432",
+    "batchId":  "batch-006",
+    "productId":  "006-20",
+    "time":  "14:34:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113456Z-cf00ed7a"
+  },
+  {
+    "id":  "run-0433",
+    "batchId":  "batch-006",
+    "productId":  "006-21",
+    "time":  "14:35:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113538Z-9e78ab83"
+  },
+  {
+    "id":  "run-0434",
+    "batchId":  "batch-006",
+    "productId":  "006-22",
+    "time":  "14:36:18",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113618Z-deff2eb8"
+  },
+  {
+    "id":  "run-0435",
+    "batchId":  "batch-006",
+    "productId":  "006-23",
+    "time":  "14:36:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113658Z-20f54647"
+  },
+  {
+    "id":  "run-0436",
+    "batchId":  "batch-006",
+    "productId":  "006-24",
+    "time":  "14:37:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113739Z-fc5d64d6"
+  },
+  {
+    "id":  "run-0437",
+    "batchId":  "batch-006",
+    "productId":  "006-25",
+    "time":  "14:38:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113822Z-907ebb8c"
+  },
+  {
+    "id":  "run-0438",
+    "batchId":  "batch-006",
+    "productId":  "006-26",
+    "time":  "14:39:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113906Z-f02fb938"
+  },
+  {
+    "id":  "run-0439",
+    "batchId":  "batch-006",
+    "productId":  "006-27",
+    "time":  "14:39:48",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T113948Z-2811d4d1"
+  },
+  {
+    "id":  "run-0440",
+    "batchId":  "batch-006",
+    "productId":  "006-28",
+    "time":  "14:40:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114032Z-57d2cca4"
+  },
+  {
+    "id":  "run-0441",
+    "batchId":  "batch-006",
+    "productId":  "006-29",
+    "time":  "14:41:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114111Z-c523276f"
+  },
+  {
+    "id":  "run-0442",
+    "batchId":  "batch-006",
+    "productId":  "006-30",
+    "time":  "14:41:51",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114151Z-0aca1a78"
+  },
+  {
+    "id":  "run-0443",
+    "batchId":  "batch-006",
+    "productId":  "006-31",
+    "time":  "14:42:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114235Z-c2f0d441"
+  },
+  {
+    "id":  "run-0444",
+    "batchId":  "batch-006",
+    "productId":  "006-32",
+    "time":  "14:43:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114317Z-ec44a0cf"
+  },
+  {
+    "id":  "run-0445",
+    "batchId":  "batch-006",
+    "productId":  "006-33",
+    "time":  "14:44:01",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114401Z-b676b4dc"
+  },
+  {
+    "id":  "run-0446",
+    "batchId":  "batch-006",
+    "productId":  "006-34",
+    "time":  "14:44:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114441Z-dfed37f1"
+  },
+  {
+    "id":  "run-0447",
+    "batchId":  "batch-006",
+    "productId":  "006-35",
+    "time":  "14:45:22",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114522Z-9a456fa5"
+  },
+  {
+    "id":  "run-0448",
+    "batchId":  "batch-006",
+    "productId":  "006-36",
+    "time":  "14:46:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114605Z-2723c06a"
+  },
+  {
+    "id":  "run-0449",
+    "batchId":  "batch-006",
+    "productId":  "006-37",
+    "time":  "14:46:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114645Z-6765c66e"
+  },
+  {
+    "id":  "run-0450",
+    "batchId":  "batch-006",
+    "productId":  "006-38",
+    "time":  "14:47:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114731Z-159334bc"
+  },
+  {
+    "id":  "run-0451",
+    "batchId":  "batch-006",
+    "productId":  "006-39",
+    "time":  "14:48:13",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114813Z-f3a7dfd1"
+  },
+  {
+    "id":  "run-0452",
+    "batchId":  "batch-006",
+    "productId":  "006-40",
+    "time":  "14:48:57",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114857Z-c8199036"
+  },
+  {
+    "id":  "run-0453",
+    "batchId":  "batch-006",
+    "productId":  "006-41",
+    "time":  "14:49:40",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T114940Z-48ca4443"
+  },
+  {
+    "id":  "run-0454",
+    "batchId":  "batch-006",
+    "productId":  "006-42",
+    "time":  "14:50:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115024Z-b2be1eb9"
+  },
+  {
+    "id":  "run-0455",
+    "batchId":  "batch-006",
+    "productId":  "006-43",
+    "time":  "14:51:04",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115104Z-ee027e0b"
+  },
+  {
+    "id":  "run-0456",
+    "batchId":  "batch-006",
+    "productId":  "006-44",
+    "time":  "14:51:43",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115143Z-4c9e2e81"
+  },
+  {
+    "id":  "run-0457",
+    "batchId":  "batch-006",
+    "productId":  "006-45",
+    "time":  "14:52:24",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115224Z-56425425"
+  },
+  {
+    "id":  "run-0458",
+    "batchId":  "batch-006",
+    "productId":  "006-46",
+    "time":  "14:53:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115306Z-9fb42db0"
+  },
+  {
+    "id":  "run-0459",
+    "batchId":  "batch-006",
+    "productId":  "006-47",
+    "time":  "14:53:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115349Z-03fc361c"
+  },
+  {
+    "id":  "run-0460",
+    "batchId":  "batch-006",
+    "productId":  "006-48",
+    "time":  "14:54:33",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115433Z-3f9a8321"
+  },
+  {
+    "id":  "run-0461",
+    "batchId":  "batch-006",
+    "productId":  "006-49",
+    "time":  "14:55:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115514Z-462b2fe7"
+  },
+  {
+    "id":  "run-0462",
+    "batchId":  "batch-006",
+    "productId":  "006-50",
+    "time":  "14:55:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115555Z-6f509b49"
+  },
+  {
+    "id":  "run-0463",
+    "batchId":  "batch-006",
+    "productId":  "006-51",
+    "time":  "14:56:34",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115634Z-b2f8a442"
+  },
+  {
+    "id":  "run-0464",
+    "batchId":  "batch-006",
+    "productId":  "006-52",
+    "time":  "14:57:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115716Z-e127794b"
+  },
+  {
+    "id":  "run-0465",
+    "batchId":  "batch-006",
+    "productId":  "006-53",
+    "time":  "14:57:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115756Z-f0a1d676"
+  },
+  {
+    "id":  "run-0466",
+    "batchId":  "batch-006",
+    "productId":  "006-54",
+    "time":  "14:58:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115839Z-91afcaf6"
+  },
+  {
+    "id":  "run-0467",
+    "batchId":  "batch-006",
+    "productId":  "006-55",
+    "time":  "14:59:23",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T115923Z-5ac86d5a"
+  },
+  {
+    "id":  "run-0468",
+    "batchId":  "batch-006",
+    "productId":  "006-56",
+    "time":  "15:00:07",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120007Z-573e8ef4"
+  },
+  {
+    "id":  "run-0469",
+    "batchId":  "batch-006",
+    "productId":  "006-57",
+    "time":  "15:00:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120049Z-d144c44f"
+  },
+  {
+    "id":  "run-0470",
+    "batchId":  "batch-006",
+    "productId":  "006-58",
+    "time":  "15:01:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120130Z-bbe31d5c"
+  },
+  {
+    "id":  "run-0471",
+    "batchId":  "batch-006",
+    "productId":  "006-59",
+    "time":  "15:02:14",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120214Z-5480822e"
+  },
+  {
+    "id":  "run-0472",
+    "batchId":  "batch-006",
+    "productId":  "006-60",
+    "time":  "15:02:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120258Z-e22c5ee6"
+  },
+  {
+    "id":  "run-0473",
+    "batchId":  "batch-006",
+    "productId":  "006-61",
+    "time":  "15:03:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120338Z-86ea23a6"
+  },
+  {
+    "id":  "run-0474",
+    "batchId":  "batch-006",
+    "productId":  "006-62",
+    "time":  "15:08:53",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120853Z-9c9c0172"
+  },
+  {
+    "id":  "run-0475",
+    "batchId":  "batch-006",
+    "productId":  "006-63",
+    "time":  "15:08:55",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120855Z-cc8b4140"
+  },
+  {
+    "id":  "run-0476",
+    "batchId":  "batch-006",
+    "productId":  "006-64",
+    "time":  "15:08:56",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T120856Z-f7aee919"
+  },
+  {
+    "id":  "run-0477",
+    "batchId":  "batch-006",
+    "productId":  "006-65",
+    "time":  "15:09:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120938Z-67cb1040"
+  },
+  {
+    "id":  "run-0478",
+    "batchId":  "batch-006",
+    "productId":  "006-66",
+    "time":  "15:09:39",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120939Z-df25dd53"
+  },
+  {
+    "id":  "run-0479",
+    "batchId":  "batch-006",
+    "productId":  "006-67",
+    "time":  "15:09:41",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; composition profile generated; pattern issued",
+    "logId":  "20260604T120941Z-839b5ed1"
+  },
+  {
+    "id":  "run-0480",
+    "batchId":  "batch-006",
+    "productId":  "006-68",
+    "time":  "15:10:17",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121017Z-9df9a71e"
+  },
+  {
+    "id":  "run-0481",
+    "batchId":  "batch-006",
+    "productId":  "006-69",
+    "time":  "15:10:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121028Z-d45d9f90"
+  },
+  {
+    "id":  "run-0482",
+    "batchId":  "batch-006",
+    "productId":  "006-70",
+    "time":  "15:11:05",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121105Z-2f73ba79"
+  },
+  {
+    "id":  "run-0483",
+    "batchId":  "batch-006",
+    "productId":  "006-71",
+    "time":  "15:11:47",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121147Z-ec083162"
+  },
+  {
+    "id":  "run-0484",
+    "batchId":  "batch-006",
+    "productId":  "006-72",
+    "time":  "15:12:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121227Z-1e0fd618"
+  },
+  {
+    "id":  "run-0485",
+    "batchId":  "batch-006",
+    "productId":  "006-73",
+    "time":  "15:13:06",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121306Z-5620ab7d"
+  },
+  {
+    "id":  "run-0486",
+    "batchId":  "batch-006",
+    "productId":  "006-74",
+    "time":  "15:13:46",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121346Z-262847e2"
+  },
+  {
+    "id":  "run-0487",
+    "batchId":  "batch-006",
+    "productId":  "006-75",
+    "time":  "15:14:27",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121427Z-3e669636"
+  },
+  {
+    "id":  "run-0488",
+    "batchId":  "batch-006",
+    "productId":  "006-76",
+    "time":  "15:15:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121508Z-37b055ec"
+  },
+  {
+    "id":  "run-0489",
+    "batchId":  "batch-006",
+    "productId":  "006-77",
+    "time":  "15:15:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121549Z-4281e91e"
+  },
+  {
+    "id":  "run-0490",
+    "batchId":  "batch-006",
+    "productId":  "006-78",
+    "time":  "15:16:30",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121630Z-8d879bdb"
+  },
+  {
+    "id":  "run-0491",
+    "batchId":  "batch-006",
+    "productId":  "006-79",
+    "time":  "15:17:11",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121711Z-042420c2"
+  },
+  {
+    "id":  "run-0492",
+    "batchId":  "batch-006",
+    "productId":  "006-80",
+    "time":  "15:17:52",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121752Z-feca0238"
+  },
+  {
+    "id":  "run-0493",
+    "batchId":  "batch-006",
+    "productId":  "006-81",
+    "time":  "15:18:32",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121832Z-b20fbfa8"
+  },
+  {
+    "id":  "run-0494",
+    "batchId":  "batch-006",
+    "productId":  "006-82",
+    "time":  "15:19:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121915Z-f5166d04"
+  },
+  {
+    "id":  "run-0495",
+    "batchId":  "batch-006",
+    "productId":  "006-83",
+    "time":  "15:19:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T121958Z-48e2a603"
+  },
+  {
+    "id":  "run-0496",
+    "batchId":  "batch-006",
+    "productId":  "006-84",
+    "time":  "15:20:45",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122045Z-e1ee010e"
+  },
+  {
+    "id":  "run-0497",
+    "batchId":  "batch-006",
+    "productId":  "006-85",
+    "time":  "15:21:31",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122131Z-451bcc27"
+  },
+  {
+    "id":  "run-0498",
+    "batchId":  "batch-007",
+    "productId":  "007-01",
+    "time":  "15:22:15",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122215Z-12f138e5"
+  },
+  {
+    "id":  "run-0499",
+    "batchId":  "batch-007",
+    "productId":  "007-02",
+    "time":  "15:22:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122258Z-e72ca3ee"
+  },
+  {
+    "id":  "run-0500",
+    "batchId":  "batch-007",
+    "productId":  "007-03",
+    "time":  "15:23:44",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122344Z-2446bd5d"
+  },
+  {
+    "id":  "run-0501",
+    "batchId":  "batch-007",
+    "productId":  "007-04",
+    "time":  "15:24:28",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122428Z-4d27c928"
+  },
+  {
+    "id":  "run-0502",
+    "batchId":  "batch-007",
+    "productId":  "007-05",
+    "time":  "15:25:08",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122508Z-9b57cd58"
+  },
+  {
+    "id":  "run-0503",
+    "batchId":  "batch-007",
+    "productId":  "007-06",
+    "time":  "15:25:49",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122549Z-29afba06"
+  },
+  {
+    "id":  "run-0504",
+    "batchId":  "batch-007",
+    "productId":  "007-07",
+    "time":  "15:26:35",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122635Z-d3b9c39c"
+  },
+  {
+    "id":  "run-0505",
+    "batchId":  "batch-007",
+    "productId":  "007-08",
+    "time":  "15:27:16",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122716Z-0b4f4cff"
+  },
+  {
+    "id":  "run-0506",
+    "batchId":  "batch-007",
+    "productId":  "007-09",
+    "time":  "15:27:58",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122758Z-cac74f62"
+  },
+  {
+    "id":  "run-0507",
+    "batchId":  "batch-007",
+    "productId":  "007-10",
+    "time":  "15:28:38",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122838Z-fb9e8bfb"
+  },
+  {
+    "id":  "run-0508",
+    "batchId":  "batch-007",
+    "productId":  "007-11",
+    "time":  "15:29:19",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122919Z-378c058e"
+  },
+  {
+    "id":  "run-0509",
+    "batchId":  "batch-007",
+    "productId":  "007-12",
+    "time":  "15:29:59",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T122959Z-e982c91b"
+  },
+  {
+    "id":  "run-0510",
+    "batchId":  "batch-007",
+    "productId":  "007-13",
+    "time":  "15:30:42",
+    "source":  "found image",
+    "status":  "issued",
+    "message":  "source accepted; dense_popova mode; textile rapport exported",
+    "logId":  "20260604T123042Z-2b1dbb9c"
+  }
+]

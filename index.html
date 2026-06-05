@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Фабрика — цифровое производство</title>
+  <meta name="description" content="Статический портал цифровой фабрики паттернов: пульт, логи, партии продукции." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="entrance" class="entrance view is-visible" aria-label="Вход на цифровое производство">
+      <img src="assets/images/entrance-digital-production.png" alt="Фасад цифрового производства" class="entrance__image" />
+      <div class="entrance__grain"></div>
+      <button id="enterButton" class="door-button" type="button">ВОЙТИ</button>
+    </section>
+
+    <section id="factory" class="factory view" aria-label="Портал фабрики">
+      <button id="sideConsoleButton" class="side-console-button" type="button" aria-label="Открыть пульт">ПУЛЬТ</button>
+
+      <section id="consolePanel" class="console-panel" aria-label="Пульт фабрики">
+        <div class="console-shell">
+          <div class="screws screws--tl"></div>
+          <div class="screws screws--tr"></div>
+          <div class="console-screen" aria-live="polite">
+            <div class="screen-topline">
+              <span>FABRIKA / CONTROL UNIT</span>
+              <span id="screenClock">00:00:00</span>
+            </div>
+            <div id="screenContent" class="screen-content"></div>
+          </div>
+
+          <div class="keypad" aria-label="Кнопки управления фабрикой">
+            <button class="key key--main" data-action="start">ЗАПУСТИТЬ<br>ФАБРИКУ</button>
+            <button class="key" data-action="logs">ОТЧЁТЫ<br>РАБОТЫ</button>
+            <button class="key" data-action="book">КНИГА<br>ПРОИЗВОДСТВА</button>
+            <button class="key" data-action="status">СТАТУС<br>ЛИНИИ</button>
+            <button class="key" data-action="reset">СБРОС<br>ОШИБКИ</button>
+            <button class="key" data-action="help">HELP</button>
+            <button class="key key--wide" data-action="decorative">ПРОВЕРКА УЗЛОВ</button>
+            <button class="key key--wide" data-action="decorative2">ОТКРЫТЬ ЗАСЛОНКУ</button>
+          </div>
+
+          <button id="receiptPull" class="receipt-pull" type="button">
+            <span>ПОСМОТРЕТЬ ПРОДУКЦИЮ</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="batchesView" class="batches-view" aria-label="Партии продукции" hidden>
+        <div id="batchesList" class="batches-list"></div>
+      </section>
+
+      <section id="batchViewer" class="batch-viewer" aria-label="Осмотр партии" hidden>
+        <button id="backToBatches" class="back-button" type="button">← назад к партиям</button>
+        <div id="batchViewerContent"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
